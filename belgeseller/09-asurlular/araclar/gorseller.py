@@ -130,8 +130,6 @@ IMAGES = {
 STOCK = {
     "bugday_ruzgar": _HITIT["stock"]["bugday_ruzgar"],
     "yildizli_gece": _HITIT["stock"]["yildizli_gece"],
-    "kurak_toprak": _HITIT["stock"]["kurak_toprak"],
-    "mum_isigi": _HITIT["stock"]["mum_isigi"],
     "katman_toz": _HITIT["stock"]["katman_toz"],
     "nehir_kamis": {"q": "river reeds marsh sunrise", "id": 6444542},
     "col_ruzgar": {"q": "desert wind sand dunes sunset", "id": 16442972},

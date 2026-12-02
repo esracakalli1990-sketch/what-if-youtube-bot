@@ -68,3 +68,7 @@ Son güncelleme: 2026-10-30. Kaynak: kullanıcının verdiği üç belge (Unfold
 - Yeni cron eklerken aylık dakikayı hesapla: günlük çalışma × 30 × ortalama dakika (en az 1). Şu an tek cron `sosyal.yml` (günde 1).
 - Her iş akışında `timeout-minutes` ve `concurrency` olmalı.
 - Uyku belgeseli kapakları: büyük yazı her zaman "UYKU BELGESELİ" (rakip uyku kanallarındaki gibi), konu adı köşede küçük etiket. `doc_timeline.validate` slugında "uyku" geçen senaryoda bunu denetler.
+
+## 9. Kullanıcının reddettiği hazır görüntüler (2 Aralık 2026)
+- `mum_isigi` (yanan mum) ve `kurak_toprak` (çatlamış toprak, yukarıdan çekim) **kullanılmaz**. Kullanıcı Asurlular'ı izlerken "anlamsız, bağdaştıramadım" dedi; bu iki görüntü konuyla ilgisiz kalıyor.
+- Yeni belgeselin `gorseller.py` dosyasını eski bir belgeselden kopyalarken bu ikisini STOCK listesine koyma. Boşluk doldurmak için genel ruh hâli videosu yerine o bölümün müze eserini, haritasını ya da mekân görüntüsünü kullan.

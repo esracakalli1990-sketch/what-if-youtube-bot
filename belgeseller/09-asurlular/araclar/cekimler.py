@@ -51,7 +51,7 @@ SHOTS = {
     "2.2": [m("m_nihriya")],
     "2.3": [i("orta_tablet", "in"), i("tukulti", "right", label=("I. TUKULTİ-NİNURTA'NIN SUNAĞI", "İSTANBUL")),
             i("tukulti2", "in")],
-    "2.4": [s("kurak_toprak", 0), s("col_ruzgar", 10), s("harabe_gunbatimi", 0)],
+    "2.4": [i("orta_tablet", "out", (0.4, 0.5)), s("col_ruzgar", 10), s("harabe_gunbatimi", 0)],
     # ── III · Nemrut ──
     "3.0": [m("m_kalhu")],
     "3.1": [i("asurnasirpal1", "in", label=("II. AŞURNASİRPAL", "IRAK MÜZESİ")), i("ruh1", "right"),
@@ -76,7 +76,7 @@ SHOTS = {
     "5.2": [i("horsabad1", "in"), i("lamassu_louvre2", "right"), i("botta_lamassu", "in"),
             i("sargon2", "out", label=("II. SARGON", "LOUVRE"))],
     "5.3": [m("m_tabal")],
-    "5.4": [s("mum_isigi", 0), i("sargon_irak", "in", (0.5, 0.35)), i("sargon_araba", "left")],
+    "5.4": [i("sargon_irak", "in", (0.5, 0.35)), i("sargon_araba", "left"), i("horsabad2", "out")],
     # ── VI · Sanherib ve Ninova ──
     "6.0": [m("m_ninova")],
     "6.1": [i("jerwan1", "in", label=("JERWAN SU KEMERİ", "MÖ ~690")), i("jerwan2", "right"), i("jerwan3", "in"),
@@ -85,14 +85,14 @@ SHOTS = {
             i("laki4", "left")],
     "6.3": [i("taylor1", "in", label=("SANHERİB PRİZMASI", "BRITISH MUSEUM")), i("taylor2", "right"),
             i("sanherib_asker", "in")],
-    "6.4": [i("sanherib_sapan", "in"), i("sanherib_muhafiz", "left"), s("mum_isigi", 8)],
+    "6.4": [i("sanherib_sapan", "in"), i("sanherib_muhafiz", "left"), i("esarhaddon_prizma", "right")],
     # ── VII · Mısır'ı Fetheden Kral ──
     "7.0": [m("m_misir")],
     "7.1": [i("zincirli1", "in", label=("ESARHADDON'UN ZAFER STELİ", "ZİNCİRLİ, GAZİANTEP")),
             i("zincirli_detay", "right"), i("zincirli2", "out")],
     "7.2": [i("karaciger", "in", label=("KİL KARACİĞER MODELİ", "KEHANET")), i("karaciger2", "left"),
             i("esarhaddon_prizma", "in")],
-    "7.3": [s("yildizli_gece", 0), i("karaciger", "out", (0.4, 0.5)), s("mum_isigi", 14)],
+    "7.3": [s("yildizli_gece", 0), i("karaciger", "out", (0.4, 0.5)), i("karaciger2", "in", (0.5, 0.5))],
     "7.4": [i("esarhaddon_prizma", "out", (0.5, 0.4)), i("zincirli2", "right", (0.5, 0.3)),
             s("nehir_gunbatimi", 12)],
     # ── VIII · Asurbanipal'in Kütüphanesi ──
@@ -105,7 +105,7 @@ SHOTS = {
             i("aslan_donus", "out")],
     "8.4": [m("m_elam"), i("elam", "in"), i("aslan_kopek", "left")],
     # ── IX · Çöküş ──
-    "9.0": [s("kurak_toprak", 8), i("ninova_kapi2", "in"), i("asurbanipal2", "out", (0.5, 0.4))],
+    "9.0": [i("asurbanipal1", "out", (0.5, 0.4)), i("asurbanipal2", "right", (0.5, 0.4)), i("ninova_kapi2", "in", (0.5, 0.6))],
     "9.1": [m("m_cokus")],
     "9.2": [i("kutup1", "out", (0.5, 0.5)), i("tufan2", "in", (0.4, 0.5)), s("katman_toz", 0)],
     "9.3": [m("m_harran"), i("harran1", "in", label=("HARRAN", "ŞANLIURFA")), i("kargamis1", "right", label=("KARGAMIŞ", "GAZİANTEP ARKEOLOJİ MÜZESİ"))],

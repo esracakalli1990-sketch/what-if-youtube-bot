@@ -74,6 +74,10 @@ def parse(md: str) -> list[dict]:
     return chapters
 
 
+# Metni sonradan uzayan paragrafların haritalarına pay (ses önbelleği eski süreyi gösterir)
+EK_SURE = {"m_karkar": 2.5}
+
+
 def stretch_maps(data: dict) -> None:
     """Haritaları gerçek ses yuvasına göre uzat (build/audio varsa)."""
     manifest = ROOT / "build" / "audio" / "manifest.json"
@@ -91,7 +95,7 @@ def stretch_maps(data: dict) -> None:
             bounds = [0.0] + cuts + [au["duration"] + dt.PARAGRAPH_GAP]
             for si, shot in enumerate(para["shots"]):
                 if "map" in shot and si + 1 < len(bounds):
-                    slot = bounds[si + 1] - bounds[si] + 1.0
+                    slot = bounds[si + 1] - bounds[si] + 1.0 + EK_SURE.get(shot["map"], 0.0)
                     data["maps"][shot["map"]] = esnet(data["maps"][shot["map"]], max(slot, 8.0))
 
 
