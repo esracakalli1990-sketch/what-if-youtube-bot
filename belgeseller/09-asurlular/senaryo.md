@@ -1,6 +1,6 @@
 # Asurlular: Dünyanın İlk Süper Gücü — Senaryo (taslak v1)
 
-**Durum:** Onay bekliyor · **Hedef süre:** ~23 dk (≈17,9 bin konuşma karakteri ≈ 7,7 bin kredi) · **Seslendirme:** ElevenLabs, ana hesap, Seyfullah Kartal
+**Durum:** Onaylandı (2 Aralık) · **Hedef süre:** ~23 dk (≈17,9 bin konuşma karakteri ≈ 7,7 bin kredi) · **Seslendirme:** ElevenLabs, ana hesap, Seyfullah Kartal
 **Görsel kavramı:** Mısır, Hitit ve Sümerler gibi **gerçek müze eserleri, gerçek kazı/mekân fotoğrafları ve videoları, hareketli haritalar.** Yapay zekâ klibi yok.
 **Başlık önerisi:** Asurlular'ın Tam Hikâyesi | Dünyanın İlk Süper Gücü, Aşşur'dan Ninova'ya
 **Kapak taslakları:** "İLK SÜPER GÜÇ" (lamassu, kanatlı boğa, dramatik ışık) · "KORKU İMPARATORLUĞU" (Laki kuşatması kabartması) · "KAYSERİ'DEKİ ASURLULAR" (Kültepe tableti ve zarfı)

@@ -1,0 +1,701 @@
+{
+ "slug": "09-asurlular",
+ "title": "Asurlular'ın Tam Hikâyesi | Dünyanın İlk Süper Gücü, Aşşur'dan Ninova'ya",
+ "description": "Dicle kıyısındaki küçük bir tüccar şehri, Mısır'dan İran'a uzanan dünyanın ilk büyük imparatorluğunu kurdu. Sonra birkaç yıl içinde öyle yok oldu ki, iki yüz yıl sonra başkentinin adını bilen kalmadı.\n\nBu belgeselde Kayseri Kültepe'deki Asurlu tüccarların dört bin yıllık mektuplarından Nemrut'un lamassularına, Diyarbakır'da bulunan Kurkh stelinden Laki kuşatmasına, Mısır'ın fethinden 'sahte kral' törenine, Asurbanipal'in Gılgamış tabletlerini saklayan kütüphanesinden Ninova'nın düşüşüne ve son direnişin yapıldığı Harran'a kadar Asurluların tam hikâyesini gerçek müze eserleri eşliğinde anlatıyoruz. Tartışmalı bilgiler anlatımda öyle belirtilmiştir.\n\nSerinin önceki bölümleri: Sümerler → https://youtu.be/VvycZragKNw · Antik Mısır → https://youtu.be/Ns-ozDX_Y6g · Hititler → https://youtu.be/ibuMFDr7rmI",
+ "tags": [
+  "asurlular",
+  "asur",
+  "asur imparatorluğu",
+  "mezopotamya",
+  "ninova",
+  "asurbanipal",
+  "kültepe",
+  "kaniş",
+  "lamassu",
+  "sanherib",
+  "sargon",
+  "antik tarih",
+  "ilk imparatorluk",
+  "tarih belgeseli",
+  "belgesel",
+  "türkçe belgesel"
+ ],
+ "hashtags": [
+  "#Asurlular",
+  "#Mezopotamya",
+  "#AntikTarih",
+  "#Belgesel",
+  "#Tarih"
+ ],
+ "ai_disclosure": "",
+ "sources": [
+  "Karen Radner, Ancient Assyria: A Very Short Introduction (Oxford, 2015)",
+  "Eckart Frahm (ed.), A Companion to Assyria (2017); Assyria: The Rise and Fall of the World's First Empire (2023)",
+  "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC",
+  "Mogens Trolle Larsen, Ancient Kanesh: A Merchant Colony in Bronze Age Anatolia (2015)",
+  "Cécile Michel, Women of Assur and Kanesh (2020)",
+  "State Archives of Assyria (SAA); Royal Inscriptions of Mesopotamia"
+ ],
+ "tts_model": "eleven_v4",
+ "voice_id": "mF7tIc9VLrznhGooGjaT",
+ "voice_settings": {
+  "stability": 0.55,
+  "similarity_boost": 0.8,
+  "style": 0.1,
+  "use_speaker_boost": true
+ },
+ "pronunciations": {
+  "Layard": "Leyırd",
+  "Jerwan'daki": "Cervan'daki",
+  "Louvre": "Luvr",
+  "Louvre'da": "Luvr'da",
+  "Paul-Émile": "Pol-Emil"
+ },
+ "ilk_yorum": "Sizce Asur'u bu kadar hızlı çökerten neydi: iç savaşlar mı, düşmanlarının birleşmesi mi, yoksa kuraklık mı? Yorumlarda konuşalım.\n\n🔔 Serinin sıradaki bölümü için kanala abone olun.",
+ "kurgu": {
+  "gecis": "dissolve",
+  "ton_esitle": 0.5,
+  "bolum_sonu": 3.5,
+  "bolum_karartma": 2.0
+ },
+ "music_sources": {
+  "gizem": {
+   "commons": "File:Heart of Nowhere (MacLeod, Kevin) (ISRC USUAN1400045).oga"
+  },
+  "agir": {
+   "commons": "File:Earth Prelude (MacLeod, Kevin) (ISRC USUAN1100247).oga"
+  },
+  "karanlik": {
+   "commons": "File:Kevin MacLeod - Ritual.ogg"
+  },
+  "huzun": {
+   "commons": "File:Kevin MacLeod - 06 - Impact Lento.ogg"
+  },
+  "tapinak": {
+   "commons": "File:Kevin MacLeod - Temple of the Manes.ogg"
+  },
+  "ses": {
+   "commons": "File:The Voices (MacLeod, Kevin) (ISRC USUAN1100046).oga"
+  },
+  "derin": {
+   "commons": "File:Kevin MacLeod - Silver Blue Light.ogg"
+  }
+ },
+ "images": {},
+ "thumbnails": [],
+ "stock": {},
+ "films": {},
+ "maps": {},
+ "chapters": [
+  {
+   "title": "Giriş",
+   "paragraphs": [
+    {
+     "text": "[sakin] Milattan önce dört yüz bir yılında, yorgun bir Yunan ordusu Dicle Nehri boyunca kuzeye yürüyordu. Komutanlarından biri, Ksenefon, yolda gördüklerini not aldı. Nehrin kıyısında dev surlarla çevrili, terk edilmiş iki şehirden geçtiler. Surların yüksekliği onları şaşırttı. [duraksama 0.8] Ama Ksenefon bu şehirleri kimin kurduğunu bilmiyordu. Yanındakiler de bilmiyordu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Oysa bu şehirlerden biri, yalnızca iki yüz yıl önce, dünyanın en büyük imparatorluğunun başkentiydi. Adı Ninova'ydı. Ve bu imparatorluk, Mısır'dan İran'a, Anadolu'dan Basra Körfezi'ne kadar uzanan toprakları yöneten ilk büyük gücün merkeziydi. İki yüz yıl içinde adı bile unutulmuştu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bu, Asurluların hikâyesi. Düşmanlarına korku salmayı bir devlet politikası hâline getiren, ama aynı zamanda dünyanın ilk büyük kütüphanelerinden birini kuran bir halkın hikâyesi. [duraksama 0.6] Gılgamış Destanı'nı bize ulaştıran tabletler onların sarayından çıktı. Anadolu'nun ilk yazılı belgelerini onların tüccarları yazdı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bu yolculukta, Kayseri'de dört bin yıllık mektuplar okuyacağız. Altmış dokuz bin kişilik bir ziyafete katılacağız. Bir kralın ölümünden korkup yerine sahte bir kral oturttuğu günlere tanıklık edeceğiz. [ağır] Ve dünyanın ilk süper gücünün, birkaç yıl içinde nasıl yok olduğunu göreceğiz. Ama önce, küçük bir şehre gidelim. Dicle'nin kıyısında, bir tanrıyla aynı adı taşıyan bir şehre.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "music": "gizem"
+  },
+  {
+   "title": "Aşşur'un Tüccarları",
+   "paragraphs": [
+    {
+     "text": "[sakin] Aşşur, Dicle Nehri'nin batı kıyısında, bir kayalığın üzerine kurulmuş küçük bir şehirdi. Şehrin tanrısının adı da Aşşur'du. Bu şehrin halkına, binlerce yıl sonra, onun adıyla Asurlular denecekti. Ama hikâyenin başında Asurlular ne fatih ne de imparatordu. Onlar tüccardı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Milattan önce yaklaşık bin dokuz yüz elli ile bin yedi yüz elli yılları arasında, Asurlu tüccarlar eşek kervanlarıyla yüzlerce kilometre yol yürüyüp Anadolu'ya geldi. Getirdikleri mallar kalay ve kumaştı. Kalay, bronz yapmak için gerekliydi ve Anadolu'da azdı. Dönüşte yanlarında gümüş ve altın götürüyorlardı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bu ticaretin merkezi, bugün Kayseri yakınlarındaki Kültepe'de, antik adı Kaniş olan şehirdi. Asurlu tüccarlar burada kendi mahallelerini kurdu ve evlerinde, Aşşur'daki aileleriyle yazıştıkları mektupları sakladı. [hayret] Kazılarda bu mektuplardan ve belgelerden yirmi binden fazlası bulundu. Bunlar, Anadolu'da yazılmış bilinen en eski belgeler.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Mektupların bir kısmını Aşşur'da kalan kadınlar yazmıştı. Evde kumaş dokuyan, kervana mal gönderen, hesap soran kadınlar. Bir mektupta bir kadın, kocasına gönderdiği kumaşların parasının hâlâ gelmediğinden yakınır. [duraksama 0.6] Dört bin yıl önce, bir ev ekonomisinin bütün dertleri bu küçük kil tabletlerde duruyor.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bu dönemde Aşşur'un büyük bir ordusu yoktu. Gücü, ticaret ağından geliyordu. Ama Mezopotamya'nın kuzeyi, büyük güçlerin çarpıştığı bir yerdi. Ve Asurlular, hayatta kalmak için yalnızca tüccar olmanın yetmeyeceğini zamanla öğrenecekti.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM I",
+    "date": "MÖ 2000–1750 · Aşşur ve Kaniş"
+   },
+   "music": "derin"
+  },
+  {
+   "title": "Krallıktan Büyük Güce",
+   "paragraphs": [
+    {
+     "text": "[sakin] Milattan önce on beşinci yüzyılda Aşşur, kuzeyde güçlü bir krallık olan Mitanni'nin gölgesinde kalmıştı. Ama Mitanni zayıflayınca, Aşşur'un kralları başlarını kaldırdı. Bunlardan biri, Aşşur-uballit, kendini artık \"büyük kral\" olarak görüyordu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Aşşur-uballit, Mısır firavununa mektup yazdı. Bu mektuplar, Mısır'daki Amarna arşivinde bulundu. Bir mektubunda firavundan altın istiyor ve şöyle diyor: Sizin ülkenizde altın toprak kadar boldur. Asur artık uluslararası diplomasinin içindeydi; Mısır, Babil ve Hititlerle aynı masaya oturmak istiyordu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bir yüzyıl sonra, I. Tukulti-Ninurta döneminde Asur, Hitit İmparatorluğu'yla da karşı karşıya geldi. Asur kayıtlarına göre, Nihriya denen yerde Hitit ordusunu yendi ve binlerce esir aldı. Hititler bu yenilgiyi kendi kayıtlarında da anar. [duraksama 0.6] Aynı kral, Babil'i ele geçirdi ve Babil'in baş tanrısının heykelini Aşşur'a götürdü.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bu dönemden Asur yasaları da kaldı. Bu yasalar, Sümer ve Babil yasalarına göre çok daha serttir. Ama Tukulti-Ninurta'nın sonu da sertti. Kendi oğullarından biri ona karşı ayaklandı ve kral öldürüldü. Asur, ilk büyük yükselişinden sonra yeniden içine kapandı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Milattan önce on ikinci yüzyılın sonlarında, büyük bir karışıklık dönemi başladı. Hitit İmparatorluğu çöktü. Mısır geriledi. Arami kabileleri Suriye çöllerinden Mezopotamya'ya yayıldı. [ağır] Asur yok olmadı, ama yaklaşık iki yüz yıl boyunca kendi çekirdek topraklarına sıkışıp kaldı. Bu sessizlik, çok daha büyük bir fırtınanın öncesiydi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM II",
+    "date": "MÖ 1400–1050 · Orta Asur Dönemi"
+   },
+   "music": "agir"
+  },
+  {
+   "title": "Nemrut: Yeni Bir Başkent",
+   "paragraphs": [
+    {
+     "text": "[sakin] Milattan önce dokuzuncu yüzyılın başında, II. Aşurnasirpal adında bir kral tahta çıktı. Asur'un yeniden yükselişi onunla başladı. Aşurnasirpal, yönetimini eski başkent Aşşur'dan kuzeye, Dicle kıyısındaki Kalhu şehrine taşıdı. Bu şehir bugün Nemrut adıyla bilinir.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Kalhu'da devasa bir saray yaptırdı. Duvarları, kralı, tanrıları, kanatlı koruyucu ruhları ve savaş sahnelerini gösteren taş kabartmalarla kaplandı. Kapılarda, insan başlı, kanatlı dev boğa ve aslan heykelleri duruyordu. Asurlular bunlara lamassu diyordu. [duraksama 0.6] Saraya girenleri ve kötü ruhları karşılayan taş muhafızlar.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Saray bitince Aşurnasirpal büyük bir ziyafet verdi. Bu ziyafetin kaydı bir taşa kazındı. Yazıta göre ziyafete altmış dokuz bin beş yüz yetmiş dört kişi katıldı ve on gün sürdü. Taşta, kesilen öküzlerin, koyunların, içilen bira ve şarabın miktarı tek tek sayılır. Bu, belki de tarihin kaydı kalan en büyük sofralarından biri.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Ama aynı kral, yazıtlarında düşmanlarına ne yaptığını da gururla anlatıyordu. İsyan eden şehirlerin nasıl yakıldığını, esirlere nasıl davranıldığını ayrıntılarıyla yazdırdı. Bu yazıtlar yalnızca bir övünme değildi. [ağır] Bunlar, okuyan herkese gönderilen bir mesajdı: Asur'a karşı gelmenin bedeli ağırdır.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Kalhu'nun kabartmalarının bir kısmı bugün Londra'da, New York'ta ve dünyanın birçok müzesinde. Yerinde kalan kısmı ise çok daha acı bir kader yaşadı. İki bin on beş yılında, Irak'ı işgal eden bir terör örgütü, Nemrut harabelerinin büyük kısmını patlayıcılarla yıktı. Üç bin yıl ayakta kalan duvarlar birkaç günde yok edildi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM III",
+    "date": "MÖ 883–859 · Kalhu"
+   },
+   "music": "tapinak"
+  },
+  {
+   "title": "Savaş Makinesi",
+   "paragraphs": [
+    {
+     "text": "[sakin] Aşurnasirpal'in oğlu III. Salmanasar, neredeyse her yıl sefere çıktı. Milattan önce sekiz yüz elli üç yılında, Suriye'deki Karkar'da, birçok krallığın birleşik ordusuyla karşılaştı. Asur kaydına göre bu orduda İsrail kralı Ahab'ın iki bin savaş arabası da vardı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Bu savaşı anlatan taş, Türkiye'de, Diyarbakır'ın Bismil ilçesine bağlı Üçtepe yakınlarında bulundu. Bugün British Museum'da. Taşta Salmanasar büyük bir zafer kazandığını söyler. Ama sonraki yıllarda aynı bölgeye tekrar tekrar sefer düzenlemek zorunda kalması, zaferin anlatıldığı kadar kesin olmadığını düşündürüyor.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Salmanasar'ın başka bir anıtı, Kara Dikilitaş, bugün de British Museum'da durur. Üzerinde, Asur kralının önünde yere kapanmış bir adam görülür. Yazıt onu İsrail kralı Yehu ya da onun adına gelen biri olarak tanıtır. [duraksama 0.6] Bu, bir İsrail kralının ya da temsilcisinin bilinen en eski tasvirlerinden biri.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bir yüzyıl sonra, III. Tiglat-Pileser, Asur'u gerçek bir imparatorluğa dönüştürdü. Daha önce ordular çoğunlukla sefer mevsiminde toplanırdı. Tiglat-Pileser'in döneminde sürekli bir ordu oluşturulduğu düşünülüyor. Asur ordusu demir silahlar, tekerlekli koçbaşları, kuşatma kuleleri ve giderek büyüyen süvari birlikleriyle döneminin en güçlü askerî gücü hâline geldi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Fethedilen topraklar artık yerel krallara bırakılmıyor, Asur valilerinin yönettiği eyaletlere bölünüyordu. Ve Asur, isyanları önlemek için toplu sürgün uyguladı. Fethedilen halkların bir kısmı, imparatorluğun başka bir ucuna taşındı. [ağır] Bazı tarihçilerin tahminine göre, üç yüz yıl içinde sürgün edilen insan sayısı milyonları bulabilir.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM IV",
+    "date": "MÖ 858–727 · Asur Ordusu"
+   },
+   "music": "karanlik"
+  },
+  {
+   "title": "II. Sargon ve Kayıp Beden",
+   "paragraphs": [
+    {
+     "text": "[sakin] Milattan önce yedi yüz yirmi iki yılında tahta çıkan II. Sargon, adını iki bin yıl önceki büyük Akad kralından almıştı. Sümerler bölümünde anlattığımız Sargon'dan. Bu ad bir iddiaydı: dünyanın kralı olmak.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Sargon'un en ünlü seferi, kuzeydeki büyük rakibine, Urartu'ya karşıydı. Urartu, bugünkü Van Gölü çevresinde güçlü bir krallıktı. Milattan önce yedi yüz on dört yılında Sargon, dağları aşarak Urartu'ya girdi ve Musasir'deki büyük tapınağı yağmaladı. [hayret] Bu seferi, tanrıya yazılmış uzun bir mektup biçiminde anlattırdı. Mektupta götürülen ganimet, ton ton altın ve gümüş, tek tek sayılır.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Sargon, kendi adını taşıyan yepyeni bir başkent kurdurdu: Dur-Şarrukin, yani \"Sargon'un Kalesi\". Bugün bu yere Horsabad denir. Şehir yaklaşık on yılda, sıfırdan inşa edildi. Saray kapılarında dört metreyi aşan lamassular duruyordu. Bunlardan bazıları bugün Paris'te, Louvre Müzesi'nde.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[ağır] Ama Sargon, yeni başkentinde uzun yaşayamadı. Milattan önce yedi yüz beş yılında, Anadolu'da, Tabal bölgesinde bir savaşa gitti. Ve o savaşta öldü. Asurlular için bundan daha korkunç bir şey düşünülemezdi: Kralın cesedi bulunamamıştı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bir Asur kralının cenazesinin yapılmaması, tanrıların gazabının işareti sayılıyordu. Oğlu Sanherib, babasının hangi günahı yüzünden bu sonu yaşadığını öğrenmek için kâhinlere danıştı. [duraksama 0.8] Ve babasının yaptırdığı başkenti terk etti. Dur-Şarrukin, bitirildikten kısa süre sonra boş kaldı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM V",
+    "date": "MÖ 722–705 · Dur-Şarrukin"
+   },
+   "music": "agir"
+  },
+  {
+   "title": "Sanherib ve Ninova",
+   "paragraphs": [
+    {
+     "text": "[sakin] Sanherib, başkenti Ninova'ya taşıdı. Ninova'yı, döneminin en büyük şehirlerinden birine dönüştürdü. Şehri onlarca kilometrelik surlarla çevirdi. Kendisi için yaptırdığı saraya \"Rakipsiz Saray\" adını verdi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Ninova'ya su getirmek için dağlardan uzanan kanallar kazdırdı. Bu kanal sisteminin bir parçası olan Jerwan'daki taş su kemeri, dünyanın bilinen en eski su kemerlerinden biri sayılır. [hayret] Bazı araştırmacılar, Babil'in ünlü Asma Bahçeleri'nin aslında Babil'de değil, burada, Sanherib'in Ninova'sında olduğunu ileri sürer. Ama bu fikir hâlâ tartışmalı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Milattan önce yedi yüz bir yılında Sanherib, Yahuda Krallığı'na sefer düzenledi. Yahuda'nın en güçlü kalelerinden biri olan Laki'yi kuşattı ve aldı. Bu kuşatma, Ninova'daki sarayın bir odasının duvarlarına baştan sona işlendi. Rampalar, okçular, koçbaşları, şehirden çıkarılan aileler. [duraksama 0.6] Bu kabartmalar bugün British Museum'da ve bir kuşatmanın en ayrıntılı tasvirlerinden biri.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Sonra Sanherib Kudüs'e yöneldi. Ama Kudüs'ü almadı. Kendi yıllıklarında, Yahuda kralı Hizkiya'yı \"kafesteki bir kuş gibi\" şehrine kapattığını söyler. Ve haraç aldığını yazar. [hayret] Tevrat ise başka bir şey anlatır: Asur ordusunun bir gecede büyük kayıp verdiğini ve geri çekildiğini. Gerçekte ne olduğu bugün de tartışılıyor.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Sanherib, isyan eden Babil'i yıktı. Ama kendi sonu da şiddetli oldu. [ağır] Milattan önce altı yüz seksen bir yılında, kendi oğullarından biri ya da birkaçı tarafından öldürüldü. Taht, başka bir oğluna, Esarhaddon'a kaldı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM VI",
+    "date": "MÖ 705–681 · Ninova"
+   },
+   "music": "gizem"
+  },
+  {
+   "title": "Mısır'ı Fetheden Kral",
+   "paragraphs": [
+    {
+     "text": "[sakin] Esarhaddon, babasının yıktığı Babil'i yeniden inşa ettirdi. Sonra gözünü, daha önce hiçbir Mezopotamya kralının fethedemediği bir ülkeye dikti: Mısır'a. Milattan önce altı yüz yetmiş bir yılında Asur ordusu Mısır'a girdi ve Memfis'i ele geçirdi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Bu zaferi anlatan bir taş, bugün Gaziantep yakınlarındaki Zincirli'de bulundu. Taşta Esarhaddon, elinde iplerle tuttuğu iki küçük figürün karşısında dev gibi durur. Bunlardan birinin Mısır'ı yöneten hanedanın veliahtı olduğu düşünülüyor. O sırada Asur, tarihinin en geniş sınırlarına ulaşmıştı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Ama dünyanın en güçlü adamı, sürekli bir korku içinde yaşıyordu. Esarhaddon'un döneminden kâhinlerle yazışmalarının yüzlercesi kaldı. Hastalıklarını, kâbuslarını, kötü işaretleri soruyor. [duraksama 0.6] Gökte bir ay tutulması olduğunda ise çok tuhaf bir törene başvuruyordu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Asurlulara göre bazı tutulmalar, kralın ölümünü haber veriyordu. Bu tehlikeyi savuşturmak için, kralın yerine geçici olarak \"sahte bir kral\" tahta oturtulurdu. [hayret] Gerçek kral bu sürede saklanır, kendine \"çiftçi\" denirdi. Tehlike geçince sahte kral ortadan kaldırılırdı. Esarhaddon döneminde bu tören birkaç kez yapıldı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Esarhaddon, babasının başına gelenleri unutmamıştı. Ölmeden önce, oğlu Asurbanipal'i veliaht ilan etti ve bütün saray halkına ona sadakat yemini ettirdi. Bu yeminlerin metinleri bugün de duruyor. Milattan önce altı yüz altmış dokuz yılında, Mısır'a giden yeni bir seferde hastalandı ve yolda öldü.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM VII",
+    "date": "MÖ 681–669 · Esarhaddon"
+   },
+   "music": "ses"
+  },
+  {
+   "title": "Asurbanipal'in Kütüphanesi",
+   "paragraphs": [
+    {
+     "text": "[sakin] Asurbanipal, Asur'un son büyük kralıydı. Ve birçok açıdan diğerlerinden farklıydı. Yazıtlarında, kâtiplik sanatını öğrendiğini, en zor tabletleri okuyabildiğini söyler. [duraksama 0.6] Okuma yazma bilen bir hükümdar, o çağda gerçekten nadirdi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Asurbanipal, Ninova'daki sarayında büyük bir tablet koleksiyonu topladı. İmparatorluğun dört bir yanına adamlar gönderdi, eski metinleri buldurdu, kopyalattı. Fal metinleri, tıp metinleri, dualar, sözlükler, destanlar… [hayret] Bugün British Museum'da bu koleksiyondan otuz bine yakın tablet ve tablet parçası bulunuyor.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Sümerler bölümünde, George Smith'in bir tablet okurken heyecandan yerinden fırladığını anlatmıştık. O tablet, işte bu kütüphaneden çıkmıştı. Gılgamış Destanı'nın bugün bildiğimiz en eksiksiz hâli, Asurbanipal'in kâtiplerinin kopyaladığı tabletlerden geliyor. [duraksama 0.6] Yani dünyanın en eski destanını, büyük ölçüde bir Asur kralının merakına borçluyuz.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Ama Asurbanipal'in sarayının duvarları, yalnızca bilgeliği değil gücü de anlatıyordu. Kralın aslan avını gösteren kabartmalar, Asur sanatının en ünlü eserleri arasında. [ağır] Okla yaralanmış, arka ayaklarını sürüyerek ilerleyen bir dişi aslan, üç bin yıla yakın bir süre sonra bile insanı etkileyen bir sahne.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Asurbanipal'in saltanatı da savaşlarla geçti. Babil'i yönetmesi için atadığı kendi kardeşi, ona karşı ayaklandı. Dört yıl süren bir iç savaş çıktı ve Babil kuşatıldı. Ardından Asurbanipal, doğudaki Elam krallığına yöneldi ve başkent Susa'yı yerle bir etti. [duraksama 0.6] İmparatorluk hâlâ ayaktaydı. Ama bu savaşlar onu tüketiyordu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM VIII",
+    "date": "MÖ 669–631 · Ninova"
+   },
+   "music": "derin"
+  },
+  {
+   "title": "Çöküş",
+   "paragraphs": [
+    {
+     "text": "[sakin] Asurbanipal'in son yılları belirsizdir. Kayıtlar azalır. Ölümünden sonra ise imparatorluk, taht kavgalarıyla sarsıldı. Bu kargaşadan yararlanan biri vardı: Babil'de Nabopolassar adında bir lider. Milattan önce altı yüz yirmi altı yılında Babil, Asur'a karşı ayaklandı ve bağımsızlığını ilan etti.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Doğuda, bugünkü İran'da ise Medler güçlenmişti. Milattan önce altı yüz on dört yılında Medler, Asur'un kutsal şehri Aşşur'u ele geçirdi. İki yıl sonra, altı yüz on iki yılında, Med ve Babil orduları birlikte Ninova'yı kuşattı. [ağır] Ve dünyanın en büyük şehirlerinden biri düştü. Saraylar yakıldı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Ninova'nın düşüşünü anlatan bir Babil kroniği bugün de duruyor. Yakılan saraylarda, Asurbanipal'in kil tabletleri de yangının altında kaldı. [hayret] Ama kil, ateşte yanmaz; pişer. Yangın, tabletlerin çoğunu yok etmek yerine sertleştirdi ve iki bin beş yüz yıl boyunca toprağın altında korudu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Asur'un son kralı, II. Aşşur-uballit, kalan kuvvetleriyle batıya, bugün Şanlıurfa sınırları içindeki Harran'a çekildi. Mısır, Babil'in büyümesinden korktuğu için Asur'a yardım gönderdi. Ama Harran da düştü. Milattan önce altı yüz beş yılında, Kargamış'ta, bugünkü Gaziantep sınırında, Babil ordusu Mısır ordusunu yendi. Asur'dan geriye bir şey kalmamıştı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bu kadar büyük bir imparatorluk neden bu kadar hızlı çöktü? Tarihçiler iç savaşları, aşırı genişlemeyi, sürgün edilen halkların biriken öfkesini sayar. [duraksama 0.6] Bazı yeni araştırmalar, bu dönemde bölgede ağır kuraklıklar yaşandığını ve bunun Asur'u zayıflatmış olabileceğini ileri sürüyor. Ama bu hâlâ tartışılan bir görüş.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM IX",
+    "date": "MÖ 631–605 · Ninova ve Harran"
+   },
+   "music": "karanlik"
+  },
+  {
+   "title": "Yeniden Keşif",
+   "paragraphs": [
+    {
+     "text": "[sakin] Ksenefon'un geçtiği şehirler, iki bin yıldan uzun bir süre toprak tepeler olarak kaldı. Asurlular, yalnızca Tevrat'ta ve Yunan yazarlarının anlattıklarında yaşıyordu. Sonra on dokuzuncu yüzyılın ortasında, Musul'un karşısındaki tepelerde kazılar başladı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bin sekiz yüz kırk üç yılında Musul'daki Fransız konsolosu Paul-Émile Botta, Horsabad'da Sargon'un sarayını buldu. İki yıl sonra İngiliz Austen Henry Layard, Nemrut'ta kazmaya başladı. [hayret] Toprağın altından dev lamassular çıktı. Yüzlerce işçi, bu tonlarca ağırlıktaki heykelleri Dicle'ye kadar sürükledi ve sallarla Basra Körfezi'ne indirdi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Musullu arkeolog Hürmüz Rassam, Ninova'da Asurbanipal'in sarayını buldu. Aslan avı kabartmaları ve on binlerce tablet gün yüzüne çıktı. Ama bu tabletlerdeki çivi yazısını henüz kimse güvenle okuyamıyordu. Okuduğunu iddia eden birkaç bilgin vardı, ama onlara inanan azdı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Bin sekiz yüz elli yedi yılında Londra'da bir sınav yapıldı. Yeni bulunmuş bir Asur yazıtı, dört bilgine ayrı ayrı gönderildi. Birbirleriyle konuşmadan çevirdiler ve çevirilerini mühürlü zarflarla teslim ettiler. Zarflar açıldığında, dört çevirinin büyük ölçüde aynı olduğu görüldü. [duraksama 0.8] O gün, Asurluların dili yeniden konuşmaya başlamıştı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Hikâye bugün de sürüyor. İki bin on yedi yılında, Musul'da yıkılan bir türbenin altında açılan tüneller, Esarhaddon'un sarayının daha önce bilinmeyen bölümlerini ortaya çıkardı. [duraksama 0.6] Asur, iki bin altı yüz yıl sonra hâlâ toprağın altından yeni şeyler söylüyor.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM X",
+    "date": "1843–1857 · Musul"
+   },
+   "music": "gizem"
+  },
+  {
+   "title": "Asurlulardan Kalanlar",
+   "paragraphs": [
+    {
+     "text": "[sakin] Asurlular, birçok farklı halkı tek bir merkezden yöneten ilk büyük devletlerden biriydi. Eyaletler, valiler, düzenli vergi, sürekli ordu ve imparatorluğun dört bir yanından başkente haber taşıyan ulak yolları. Bu düzeni, Asur'u yıkan Babilliler ve onlardan sonra gelen Persler büyük ölçüde devraldı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Asur kabartmalarında ilginç bir sahne vardır: Yan yana duran iki kâtip. Biri kil tablete çivi yazısı basar, diğeri bir tomara mürekkeple yazar. Bu ikinci kâtip Aramice yazıyordu. Asur'un sürgün politikası, bu dili imparatorluğun her yerine taşıdı. Aramice, sonraki yüzyıllarda Ortadoğu'nun ortak dili oldu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Asur'un kabartmaları ve lamassuları bugün Londra, Paris, Berlin, New York ve Bağdat'taki müzelerin en çok ziyaret edilen salonlarında duruyor. [duraksama 0.6] Kültepe'deki tabletler ise Ankara'da, Anadolu Medeniyetleri Müzesi'nde. Anadolu'nun yazılı tarihi, bu tüccarların mektuplarıyla başlıyor.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Asur adı da tamamen kaybolmadı. Bugün Irak'ta, Suriye'de, İran'da ve Türkiye'de yaşayan ve kendilerini Asuri olarak tanımlayan topluluklar, bu adı yaşatıyor. [ağır] Bir imparatorluk yıkıldı, ama adı ve dilinin izleri yaşamaya devam etti.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM XI",
+    "date": ""
+   },
+   "music": "huzun"
+  },
+  {
+   "title": "Kapanış",
+   "paragraphs": [
+    {
+     "text": "[sakin] Asurlular, korkuyu bir yönetim aracına dönüştürdü. Kayalara zaferlerini, düşmanlarının acılarını kazıdılar. Ve belki de tam bu yüzden, düştüklerinde arkalarında onları savunacak kimse kalmadı. Ksenefon geçtiğinde, Ninova'nın adını bilen yoktu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Ama aynı insanlar, bir kütüphane kurdu. Kayseri'de bir kadının kocasına yazdığı mektubu, Gılgamış'ın ölümsüzlük arayışını, bir kralın kâbuslarını bugüne taşıdılar. [duraksama 1.0] Bir imparatorluğun gücü yıkıldı. Ama yazdıkları, kil ateşte pişerek hayatta kaldı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Tarih Dosyaları'nın bir sonraki bölümünde görüşmek üzere. Kanalımıza abone olmayı unutmayın.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "music": "huzun"
+  }
+ ]
+}
