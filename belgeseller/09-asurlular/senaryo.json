@@ -182,8 +182,8 @@
    "commons": "File:Amarna letter- Royal Letter from Ashur-uballit, the king of Assyria, to the king of Egypt MET 24.2.11 EGDP021806.jpg",
    "min_width": 800
   },
-  "amarna2": {
-   "commons": "File:Amarna letter- Royal Letter from Ashur-uballit, the king of Assyria, to the king of Egypt MET DP-211-143.jpg",
+  "amarna3": {
+   "commons": "File:Amarna letter- Royal Letter from Ashur-uballit, the king of Assyria, to the king of Egypt MET 24.2.11 EGDP021808.jpg",
    "min_width": 800
   },
   "tukulti": {
@@ -631,10 +631,10 @@
   "m_kervan": {
    "taban": "dunya",
    "bounds": {
-    "west": 34.5,
-    "east": 44.5,
-    "south": 34.3875,
-    "north": 40.0125
+    "west": 33.3,
+    "east": 45.3,
+    "south": 34.025,
+    "north": 40.775
    },
    "durationSec": 22.5,
    "title": "Aşşur'dan Kaniş'e",
@@ -878,8 +878,8 @@
     {
      "t": 10.51,
      "center": [
-      39.5,
-      37.2
+      39.3,
+      37.4
      ],
      "zoom": 1.0
     }
@@ -1165,10 +1165,10 @@
   "m_nihriya": {
    "taban": "dunya",
    "bounds": {
-    "west": 34.5,
-    "east": 44.5,
-    "south": 34.9875,
-    "north": 40.6125
+    "west": 32.1,
+    "east": 43.1,
+    "south": 35.3062,
+    "north": 41.4937
    },
    "durationSec": 26.8,
    "title": "Asur ile Hitit",
@@ -1452,18 +1452,18 @@
     {
      "t": 0.0,
      "center": [
-      39.0,
-      38.0
+      37.6,
+      38.4
      ],
      "zoom": 1.0
     },
     {
      "t": 14.46,
      "center": [
-      40.3,
+      39.6,
       38.2
      ],
-     "zoom": 1.5
+     "zoom": 1.4
     }
    ]
   },
@@ -2223,10 +2223,10 @@
   "m_tabal": {
    "taban": "dunya",
    "bounds": {
-    "west": 33.0,
-    "east": 42.0,
-    "south": 35.0688,
-    "north": 40.1313
+    "west": 33.25,
+    "east": 44.75,
+    "south": 34.3656,
+    "north": 40.8344
    },
    "durationSec": 20.0,
    "title": "Tabal",
@@ -2436,18 +2436,18 @@
     {
      "t": 0.0,
      "center": [
-      38.5,
-      37.4
+      39.0,
+      37.6
      ],
      "zoom": 1.0
     },
     {
      "t": 13.37,
      "center": [
-      36.5,
+      36.8,
       38.0
      ],
-     "zoom": 1.5
+     "zoom": 1.4
     }
    ]
   },
@@ -2943,10 +2943,10 @@
   "m_elam": {
    "taban": "dunya",
    "bounds": {
-    "west": 41.0,
-    "east": 50.0,
-    "south": 30.9688,
-    "north": 36.0312
+    "west": 40.55,
+    "east": 51.05,
+    "south": 31.2469,
+    "north": 37.1531
    },
    "durationSec": 9.4,
    "title": "Kardeş Savaşı ve Elam",
@@ -3231,8 +3231,8 @@
     {
      "t": 0.0,
      "center": [
-      45.5,
-      33.5
+      45.8,
+      34.2
      ],
      "zoom": 1.0
     }
@@ -4430,7 +4430,7 @@
      "text": "Bu dönemde Aşşur'un büyük bir ordusu yoktu. Gücü, ticaret ağından geliyordu. Ama Mezopotamya'nın kuzeyi, büyük güçlerin çarpıştığı bir yerdi. Ve Asurlular, hayatta kalmak için yalnızca tüccar olmanın yetmeyeceğini zamanla öğrenecekti.",
      "shots": [
       {
-       "image": "kultepe_cesme",
+       "image": "kultepe_saray",
        "move": "out",
        "focus": [
         0.4,
@@ -4479,7 +4479,7 @@
        }
       },
       {
-       "image": "amarna2",
+       "image": "amarna3",
        "move": "left"
       },
       {

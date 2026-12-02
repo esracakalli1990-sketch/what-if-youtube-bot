@@ -53,7 +53,7 @@ SEALAR = [{"at": [34.0, 34.0], "text": "Akdeniz", "start": 0.4, "kind": "sea"},
 
 M = {}
 
-M["m_kervan"] = {"taban": "dunya", "bounds": fit_bounds((39.5, 37.2), 10), "durationSec": 15,
+M["m_kervan"] = {"taban": "dunya", "bounds": fit_bounds((39.3, 37.4), 12), "durationSec": 15,
     "title": "Aşşur'dan Kaniş'e", "subtitle": "Kervan yolu, MÖ ~1950–1750",
     "rivers": nehirler(0.3),
     "cities": [city("Aşşur", 0.6, True, "right"), city("Kaniş", 6.5, True, "left", "Kaniş (Kültepe, Kayseri)")],
@@ -64,7 +64,7 @@ M["m_kervan"] = {"taban": "dunya", "bounds": fit_bounds((39.5, 37.2), 10), "dura
     "labels": [{"at": [37.0, 39.6], "text": "Anadolu", "start": 0.4, "kind": "land"},
                {"at": [36.6, 37.4], "text": "Toroslar", "start": 3.0, "kind": "land"}],
     "years": [{"t": 0.5, "text": "MÖ ~1900"}], "note": "Güzergâh yaklaşıktır",
-    "camera": [{"t": 0, "center": [43.0, 35.8], "zoom": 1.5}, {"t": 7.0, "center": [39.5, 37.2], "zoom": 1.0}]}
+    "camera": [{"t": 0, "center": [43.0, 35.8], "zoom": 1.5}, {"t": 7.0, "center": [39.3, 37.4], "zoom": 1.0}]}
 
 M["m_mitanni"] = {"taban": "dunya", "bounds": fit_bounds((40.5, 36.3), 9), "durationSec": 14,
     "title": "Mitanni'nin Gölgesinden", "subtitle": "MÖ 15.–13. yüzyıl",
@@ -77,7 +77,7 @@ M["m_mitanni"] = {"taban": "dunya", "bounds": fit_bounds((40.5, 36.3), 9), "dura
     "years": [{"t": 0.5, "text": "MÖ ~1450"}, {"t": 7.5, "text": "MÖ ~1300"}], "note": "Yaklaşık sınırlar",
     "camera": [{"t": 0, "center": [40.5, 36.3], "zoom": 1.0}]}
 
-M["m_nihriya"] = {"taban": "dunya", "bounds": fit_bounds((39.5, 37.8), 10), "durationSec": 13,
+M["m_nihriya"] = {"taban": "dunya", "bounds": fit_bounds((37.6, 38.4), 11), "durationSec": 13,
     "title": "Asur ile Hitit", "subtitle": "Nihriya, MÖ ~1237",
     "rivers": nehirler(0.3),
     "regions": [{"name": "Hitit", "color": HITIT, "poly": [[29.0, 41.5], [37.5, 41.5], [39.5, 39.0], [37.0, 36.5],
@@ -91,7 +91,7 @@ M["m_nihriya"] = {"taban": "dunya", "bounds": fit_bounds((39.5, 37.8), 10), "dur
     "cities": [city("Aşşur", 0.8, True, "right"), city("Hattuşa", 0.8, True, "left"),
                city("Nihriya", 6.4, side="right", label="Nihriya (?)")],
     "note": "Nihriya'nın yeri tartışmalıdır",
-    "camera": [{"t": 0, "center": [39.0, 38.0], "zoom": 1.0}, {"t": 7.0, "center": [40.3, 38.2], "zoom": 1.5}]}
+    "camera": [{"t": 0, "center": [37.6, 38.4], "zoom": 1.0}, {"t": 7.0, "center": [39.6, 38.2], "zoom": 1.4}]}
 
 M["m_kalhu"] = {"taban": "dunya", "bounds": fit_bounds((43.25, 36.0), 2.4), "durationSec": 13,
     "title": "Asur'un Kalbi", "subtitle": "Dicle boyunca dört başkent",
@@ -130,7 +130,7 @@ M["m_urartu"] = {"taban": "dunya", "bounds": fit_bounds((43.8, 37.8), 6), "durat
     "note": "Güzergâh ve Musasir'in yeri yaklaşıktır",
     "camera": [{"t": 0, "center": [43.8, 37.8], "zoom": 1.0}]}
 
-M["m_tabal"] = {"taban": "dunya", "bounds": fit_bounds((37.5, 37.6), 9), "durationSec": 12,
+M["m_tabal"] = {"taban": "dunya", "bounds": fit_bounds((39.0, 37.6), 11.5), "durationSec": 12,
     "title": "Tabal", "subtitle": "II. Sargon'un son seferi, MÖ 705",
     "rivers": nehirler(0.3),
     "regions": [{"name": "Tabal", "color": HITIT, "poly": [[33.8, 39.3], [37.0, 39.4], [37.4, 37.6], [34.2, 37.4]],
@@ -140,7 +140,7 @@ M["m_tabal"] = {"taban": "dunya", "bounds": fit_bounds((37.5, 37.6), 9), "durati
     "clashes": [{"at": [36.4, 38.0], "start": 7.8}],
     "cities": [city("Kalhu", 0.8, True, "right"), city("Kaniş", 1.0, side="left", label="Kayseri")],
     "note": "Savaşın yeri bilinmiyor",
-    "camera": [{"t": 0, "center": [38.5, 37.4], "zoom": 1.0}, {"t": 8.0, "center": [36.5, 38.0], "zoom": 1.5}]}
+    "camera": [{"t": 0, "center": [39.0, 37.6], "zoom": 1.0}, {"t": 8.0, "center": [36.8, 38.0], "zoom": 1.4}]}
 
 M["m_ninova"] = {"taban": "dunya", "bounds": fit_bounds((43.2, 36.2), 1.5), "durationSec": 12,
     "title": "Ninova", "subtitle": "Sanherib'in başkenti, MÖ 705–612",
@@ -167,7 +167,7 @@ M["m_misir"] = {"taban": "dunya", "bounds": fit_bounds((38.5, 33.5), 20), "durat
     "years": [{"t": 0.5, "text": "MÖ 671"}], "note": "Yaklaşık sınırlar",
     "camera": [{"t": 0, "center": [40.0, 34.5], "zoom": 1.1}, {"t": 7.5, "center": [37.5, 33.2], "zoom": 1.0}]}
 
-M["m_elam"] = {"taban": "dunya", "bounds": fit_bounds((45.5, 33.5), 9), "durationSec": 13,
+M["m_elam"] = {"taban": "dunya", "bounds": fit_bounds((45.8, 34.2), 10.5), "durationSec": 13,
     "title": "Kardeş Savaşı ve Elam", "subtitle": "MÖ 652–647",
     "rivers": nehirler(0.3),
     "regions": [{"name": "Babil", "color": BABIL, "poly": BABIL_ULKE, "start": 1.0, "label": [45.3, 32.3]},
@@ -179,7 +179,7 @@ M["m_elam"] = {"taban": "dunya", "bounds": fit_bounds((45.5, 33.5), 9), "duratio
     "clashes": [{"at": C["Babil"], "start": 5.0}, {"at": C["Susa"], "start": 10.2}],
     "cities": [city("Ninova", 0.6, True, "left"), city("Babil", 1.0, True, "left"), city("Susa", 5.8, True, "right")],
     "years": [{"t": 0.5, "text": "MÖ 652"}, {"t": 6.5, "text": "MÖ ~647"}],
-    "camera": [{"t": 0, "center": [45.5, 33.5], "zoom": 1.0}]}
+    "camera": [{"t": 0, "center": [45.8, 34.2], "zoom": 1.0}]}
 
 M["m_cokus"] = {"taban": "dunya", "bounds": fit_bounds((45.0, 34.5), 9), "durationSec": 15,
     "title": "Asur'un Çöküşü", "subtitle": "MÖ 614–612",

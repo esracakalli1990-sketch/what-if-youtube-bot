@@ -43,10 +43,10 @@ SHOTS = {
     "1.2": [i("kultepe_tabletler", "in", label=("KÜLTEPE TABLETLERİ", "ANADOLU MEDENİYETLERİ MÜZESİ")),
             i("kt1", "left"), i("zarf2", "in"), i("kt2", "out")],
     "1.3": [i("kt_mektup", "in"), i("kt_vasiyet", "right"), i("zarf1", "in"), i("kt_zarf", "out")],
-    "1.4": [i("kultepe_cesme", "out", (0.4, 0.5)), s("harabe_gunbatimi", 10), i("zarf3", "in")],
+    "1.4": [i("kultepe_saray", "out", (0.4, 0.5)), s("harabe_gunbatimi", 10), i("zarf3", "in")],
     # ── II · Krallıktan Büyük Güce ──
     "2.0": [m("m_mitanni")],
-    "2.1": [i("amarna1", "in", label=("AMARNA MEKTUBU", "AŞŞUR-UBALLİT'TEN FİRAVUNA")), i("amarna2", "left"),
+    "2.1": [i("amarna1", "in", label=("AMARNA MEKTUBU", "AŞŞUR-UBALLİT'TEN FİRAVUNA")), i("amarna3", "left"),
             i("amarna1", "out", (0.5, 0.4))],
     "2.2": [m("m_nihriya")],
     "2.3": [i("orta_tablet", "in"), i("tukulti", "right", label=("I. TUKULTİ-NİNURTA'NIN SUNAĞI", "İSTANBUL")),
