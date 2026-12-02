@@ -597,14 +597,6 @@
    "q": "starry night sky timelapse",
    "id": 8644889
   },
-  "kurak_toprak": {
-   "q": "dry cracked earth drought",
-   "id": 37533724
-  },
-  "mum_isigi": {
-   "q": "oil lamp flame dark",
-   "id": 34579325
-  },
   "katman_toz": {
    "q": "dust particles floating black background",
    "id": 28492353
@@ -1677,7 +1669,7 @@
     "south": 32.6875,
     "north": 38.3125
    },
-   "durationSec": 20.8,
+   "durationSec": 23.3,
    "title": "Batıya Doğru",
    "subtitle": "III. Salmanasar ve Karkar, MÖ 853",
    "rivers": [
@@ -1729,7 +1721,7 @@
       ]
      ],
      "name": "Dicle",
-     "start": 0.45,
+     "start": 0.5,
      "labelAt": [
       43.9,
       35.0
@@ -1787,7 +1779,7 @@
       ]
      ],
      "name": "Fırat",
-     "start": 1.63,
+     "start": 1.83,
      "labelAt": [
       40.3,
       34.7
@@ -1828,7 +1820,7 @@
        36.2
       ]
      ],
-     "start": 1.19,
+     "start": 1.33,
      "label": [
       41.8,
       36.0
@@ -1860,8 +1852,8 @@
       ]
      ],
      "color": "#b5302a",
-     "start": 2.97,
-     "duration": 7.42,
+     "start": 3.32,
+     "duration": 8.31,
      "label": "Asur ordusu",
      "dashed": false
     },
@@ -1881,8 +1873,8 @@
       ]
      ],
      "color": "#6b4f8f",
-     "start": 5.19,
-     "duration": 5.19,
+     "start": 5.82,
+     "duration": 5.82,
      "label": "Birleşik ordu",
      "dashed": false
     }
@@ -1893,7 +1885,7 @@
       36.33,
       35.78
      ],
-     "start": 11.13
+     "start": 12.47
     }
    ],
    "cities": [
@@ -1903,7 +1895,7 @@
       36.1
      ],
      "label": "Kalhu",
-     "start": 1.19,
+     "start": 1.33,
      "major": true,
      "side": "right"
     },
@@ -1913,7 +1905,7 @@
       35.78
      ],
      "label": "Karkar",
-     "start": 10.09,
+     "start": 11.3,
      "side": "left"
     },
     {
@@ -1922,7 +1914,7 @@
       33.51
      ],
      "label": "Şam",
-     "start": 4.75,
+     "start": 5.32,
      "side": "left"
     },
     {
@@ -1931,7 +1923,7 @@
       37.85
      ],
      "label": "Kurkh (Üçtepe, Diyarbakır)",
-     "start": 14.84,
+     "start": 16.62,
      "side": "right"
     }
    ],
@@ -1942,13 +1934,13 @@
       34.0
      ],
      "text": "Akdeniz",
-     "start": 0.59,
+     "start": 0.66,
      "kind": "sea"
     }
    ],
    "years": [
     {
-     "t": 0.74,
+     "t": 0.83,
      "text": "MÖ 853"
     }
    ],
@@ -4526,8 +4518,12 @@
      "text": "Milattan önce on ikinci yüzyılın sonlarında, büyük bir karışıklık dönemi başladı. Hitit İmparatorluğu çöktü. Mısır geriledi. Arami kabileleri Suriye çöllerinden Mezopotamya'ya yayıldı. [ağır] Asur yok olmadı, ama yaklaşık iki yüz yıl boyunca kendi çekirdek topraklarına sıkışıp kaldı. Bu sessizlik, çok daha büyük bir fırtınanın öncesiydi.",
      "shots": [
       {
-       "stock": "kurak_toprak",
-       "start": 0.0
+       "image": "orta_tablet",
+       "move": "out",
+       "focus": [
+        0.4,
+        0.5
+       ]
       },
       {
        "stock": "col_ruzgar",
@@ -4671,7 +4667,7 @@
    "title": "Savaş Makinesi",
    "paragraphs": [
     {
-     "text": "[sakin] Aşurnasirpal'in oğlu III. Salmanasar, neredeyse her yıl sefere çıktı. Milattan önce sekiz yüz elli üç yılında, Suriye'deki Karkar'da, birçok krallığın birleşik ordusuyla karşılaştı. Asur kaydına göre bu orduda İsrail kralı Ahab'ın iki bin savaş arabası da vardı.",
+     "text": "[sakin] Aşurnasirpal'in oğlu III. Salmanasar, neredeyse her yıl sefere çıktı. Milattan önce sekiz yüz elli üç yılında, Suriye'deki Karkar'da, birçok krallığın birleşik ordusuyla karşılaştı. Asur kaydına göre bu orduda, o dönemki İsrail Krallığı'nın kralı Ahab'ın iki bin savaş arabası da vardı.",
      "shots": [
       {
        "map": "m_karkar",
@@ -4705,7 +4701,7 @@
      ]
     },
     {
-     "text": "Salmanasar'ın başka bir anıtı, Kara Dikilitaş, bugün de British Museum'da durur. Üzerinde, Asur kralının önünde yere kapanmış bir adam görülür. Yazıt onu İsrail kralı Yehu ya da onun adına gelen biri olarak tanıtır. [duraksama 0.6] Bu, bir İsrail kralının ya da temsilcisinin bilinen en eski tasvirlerinden biri.",
+     "text": "Salmanasar'ın başka bir anıtı, Kara Dikilitaş, bugün de British Museum'da durur. Üzerinde, Asur kralının önünde yere kapanmış bir adam görülür. Yazıt onu eski İsrail Krallığı'nın kralı Yehu ya da onun adına gelen biri olarak tanıtır. [duraksama 0.6] Bu, bir İsrail kralının ya da temsilcisinin bilinen en eski tasvirlerinden biri.",
      "shots": [
       {
        "image": "dikilitas",
@@ -4867,10 +4863,6 @@
      "text": "Bir Asur kralının cenazesinin yapılmaması, tanrıların gazabının işareti sayılıyordu. Oğlu Sanherib, babasının hangi günahı yüzünden bu sonu yaşadığını öğrenmek için kâhinlere danıştı. [duraksama 0.8] Ve babasının yaptırdığı başkenti terk etti. Dur-Şarrukin, bitirildikten kısa süre sonra boş kaldı.",
      "shots": [
       {
-       "stock": "mum_isigi",
-       "start": 0.0
-      },
-      {
        "image": "sargon_irak",
        "move": "in",
        "focus": [
@@ -4881,6 +4873,10 @@
       {
        "image": "sargon_araba",
        "move": "left"
+      },
+      {
+       "image": "horsabad2",
+       "move": "out"
       }
      ]
     }
@@ -4987,8 +4983,8 @@
        "move": "left"
       },
       {
-       "stock": "mum_isigi",
-       "start": 8.0
+       "image": "esarhaddon_prizma",
+       "move": "right"
       }
      ]
     }
@@ -5070,8 +5066,12 @@
        ]
       },
       {
-       "stock": "mum_isigi",
-       "start": 14.0
+       "image": "karaciger2",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.5
+       ]
       }
      ]
     },
@@ -5236,19 +5236,27 @@
      "text": "[sakin] Asurbanipal'in son yılları belirsizdir. Kayıtlar azalır. Ölümünden sonra ise imparatorluk, taht kavgalarıyla sarsıldı. Bu kargaşadan yararlanan biri vardı: Babil'de Nabopolassar adında bir lider. Milattan önce altı yüz yirmi altı yılında Babil, Asur'a karşı ayaklandı ve bağımsızlığını ilan etti.",
      "shots": [
       {
-       "stock": "kurak_toprak",
-       "start": 8.0
-      },
-      {
-       "image": "ninova_kapi2",
-       "move": "in"
-      },
-      {
-       "image": "asurbanipal2",
+       "image": "asurbanipal1",
        "move": "out",
        "focus": [
         0.5,
         0.4
+       ]
+      },
+      {
+       "image": "asurbanipal2",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "ninova_kapi2",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.6
        ]
       }
      ]

@@ -110,7 +110,7 @@ Kalhu'nun kabartmalarının bir kısmı bugün Londra'da, New York'ta ve dünyan
 
 [EKRAN: HARİTA — Asur sınırları batıya, Suriye'ye doğru genişler; "Karkar" noktasında çarpışma işareti · yıl sayacı 853]
 
-[sakin] Aşurnasirpal'in oğlu III. Salmanasar, neredeyse her yıl sefere çıktı. Milattan önce sekiz yüz elli üç yılında, Suriye'deki Karkar'da, birçok krallığın birleşik ordusuyla karşılaştı. Asur kaydına göre bu orduda İsrail kralı Ahab'ın iki bin savaş arabası da vardı.
+[sakin] Aşurnasirpal'in oğlu III. Salmanasar, neredeyse her yıl sefere çıktı. Milattan önce sekiz yüz elli üç yılında, Suriye'deki Karkar'da, birçok krallığın birleşik ordusuyla karşılaştı. Asur kaydına göre bu orduda, o dönemki İsrail Krallığı'nın kralı Ahab'ın iki bin savaş arabası da vardı.
 
 [EKRAN: Commons: Kurkh Monoliti (British Museum) · alt bant "Kurkh Steli · Üçtepe, Diyarbakır'da bulundu"]
 
@@ -118,7 +118,7 @@ Kalhu'nun kabartmalarının bir kısmı bugün Londra'da, New York'ta ve dünyan
 
 [EKRAN: Commons: Kara Dikilitaş (British Museum), yakın; secde eden figür]
 
-Salmanasar'ın başka bir anıtı, Kara Dikilitaş, bugün de British Museum'da durur. Üzerinde, Asur kralının önünde yere kapanmış bir adam görülür. Yazıt onu İsrail kralı Yehu ya da onun adına gelen biri olarak tanıtır. [duraksama 0.6] Bu, bir İsrail kralının ya da temsilcisinin bilinen en eski tasvirlerinden biri.
+Salmanasar'ın başka bir anıtı, Kara Dikilitaş, bugün de British Museum'da durur. Üzerinde, Asur kralının önünde yere kapanmış bir adam görülür. Yazıt onu eski İsrail Krallığı'nın kralı Yehu ya da onun adına gelen biri olarak tanıtır. [duraksama 0.6] Bu, bir İsrail kralının ya da temsilcisinin bilinen en eski tasvirlerinden biri.
 
 [EKRAN: Commons: Asur kabartması, koçbaşı ve kuşatma kulesi]
 
