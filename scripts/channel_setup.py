@@ -298,6 +298,22 @@ def _plan_comment(folder: Path) -> str | None:
     return None
 
 
+def remove_old_versions(yt, playlist_id: str, older: list[dict]) -> list[str]:
+    """Listedeki eski, herkese açık OLMAYAN sürümleri listeden çıkarır (video silinmez)."""
+    old_ids = {v["id"] for v in older if v.get("status", {}).get("privacyStatus") != "public"}
+    if not old_ids:
+        return []
+    items = _retry(lambda: yt.playlistItems().list(
+        part="id,contentDetails", playlistId=playlist_id, maxResults=50).execute()).get("items", [])
+    removed = []
+    for it in items:
+        vid = it["contentDetails"]["videoId"]
+        if vid in old_ids:
+            yt.playlistItems().delete(id=it["id"]).execute()
+            removed.append(vid)
+    return removed
+
+
 def apply(yt, folder: Path, publish_at: str, title_word: str, out_dir: Path) -> dict:
     from googleapiclient.http import MediaFileUpload
     done, problems = [], []
@@ -353,6 +369,14 @@ def apply(yt, folder: Path, publish_at: str, title_word: str, out_dir: Path) -> 
             done.append("video oynatma listesine eklendi")
         except Exception as e:
             problems.append(f"oynatma listesine ekleme: {e}")
+
+    # 3b) Aynı belgeselin eski (yayınlanmamış) sürümleri listeden çıkar:
+    # herkese açık listede izleyiciye "gizli video" satırı görünmesin
+    try:
+        for old in remove_old_versions(yt, pl, older):
+            done.append(f"eski sürüm listeden çıkarıldı: {old}")
+    except Exception as e:
+        problems.append(f"eski sürümü listeden çıkarma: {e}")
 
     # 4) İlk yorum (gizli videoda reddedilebilir; o zaman yayından sonra tekrar çalıştırılır)
     try:
