@@ -81,11 +81,4169 @@
    "commons": "File:Kevin MacLeod - Silver Blue Light.ogg"
   }
  },
- "images": {},
- "thumbnails": [],
- "stock": {},
+ "images": {
+  "dunya": {
+   "commons": "File:Whole world - land and oceans 12000.jpg",
+   "original": true
+  },
+  "lamassu1": {
+   "commons": "File:Lamassu from the Throne Room, North-West Palace at Nimrud, British Museum.jpg",
+   "min_width": 800
+  },
+  "lamassu_yuz": {
+   "commons": "File:Lamassu from the Throne Room, Nimrud, Iraq, 9th century BC. The British Museum, London.jpg",
+   "min_width": 800
+  },
+  "lamassu2": {
+   "commons": "File:Lamassu from the North-West Palace at Nimrud, Iraq, 9th century BC. The British Museum, London.jpg",
+   "min_width": 800
+  },
+  "lamassu_yan": {
+   "commons": "File:A side picture of Lamassu from the British Museum.jpg",
+   "min_width": 800
+  },
+  "lamassu_louvre": {
+   "commons": "File:Lamassu (Winged Bull) of Throne Room of Palace of Sargon II, Khorsabad, Assyria (28297494975).jpg",
+   "min_width": 800
+  },
+  "lamassu_louvre2": {
+   "commons": "File:Human-headed Winged Bulls Gate Khorsabad - Louvre 02a.jpg",
+   "min_width": 800
+  },
+  "lamassu_met": {
+   "commons": "File:Human-headed winged bull (lamassu) MET DT879.jpg",
+   "min_width": 800
+  },
+  "nemrut_kapi": {
+   "commons": "File:The Gate of Nimrud (Metropolitan Museum).jpg",
+   "min_width": 800
+  },
+  "ninova_kapi": {
+   "commons": "File:Nineveh - Mashki Gate.jpg",
+   "min_width": 800
+  },
+  "ninova_kapi2": {
+   "commons": "File:Mashki gate 2.jpg",
+   "min_width": 800
+  },
+  "ninova_nergal": {
+   "commons": "File:Nergal gate in Nineveh.JPG",
+   "min_width": 800
+  },
+  "kultepe_cesme": {
+   "commons": "File:Fountain in Kanesh Karum 01-2.jpg",
+   "min_width": 800
+  },
+  "kultepe_saray": {
+   "commons": "File:KültepeOberstadtPalast.jpg",
+   "min_width": 800
+  },
+  "kultepe_kap": {
+   "commons": "File:Cult vessel in the shape of an animal, c. 19th century BCE. From Kanesh (Kultepe), Central Anatolia, Turkey. Pergamon Museum, Berlin, Germany.jpg",
+   "min_width": 800
+  },
+  "kultepe_tabletler": {
+   "commons": "File:Clay tablets with cuneiform letters found Kültepe (ancient Kanesh), 1900 BC - 1700 BC, Museum of Anatolian Civilizations, Ankara (30187162882).jpg",
+   "min_width": 800
+  },
+  "kt1": {
+   "commons": "File:Museum of Anatolian Civilizations Assyrian Colonies period from Kültepe Unidentified cuneiform tablet in 2014 03.jpg",
+   "min_width": 800
+  },
+  "kt2": {
+   "commons": "File:Museum of Anatolian Civilizations Assyrian Colonies period from Kültepe Unidentified cuneiform tablet in 2014 02.jpg",
+   "min_width": 800
+  },
+  "kt_zarf": {
+   "commons": "File:Museum of Anatolian Civilizations Assyrian Colonies period from Kültepe Unopened cuneiform letter and cover in 2014 01.jpg",
+   "min_width": 800
+  },
+  "kt_mektup": {
+   "commons": "File:Museum of Anatolian Civilizations Assyrian Colonies period from Kültepe A letter from Anum Hirbi in 2014 01.jpg",
+   "min_width": 800
+  },
+  "kt_vasiyet": {
+   "commons": "File:Old assyrian tablet - will of Agua - Kultepe Anatolian Civilizations Museum.jpg",
+   "min_width": 800
+  },
+  "zarf1": {
+   "commons": "File:Unopened tablet envelope Old Assyrian 113574.jpg",
+   "min_width": 800
+  },
+  "zarf2": {
+   "commons": "File:Tablet and its envelope Old Assyrian 113583.jpg",
+   "min_width": 800
+  },
+  "zarf3": {
+   "commons": "File:Tablet envelope sealed Old Assyrian 113581.jpg",
+   "min_width": 800
+  },
+  "amarna1": {
+   "commons": "File:Amarna letter- Royal Letter from Ashur-uballit, the king of Assyria, to the king of Egypt MET 24.2.11 EGDP021806.jpg",
+   "min_width": 800
+  },
+  "amarna2": {
+   "commons": "File:Amarna letter- Royal Letter from Ashur-uballit, the king of Assyria, to the king of Egypt MET DP-211-143.jpg",
+   "min_width": 800
+  },
+  "tukulti": {
+   "commons": "File:Altar, from Assur, Iraq, offered by Tukulti-Ninurta I, 1233-1197 BCE. Ancient Orient Museum, Istanbul.jpg",
+   "min_width": 800
+  },
+  "tukulti2": {
+   "commons": "File:Temple altar offered by Tukulti-Ninurta I. 1243-1207 BCE. From Assur, Iraq. Ancient Orient Museum, Istanbul.jpg",
+   "min_width": 800
+  },
+  "orta_tablet": {
+   "commons": "File:Foundation tablet with historical inscription in Assyrian of King Tukulti-Ninurta I, Mesopotamia, Middle Assyrian period, c. 1243-1207 BC, gypsum alabaster- Morgan Library & Museum - New York City - DSC06611.jpg",
+   "min_width": 800
+  },
+  "asurnasirpal1": {
+   "commons": "File:Alabaster bas-relief showing Ashurnasirpal II, from the North-West Palace at Nimrud, Iraq. Iraq Museum.jpg",
+   "min_width": 800
+  },
+  "asurnasirpal2": {
+   "commons": "File:Ashurnasirpal II relief, British Museum, London, UK julesvernex2.jpg",
+   "min_width": 800
+  },
+  "asurnasirpal_met": {
+   "commons": "File:Reliefs from The palace of Ashurnasirpal II - MET.jpg",
+   "min_width": 800
+  },
+  "apkallu1": {
+   "commons": "File:A pair of protective spirits, Apkallu, from Nimrud..JPG",
+   "min_width": 800
+  },
+  "apkallu2": {
+   "commons": "File:Wall panel. Apkallu holding a mace. From Nimrud, Iraq. 9th century BCE. Pergamon Museum.jpg",
+   "min_width": 800
+  },
+  "ruh1": {
+   "commons": "File:Relief of a winged supernatural deity from Ashur-nasirpal II's Northwest Palace at Kalhu (Nimrud) 01.jpg",
+   "min_width": 800
+  },
+  "ruh_yakin": {
+   "commons": "File:Detail of a winged genius from a gypsum relief on the wall of a corridor in the Northwest Palace of Ashurnasirpal II in Nimrud 883-859 BCE 05.jpg",
+   "min_width": 800
+  },
+  "sal_lamassu": {
+   "commons": "File:Raft Conveying Winged Bull to Baghdad.jpg",
+   "min_width": 800
+  },
+  "layard_saray": {
+   "commons": "File:Artist’s impression of Assyrian palaces from The Monuments of Nineveh by Sir Austen Henry Layard, 1853.jpg",
+   "min_width": 800
+  },
+  "layard_portre": {
+   "commons": "File:Austen Henry Layard.jpg",
+   "min_width": 800
+  },
+  "kurkh1": {
+   "commons": "File:Kurkh stele of Shalmaneser III. From Diyarbakır, southern Turkey. British Museum.jpg",
+   "min_width": 800
+  },
+  "kurkh2": {
+   "commons": "File:Back view, Kurkh stele of Shalmaneser III. From Diyarbakır, southern Turkey. British Museum.jpg",
+   "min_width": 800
+  },
+  "dikilitas": {
+   "commons": "File:Neo-Assyrian Black Limestone Obelisk of Shalmaneser III, Nimrud, 825 BC.jpg",
+   "min_width": 800
+  },
+  "yehu": {
+   "commons": "File:Black Obelisk Yehu in front of Shalmaneser III.jpg",
+   "min_width": 800
+  },
+  "yehu2": {
+   "commons": "File:Jewish delegation to Shalmaneser III on the Black Obelisk, circa 840 BCE.jpg",
+   "min_width": 800
+  },
+  "balawat1": {
+   "commons": "File:Detail of a band of Balawat gate, from Tell Balawat, Iraq.jpg",
+   "min_width": 800
+  },
+  "balawat2": {
+   "commons": "File:Balawat Gates (53486683812).jpg",
+   "min_width": 800
+  },
+  "tp3": {
+   "commons": "File:Tiglath-pileser III, an alabaster bas-relief from the king's central palace at Nimrud, Mesopotamia..JPG",
+   "min_width": 800
+  },
+  "tp3_saldiri": {
+   "commons": "File:Assyrian Relief Attack on Enemy Town from Kalhu (Nimrud) Central Palace reign of Tiglath-pileser III British Museum - 4.jpg",
+   "min_width": 800
+  },
+  "tp3_saldiri2": {
+   "commons": "File:Assyrian relief of attack on an enemy town during the reign of Tiglath-Pileser III 720-737 BCE from his palace at Kalhu (Nimrud).jpg",
+   "min_width": 800
+  },
+  "kusatma1": {
+   "commons": "File:Assyrian battering ram.jpg",
+   "min_width": 800
+  },
+  "kusatma2": {
+   "commons": "File:Assyrian siege.jpg",
+   "min_width": 800
+  },
+  "surgun1": {
+   "commons": "File:Detail, deportation of a city's inhabitant in southern Iraq. From Nimrud, Iraq, c. 728 BCE. British Museum.jpg",
+   "min_width": 800
+  },
+  "surgun2": {
+   "commons": "File:Detail of a gypsum wall relief depicting the deportation of the inhabitants of the city of Lachish by the Assyrian army. Reign of Sennacherib, 700-692 BCE, from Nineveh, Iraq, currently housed in the British Museum.jpg",
+   "min_width": 800
+  },
+  "surgun3": {
+   "commons": "File:Relief of Two Elamite Women during a Deportation, from North Palace of Ashurbanipal at Nineveh, c. 648-631 BC (48465110041).jpg",
+   "min_width": 800
+  },
+  "suvari1": {
+   "commons": "File:Assyrian cavalry charge the enemy, dating back to the reign of Ashurnasirpal II, 865-860 BCE. In this period, cavalry was relatively new. Detail of a gypsum wall relief from Nimrud, Iraq, currently housed in the British Museum.jpg",
+   "min_width": 800
+  },
+  "suvari2": {
+   "commons": "File:Britishmuseumassyrianrelieftwohorsemennimrud.jpg",
+   "min_width": 800
+  },
+  "sargon1": {
+   "commons": "File:Sargon II Khorsabad Louvre 14012018 1.jpg",
+   "min_width": 800
+  },
+  "sargon2": {
+   "commons": "File:Sargon II sur un bas-relief de Dur Sharrukin conservé au Musée du Louvre.jpg",
+   "min_width": 800
+  },
+  "sargon_araba": {
+   "commons": "File:Alabaster bas-relief from Khorsabad, Iraq. Sargon II in his war chariot. Iraq Museum, Baghdad, Iraq.jpg",
+   "min_width": 800
+  },
+  "sargon_irak": {
+   "commons": "File:Sargon II, Iraq Museum.jpg",
+   "min_width": 800
+  },
+  "horsabad1": {
+   "commons": "File:Assyrian attendants carrying a table, from Khorsabad, Iraq. The Iraq Museum.jpg",
+   "min_width": 800
+  },
+  "horsabad2": {
+   "commons": "File:Relief Head Bearded Man Gypsum Dur Sharrukin Khorsabad Royal Palace Sargon II British Museum AG.jpg",
+   "min_width": 800
+  },
+  "botta_lamassu": {
+   "commons": "File:Lamassu at the Gate of Sargon II.jpg",
+   "min_width": 800
+  },
+  "botta_kereste": {
+   "commons": "File:Assyrian Timber Transportation relief (Botta, 1849) plate 32.jpg",
+   "min_width": 800
+  },
+  "van": {
+   "commons": "File:Van Fortress From Northwest.JPG",
+   "min_width": 800
+  },
+  "erebuni": {
+   "commons": "File:Erebuni Fortress, Yerevan, Armenia 01.jpg",
+   "min_width": 800
+  },
+  "laki1": {
+   "commons": "File:Lachish Relief, British Museum 3.jpg",
+   "min_width": 800
+  },
+  "laki2": {
+   "commons": "File:Lachish Relief, British Museum 14.jpg",
+   "min_width": 800
+  },
+  "laki3": {
+   "commons": "File:Lachish Relief, British Museum 1.jpg",
+   "min_width": 800
+  },
+  "laki4": {
+   "commons": "File:Lachish Relief, British Museum 5.jpg",
+   "min_width": 800
+  },
+  "laki_surgun": {
+   "commons": "File:Judaean people are being deported into exile after the capture of Lachish.jpg",
+   "min_width": 800
+  },
+  "taylor1": {
+   "commons": "File:Taylor Prism-3.jpg",
+   "min_width": 800
+  },
+  "taylor2": {
+   "commons": "File:Sennacherib annals prism WA 103000.jpg",
+   "min_width": 800
+  },
+  "jerwan1": {
+   "commons": "File:Jerwan archaeological site, part of Neo-Assyrian king Sennacherib's canal system 06.jpg",
+   "min_width": 800
+  },
+  "jerwan2": {
+   "commons": "File:Jerwan Aqueduct3.jpg",
+   "min_width": 800
+  },
+  "jerwan3": {
+   "commons": "File:Jerwan Aqueduct11.jpg",
+   "min_width": 800
+  },
+  "sanherib_asker": {
+   "commons": "File:Ancient Assyria Bas-Relief of Armed Soldiers, Palace of King Sennacherib (704-689 BC).jpg",
+   "min_width": 800
+  },
+  "sanherib_sapan": {
+   "commons": "File:Assyria slingers hurling stones towards the enemy at the city of -alammu. Detail of a wall relief dating back to the reign of Sennacherib, 700-692 BCE. From Nineveh, Iraq, currently housed in the British Museum.jpg",
+   "min_width": 800
+  },
+  "sanherib_muhafiz": {
+   "commons": "File:Sennacherib bodyguard Nineveh SW.jpg",
+   "min_width": 800
+  },
+  "sanherib_esir": {
+   "commons": "File:The fall of Lachish, King Sennacherib reviews Judaean prisoners..JPG",
+   "min_width": 800
+  },
+  "zincirli1": {
+   "commons": "File:Sam'al stele of Esarhaddon, 671 BCE, Pergamon Museum.jpg",
+   "min_width": 800
+  },
+  "zincirli2": {
+   "commons": "File:Pergamon Museum Victory stele of Esarhaddon from Sam'al aka Zincirli 8029.jpg",
+   "min_width": 800
+  },
+  "zincirli_detay": {
+   "commons": "File:Detail, Ushankhuru or Taharqa. Sam'al stele of the Assyrian king Esarhaddon, 671 BCE. Pergamon Museum, Germany.jpg",
+   "min_width": 800
+  },
+  "esarhaddon_prizma": {
+   "commons": "File:Esarhaddon prism 78223.jpg",
+   "min_width": 800
+  },
+  "karaciger": {
+   "commons": "File:Inscribed model of a sheep liver - BM.jpg",
+   "min_width": 800
+  },
+  "karaciger2": {
+   "commons": "File:Clay model of a sheep's liver, Babylonian Temple School Wellcome M0011147.jpg",
+   "min_width": 800
+  },
+  "asurbanipal1": {
+   "commons": "File:Assyrian king Ashurbanipal, detail of a lion-hunt scene from Ninevah, Iraq. British Museum.jpg",
+   "min_width": 800
+  },
+  "asurbanipal2": {
+   "commons": "File:Assyrian king Ashurbanipal, detail of a lion-hunt scene from Ninevah, Iraq. British Museum, London.jpg",
+   "min_width": 800
+  },
+  "aslan_donus": {
+   "commons": "File:Lion Hunt of Ashurbanipal - return from the hunt.jpg",
+   "min_width": 800
+  },
+  "aslan_olen": {
+   "commons": "File:Lion Hunt of Ashurbanipal - dying lions.jpg",
+   "min_width": 800
+  },
+  "aslan_kral": {
+   "commons": "File:Lion Hunt of Ashurbanipal - king riding killing lion.jpg",
+   "min_width": 800
+  },
+  "aslan_kopek": {
+   "commons": "File:Lion Hunt of Ashurbanipal - hunting dog.jpg",
+   "min_width": 800
+  },
+  "aslan_sergi": {
+   "commons": "File:Exhibition I am Ashurbanipal king of the world, king of Assyria, British Museum (45972455081).jpg",
+   "min_width": 800
+  },
+  "aslan_genis": {
+   "commons": "File:Ashurbanipal's lion-hunt scene, wall relief, 7th century BC, from Nineveh, the British Museum.jpg",
+   "min_width": 800
+  },
+  "kutup1": {
+   "commons": "File:Library of Ashurbanipal synonym list tablet.jpg",
+   "min_width": 800
+  },
+  "kutup_tufan": {
+   "commons": "File:Library of Ashurbanipal The Flood Tablet.jpg",
+   "min_width": 800
+  },
+  "kutup_enuma": {
+   "commons": "File:Enuma Elish K.3473.jpg",
+   "min_width": 800
+  },
+  "kutup_istar": {
+   "commons": "File:Ishtar descent to the Underworld BM ME K.162.jpg",
+   "min_width": 800
+  },
+  "tufan1": {
+   "commons": "File:Tablet XI or the Flood Tablet of the Epic of Gilgamesh, currently housed in the British Museum in London.jpg",
+   "min_width": 800
+  },
+  "tufan2": {
+   "commons": "File:The Flood Tablet or Tablet XI of the Epic of Gilgamesh, currently housed in the British Museum in London.jpg",
+   "min_width": 800
+  },
+  "smith": {
+   "commons": "File:Mr. George Smith (cropped).jpg",
+   "min_width": 800
+  },
+  "bahce": {
+   "commons": "File:Assyrian Relief Garden of Ashurbanipal Nineveh Gypsum N Palace Ashurbanipal British Museum AG 01.jpg",
+   "min_width": 800
+  },
+  "bahce2": {
+   "commons": "File:Assyrian Relief Garden of Ashurbanipal Nineveh Gypsum N Palace Ashurbanipal British Museum AG 03.jpg",
+   "min_width": 800
+  },
+  "elam": {
+   "commons": "File:Relief depicting the destruction of Hamanu of Elam by Ashurbanipal, 645-640 BC, North Palace, Nineveh, Exhibition- I am Ashurbanipal king of the world, king of Assyria, British Museum.jpg",
+   "min_width": 800
+  },
+  "harran1": {
+   "commons": "File:Harran Beehive houses 195.jpg",
+   "min_width": 800
+  },
+  "harran2": {
+   "commons": "File:Harran Beehive houses 192b.jpg",
+   "min_width": 800
+  },
+  "harran3": {
+   "commons": "File:Harran beehive houses 213.jpg",
+   "min_width": 800
+  },
+  "kargamis1": {
+   "commons": "File:Gaziantep Archaeology museum Carchemish orthostats 4334.jpg",
+   "min_width": 800
+  },
+  "kargamis2": {
+   "commons": "File:Ankara Anatolian Civilizations Carchemish orthostats Water Gate Procession Way Musicians in 2011 03.jpg",
+   "min_width": 800
+  },
+  "rassam": {
+   "commons": "File:Hormuzd Rassam - btv1b84504885 (2 of 7).jpg",
+   "min_width": 800
+  },
+  "tp1_prizma": {
+   "commons": "File:Terracotta octagon of the Assyrian king Tiglath-pileser I, 1110 BCE, from Assur, Iraq. British Museum.jpg",
+   "min_width": 800
+  },
+  "katip1": {
+   "commons": "File:Detail, Assyrian military campaign in southern Iraq, slabs made 640-620 BCE. British Museum, London.jpg",
+   "min_width": 800
+  },
+  "katip2": {
+   "commons": "File:Detail. Assyrian military campaign in southern Iraq, slabs made 640-620 BCE. British Museum, London.jpg",
+   "min_width": 800
+  },
+  "katip_anah": {
+   "commons": "File:Assyrian wall relief showing a scribe and a horseman trampling enemies. From Anah, Iraq. Iraq Museum.jpg",
+   "min_width": 800
+  },
+  "musul1": {
+   "commons": "File:The Old Bridge and The Tigris River-Mosul 01.jpg",
+   "min_width": 800
+  },
+  "musul2": {
+   "commons": "File:A picture of the bank of the Tigris River from the city of Mosul.jpg",
+   "min_width": 800
+  },
+  "asur_kabartma": {
+   "commons": "File:Bas-Relief of Late Assyrian Empire.jpg",
+   "min_width": 800
+  },
+  "migfer": {
+   "commons": "File:Neo-Assyrian Iron Helmet, Nimrud, 800-700 BC.jpg",
+   "min_width": 800
+  },
+  "zirh": {
+   "commons": "File:Assyrian Bronze Scale Armour.jpg",
+   "min_width": 800
+  }
+ },
+ "thumbnails": [
+  {
+   "sablon": "v2",
+   "arka_plan": "lamassu_yuz",
+   "arka_plan_kadraj": "55% 40%",
+   "hale": "transparent",
+   "line1": "İlk",
+   "line2": "süper güç",
+   "vurgu": "#FFC83D"
+  },
+  {
+   "sablon": "v2",
+   "arka_plan": "laki3",
+   "arka_plan_kadraj": "50% 50%",
+   "hale": "transparent",
+   "line1": "Korku",
+   "line2": "imparatorluğu",
+   "vurgu": "#FF5A3C"
+  },
+  {
+   "sablon": "v2",
+   "arka_plan": "kt1",
+   "arka_plan_kadraj": "50% 45%",
+   "hale": "transparent",
+   "line1": "Kayseri'deki",
+   "line2": "Asurlular",
+   "vurgu": "#FFC83D"
+  }
+ ],
+ "stock": {
+  "bugday_ruzgar": {
+   "q": "wheat field wind",
+   "id": 30511075
+  },
+  "yildizli_gece": {
+   "q": "starry night sky timelapse",
+   "id": 8644889
+  },
+  "kurak_toprak": {
+   "q": "dry cracked earth drought",
+   "id": 37533724
+  },
+  "mum_isigi": {
+   "q": "oil lamp flame dark",
+   "id": 34579325
+  },
+  "katman_toz": {
+   "q": "dust particles floating black background",
+   "id": 28492353
+  },
+  "nehir_kamis": {
+   "q": "river reeds marsh sunrise",
+   "id": 6444542
+  },
+  "col_ruzgar": {
+   "q": "desert wind sand dunes sunset",
+   "id": 16442972
+  },
+  "nehir_gunbatimi": {
+   "q": "wide river sunset calm water",
+   "id": 15393010
+  },
+  "harabe_gunbatimi": {
+   "q": "ancient mud brick ruins desert",
+   "id": 30546581
+  }
+ },
  "films": {},
- "maps": {},
+ "maps": {
+  "m_kervan": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 34.5,
+    "east": 44.5,
+    "south": 34.3875,
+    "north": 40.0125
+   },
+   "durationSec": 22.5,
+   "title": "Aşşur'dan Kaniş'e",
+   "subtitle": "Kervan yolu, MÖ ~1950–1750",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.45,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 1.65,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.26,
+      35.46
+     ],
+     "label": "Aşşur",
+     "start": 0.9,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      35.64,
+      38.85
+     ],
+     "label": "Kaniş (Kültepe, Kayseri)",
+     "start": 9.76,
+     "major": true,
+     "side": "left"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       43.26,
+       35.46
+      ],
+      [
+       42.2,
+       36.6
+      ],
+      [
+       40.0,
+       37.0
+      ],
+      [
+       38.3,
+       37.6
+      ],
+      [
+       36.8,
+       38.2
+      ],
+      [
+       35.64,
+       38.85
+      ]
+     ],
+     "color": "#b5302a",
+     "start": 2.7,
+     "duration": 7.51,
+     "label": "Kalay ve kumaş",
+     "dashed": true
+    },
+    {
+     "points": [
+      [
+       35.64,
+       38.85
+      ],
+      [
+       37.2,
+       38.0
+      ],
+      [
+       39.4,
+       37.3
+      ],
+      [
+       41.8,
+       36.9
+      ],
+      [
+       43.26,
+       35.46
+      ]
+     ],
+     "color": "#c99a2e",
+     "start": 12.77,
+     "duration": 6.76,
+     "label": "Gümüş ve altın",
+     "dashed": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      37.0,
+      39.6
+     ],
+     "text": "Anadolu",
+     "start": 0.6,
+     "kind": "land"
+    },
+    {
+     "at": [
+      36.6,
+      37.4
+     ],
+     "text": "Toroslar",
+     "start": 4.51,
+     "kind": "land"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.75,
+     "text": "MÖ ~1900"
+    }
+   ],
+   "note": "Güzergâh yaklaşıktır",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      43.0,
+      35.8
+     ],
+     "zoom": 1.5
+    },
+    {
+     "t": 10.51,
+     "center": [
+      39.5,
+      37.2
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_mitanni": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 36.0,
+    "east": 45.0,
+    "south": 33.7687,
+    "north": 38.8312
+   },
+   "durationSec": 19.2,
+   "title": "Mitanni'nin Gölgesinden",
+   "subtitle": "MÖ 15.–13. yüzyıl",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.41,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 1.51,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "regions": [
+    {
+     "name": "Mitanni",
+     "color": "#6b4f8f",
+     "poly": [
+      [
+       36.5,
+       37.5
+      ],
+      [
+       41.5,
+       37.8
+      ],
+      [
+       43.8,
+       36.6
+      ],
+      [
+       43.0,
+       35.0
+      ],
+      [
+       39.5,
+       34.8
+      ],
+      [
+       36.5,
+       35.8
+      ]
+     ],
+     "start": 1.38,
+     "end": 10.31,
+     "label": [
+      39.0,
+      36.5
+     ]
+    },
+    {
+     "name": "Asur",
+     "color": "#b5302a",
+     "poly": [
+      [
+       42.4,
+       37.0
+      ],
+      [
+       44.5,
+       37.0
+      ],
+      [
+       44.8,
+       35.2
+      ],
+      [
+       43.8,
+       34.6
+      ],
+      [
+       42.4,
+       35.2
+      ]
+     ],
+     "start": 2.06,
+     "end": 10.31,
+     "label": [
+      43.6,
+      36.0
+     ]
+    },
+    {
+     "name": "Asur",
+     "color": "#b5302a",
+     "poly": [
+      [
+       38.0,
+       37.8
+      ],
+      [
+       42.5,
+       38.0
+      ],
+      [
+       44.8,
+       37.0
+      ],
+      [
+       45.0,
+       34.6
+      ],
+      [
+       43.0,
+       34.0
+      ],
+      [
+       40.0,
+       34.6
+      ],
+      [
+       38.0,
+       36.2
+      ]
+     ],
+     "start": 10.31,
+     "label": [
+      41.5,
+      36.2
+     ]
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.26,
+      35.46
+     ],
+     "label": "Aşşur",
+     "start": 0.82,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      40.07,
+      36.85
+     ],
+     "label": "Waşukanni (?)",
+     "start": 1.65,
+     "side": "left"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.69,
+     "text": "MÖ ~1450"
+    },
+    {
+     "t": 10.31,
+     "text": "MÖ ~1300"
+    }
+   ],
+   "note": "Yaklaşık sınırlar",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      40.5,
+      36.3
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_nihriya": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 34.5,
+    "east": 44.5,
+    "south": 34.9875,
+    "north": 40.6125
+   },
+   "durationSec": 26.8,
+   "title": "Asur ile Hitit",
+   "subtitle": "Nihriya, MÖ ~1237",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.62,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 2.27,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "regions": [
+    {
+     "name": "Hitit",
+     "color": "#3f6fa0",
+     "poly": [
+      [
+       29.0,
+       41.5
+      ],
+      [
+       37.5,
+       41.5
+      ],
+      [
+       39.5,
+       39.0
+      ],
+      [
+       37.0,
+       36.5
+      ],
+      [
+       33.5,
+       36.5
+      ],
+      [
+       29.0,
+       38.0
+      ]
+     ],
+     "start": 1.24,
+     "label": [
+      33.8,
+      39.3
+     ]
+    },
+    {
+     "name": "Asur",
+     "color": "#b5302a",
+     "poly": [
+      [
+       38.0,
+       37.8
+      ],
+      [
+       42.5,
+       38.0
+      ],
+      [
+       44.8,
+       37.0
+      ],
+      [
+       45.0,
+       34.6
+      ],
+      [
+       43.0,
+       34.0
+      ],
+      [
+       40.0,
+       34.6
+      ],
+      [
+       38.0,
+       36.2
+      ]
+     ],
+     "start": 1.24,
+     "label": [
+      41.8,
+      35.8
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       43.26,
+       35.46
+      ],
+      [
+       42.2,
+       37.0
+      ],
+      [
+       40.3,
+       38.3
+      ]
+     ],
+     "color": "#b5302a",
+     "start": 4.13,
+     "duration": 8.26,
+     "label": "Tukulti-Ninurta",
+     "dashed": false
+    },
+    {
+     "points": [
+      [
+       34.62,
+       40.02
+      ],
+      [
+       37.0,
+       39.4
+      ],
+      [
+       39.3,
+       38.6
+      ]
+     ],
+     "color": "#3f6fa0",
+     "start": 5.16,
+     "duration": 7.85,
+     "label": "IV. Tuthalya",
+     "dashed": false
+    }
+   ],
+   "clashes": [
+    {
+     "at": [
+      40.3,
+      38.3
+     ],
+     "start": 14.04
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.26,
+      35.46
+     ],
+     "label": "Aşşur",
+     "start": 1.65,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      34.62,
+      40.02
+     ],
+     "label": "Hattuşa",
+     "start": 1.65,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      40.3,
+      38.3
+     ],
+     "label": "Nihriya (?)",
+     "start": 13.22,
+     "side": "right"
+    }
+   ],
+   "note": "Nihriya'nın yeri tartışmalıdır",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      39.0,
+      38.0
+     ],
+     "zoom": 1.0
+    },
+    {
+     "t": 14.46,
+     "center": [
+      40.3,
+      38.2
+     ],
+     "zoom": 1.5
+    }
+   ]
+  },
+  "m_kalhu": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 42.05,
+    "east": 44.45,
+    "south": 35.325,
+    "north": 36.675
+   },
+   "durationSec": 21.7,
+   "title": "Asur'un Kalbi",
+   "subtitle": "Dicle boyunca dört başkent",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.5,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 1.84,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.26,
+      35.46
+     ],
+     "label": "Aşşur",
+     "start": 1.34,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      43.33,
+      36.1
+     ],
+     "label": "Kalhu (Nemrut)",
+     "start": 5.85,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      43.23,
+      36.51
+     ],
+     "label": "Dur-Şarrukin (Horsabad)",
+     "start": 10.86,
+     "side": "right"
+    },
+    {
+     "at": [
+      43.15,
+      36.36
+     ],
+     "label": "Ninova",
+     "start": 14.21,
+     "major": true,
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      43.9,
+      35.6
+     ],
+     "text": "MÖ 879",
+     "start": 6.35,
+     "kind": "land"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.84,
+     "text": "MÖ 883"
+    }
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      43.25,
+      35.8
+     ],
+     "zoom": 1.0
+    },
+    {
+     "t": 15.04,
+     "center": [
+      43.25,
+      36.2
+     ],
+     "zoom": 1.3
+    }
+   ]
+  },
+  "m_karkar": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 34.5,
+    "east": 44.5,
+    "south": 32.6875,
+    "north": 38.3125
+   },
+   "durationSec": 20.8,
+   "title": "Batıya Doğru",
+   "subtitle": "III. Salmanasar ve Karkar, MÖ 853",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.45,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 1.63,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "regions": [
+    {
+     "name": "Asur",
+     "color": "#b5302a",
+     "poly": [
+      [
+       37.8,
+       37.9
+      ],
+      [
+       43.0,
+       38.0
+      ],
+      [
+       45.5,
+       36.5
+      ],
+      [
+       45.5,
+       34.0
+      ],
+      [
+       42.5,
+       33.6
+      ],
+      [
+       39.0,
+       34.5
+      ],
+      [
+       37.6,
+       36.2
+      ]
+     ],
+     "start": 1.19,
+     "label": [
+      41.8,
+      36.0
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       43.33,
+       36.1
+      ],
+      [
+       41.0,
+       36.6
+      ],
+      [
+       38.04,
+       36.83
+      ],
+      [
+       37.0,
+       36.3
+      ],
+      [
+       36.33,
+       35.78
+      ]
+     ],
+     "color": "#b5302a",
+     "start": 2.97,
+     "duration": 7.42,
+     "label": "Asur ordusu",
+     "dashed": false
+    },
+    {
+     "points": [
+      [
+       36.29,
+       33.51
+      ],
+      [
+       36.3,
+       34.8
+      ],
+      [
+       36.32,
+       35.6
+      ]
+     ],
+     "color": "#6b4f8f",
+     "start": 5.19,
+     "duration": 5.19,
+     "label": "Birleşik ordu",
+     "dashed": false
+    }
+   ],
+   "clashes": [
+    {
+     "at": [
+      36.33,
+      35.78
+     ],
+     "start": 11.13
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.33,
+      36.1
+     ],
+     "label": "Kalhu",
+     "start": 1.19,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      36.33,
+      35.78
+     ],
+     "label": "Karkar",
+     "start": 10.09,
+     "side": "left"
+    },
+    {
+     "at": [
+      36.29,
+      33.51
+     ],
+     "label": "Şam",
+     "start": 4.75,
+     "side": "left"
+    },
+    {
+     "at": [
+      40.86,
+      37.85
+     ],
+     "label": "Kurkh (Üçtepe, Diyarbakır)",
+     "start": 14.84,
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      34.0,
+      34.0
+     ],
+     "text": "Akdeniz",
+     "start": 0.59,
+     "kind": "sea"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.74,
+     "text": "MÖ 853"
+    }
+   ],
+   "note": "Yaklaşık sınırlar",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      39.5,
+      35.5
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_urartu": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 40.8,
+    "east": 46.8,
+    "south": 36.1125,
+    "north": 39.4875
+   },
+   "durationSec": 20.1,
+   "title": "Urartu Seferi",
+   "subtitle": "II. Sargon, MÖ 714",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.43,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 1.58,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "regions": [
+    {
+     "name": "Urartu",
+     "color": "#5f8f4e",
+     "poly": [
+      [
+       41.5,
+       40.6
+      ],
+      [
+       45.5,
+       40.6
+      ],
+      [
+       46.0,
+       38.6
+      ],
+      [
+       44.5,
+       37.7
+      ],
+      [
+       42.0,
+       38.1
+      ]
+     ],
+     "start": 1.15,
+     "label": [
+      43.6,
+      39.6
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       43.33,
+       36.1
+      ],
+      [
+       44.4,
+       36.4
+      ],
+      [
+       45.8,
+       37.4
+      ],
+      [
+       45.6,
+       38.4
+      ],
+      [
+       44.9,
+       37.4
+      ],
+      [
+       44.55,
+       36.72
+      ]
+     ],
+     "color": "#b5302a",
+     "start": 2.87,
+     "duration": 9.31,
+     "label": "Asur ordusu",
+     "dashed": true
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.33,
+      36.1
+     ],
+     "label": "Kalhu",
+     "start": 1.15,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      43.35,
+      38.5
+     ],
+     "label": "Tuşpa (Van)",
+     "start": 1.72,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      44.55,
+      36.72
+     ],
+     "label": "Musasir (?)",
+     "start": 11.75,
+     "side": "right"
+    }
+   ],
+   "clashes": [
+    {
+     "at": [
+      44.55,
+      36.72
+     ],
+     "start": 12.61
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      43.3,
+      38.85
+     ],
+     "text": "Van Gölü",
+     "start": 0.86,
+     "kind": "sea"
+    }
+   ],
+   "note": "Güzergâh ve Musasir'in yeri yaklaşıktır",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      43.8,
+      37.8
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_tabal": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 33.0,
+    "east": 42.0,
+    "south": 35.0688,
+    "north": 40.1313
+   },
+   "durationSec": 20.0,
+   "title": "Tabal",
+   "subtitle": "II. Sargon'un son seferi, MÖ 705",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.5,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 1.84,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "regions": [
+    {
+     "name": "Tabal",
+     "color": "#3f6fa0",
+     "poly": [
+      [
+       33.8,
+       39.3
+      ],
+      [
+       37.0,
+       39.4
+      ],
+      [
+       37.4,
+       37.6
+      ],
+      [
+       34.2,
+       37.4
+      ]
+     ],
+     "start": 1.34,
+     "label": [
+      35.5,
+      38.5
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       43.33,
+       36.1
+      ],
+      [
+       40.5,
+       37.0
+      ],
+      [
+       38.0,
+       37.2
+      ],
+      [
+       36.6,
+       37.9
+      ]
+     ],
+     "color": "#b5302a",
+     "start": 3.34,
+     "duration": 9.19,
+     "label": "Asur ordusu",
+     "dashed": true
+    }
+   ],
+   "clashes": [
+    {
+     "at": [
+      36.4,
+      38.0
+     ],
+     "start": 13.03
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.33,
+      36.1
+     ],
+     "label": "Kalhu",
+     "start": 1.34,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      35.64,
+      38.85
+     ],
+     "label": "Kayseri",
+     "start": 1.67,
+     "side": "left"
+    }
+   ],
+   "note": "Savaşın yeri bilinmiyor",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      38.5,
+      37.4
+     ],
+     "zoom": 1.0
+    },
+    {
+     "t": 13.37,
+     "center": [
+      36.5,
+      38.0
+     ],
+     "zoom": 1.5
+    }
+   ]
+  },
+  "m_ninova": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 42.45,
+    "east": 43.95,
+    "south": 35.7781,
+    "north": 36.6219
+   },
+   "durationSec": 16.3,
+   "title": "Ninova",
+   "subtitle": "Sanherib'in başkenti, MÖ 705–612",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.41,
+     "labelAt": [
+      43.3,
+      36.0
+     ]
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.15,
+      36.36
+     ],
+     "label": "Ninova",
+     "start": 1.09,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      43.23,
+      36.51
+     ],
+     "label": "Dur-Şarrukin",
+     "start": 2.71,
+     "side": "right"
+    },
+    {
+     "at": [
+      43.33,
+      36.1
+     ],
+     "label": "Kalhu",
+     "start": 3.53,
+     "side": "right"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       43.45,
+       36.75
+      ],
+      [
+       43.3,
+       36.6
+      ],
+      [
+       43.15,
+       36.36
+      ]
+     ],
+     "color": "#8a6a3a",
+     "start": 6.11,
+     "duration": 4.75,
+     "label": "Sanherib'in kanalları (Jerwan)",
+     "dashed": true
+    }
+   ],
+   "note": "Kanal güzergâhı yaklaşıktır",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      43.2,
+      36.3
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_misir": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 28.5,
+    "east": 48.5,
+    "south": 27.875,
+    "north": 39.125
+   },
+   "durationSec": 19.4,
+   "title": "En Geniş Sınırlar",
+   "subtitle": "Esarhaddon ve Mısır, MÖ 671",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.39,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 1.42,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "regions": [
+    {
+     "name": "Asur İmparatorluğu",
+     "color": "#b5302a",
+     "poly": [
+      [
+       30.2,
+       31.4
+      ],
+      [
+       31.0,
+       29.4
+      ],
+      [
+       32.6,
+       29.6
+      ],
+      [
+       34.9,
+       31.0
+      ],
+      [
+       35.8,
+       34.0
+      ],
+      [
+       35.9,
+       36.0
+      ],
+      [
+       35.2,
+       37.2
+      ],
+      [
+       37.0,
+       38.2
+      ],
+      [
+       42.0,
+       38.1
+      ],
+      [
+       44.6,
+       37.6
+      ],
+      [
+       46.8,
+       35.5
+      ],
+      [
+       47.8,
+       33.0
+      ],
+      [
+       48.0,
+       31.2
+      ],
+      [
+       47.4,
+       30.1
+      ],
+      [
+       45.0,
+       31.4
+      ],
+      [
+       41.5,
+       33.0
+      ],
+      [
+       38.6,
+       33.2
+      ],
+      [
+       36.2,
+       31.0
+      ],
+      [
+       33.0,
+       30.6
+      ]
+     ],
+     "start": 10.35,
+     "label": [
+      40.5,
+      34.8
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       43.15,
+       36.36
+      ],
+      [
+       40.0,
+       36.4
+      ],
+      [
+       38.04,
+       36.83
+      ],
+      [
+       36.29,
+       33.51
+      ],
+      [
+       34.6,
+       31.2
+      ],
+      [
+       32.6,
+       30.9
+      ],
+      [
+       31.25,
+       29.85
+      ]
+     ],
+     "color": "#b5302a",
+     "start": 1.94,
+     "duration": 7.76,
+     "label": "Asur ordusu",
+     "dashed": false
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.15,
+      36.36
+     ],
+     "label": "Ninova",
+     "start": 1.04,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      31.25,
+      29.85
+     ],
+     "label": "Memfis",
+     "start": 9.32,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      44.42,
+      32.54
+     ],
+     "label": "Babil",
+     "start": 11.65,
+     "side": "right"
+    },
+    {
+     "at": [
+      35.23,
+      31.78
+     ],
+     "label": "Kudüs",
+     "start": 12.16,
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      34.0,
+      34.0
+     ],
+     "text": "Akdeniz",
+     "start": 0.52,
+     "kind": "sea"
+    },
+    {
+     "at": [
+      49.6,
+      28.6
+     ],
+     "text": "Basra Körfezi",
+     "start": 0.52,
+     "kind": "sea"
+    },
+    {
+     "at": [
+      36.0,
+      39.3
+     ],
+     "text": "Anadolu",
+     "start": 0.52,
+     "kind": "land"
+    },
+    {
+     "at": [
+      30.6,
+      27.8
+     ],
+     "text": "Mısır",
+     "start": 7.76,
+     "kind": "land"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.65,
+     "text": "MÖ 671"
+    }
+   ],
+   "note": "Yaklaşık sınırlar",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      40.0,
+      34.5
+     ],
+     "zoom": 1.1
+    },
+    {
+     "t": 9.71,
+     "center": [
+      37.5,
+      33.2
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_elam": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 41.0,
+    "east": 50.0,
+    "south": 30.9688,
+    "north": 36.0312
+   },
+   "durationSec": 9.4,
+   "title": "Kardeş Savaşı ve Elam",
+   "subtitle": "MÖ 652–647",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.22,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 0.8,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "regions": [
+    {
+     "name": "Babil",
+     "color": "#c99a2e",
+     "poly": [
+      [
+       43.4,
+       33.7
+      ],
+      [
+       45.8,
+       33.1
+      ],
+      [
+       47.6,
+       31.0
+      ],
+      [
+       46.0,
+       30.4
+      ],
+      [
+       44.0,
+       31.8
+      ]
+     ],
+     "start": 0.73,
+     "label": [
+      45.3,
+      32.3
+     ]
+    },
+    {
+     "name": "Elam",
+     "color": "#7a5a9a",
+     "poly": [
+      [
+       47.6,
+       33.5
+      ],
+      [
+       50.5,
+       32.6
+      ],
+      [
+       50.0,
+       30.0
+      ],
+      [
+       48.0,
+       30.4
+      ]
+     ],
+     "start": 3.99,
+     "label": [
+      49.0,
+      31.6
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       43.15,
+       36.36
+      ],
+      [
+       43.8,
+       34.5
+      ],
+      [
+       44.42,
+       32.54
+      ]
+     ],
+     "color": "#b5302a",
+     "start": 1.45,
+     "duration": 2.18,
+     "label": "Babil kuşatması",
+     "dashed": false
+    },
+    {
+     "points": [
+      [
+       44.42,
+       32.54
+      ],
+      [
+       46.5,
+       32.6
+      ],
+      [
+       48.26,
+       32.19
+      ]
+     ],
+     "color": "#b5302a",
+     "start": 4.72,
+     "duration": 2.54,
+     "label": "Susa'ya",
+     "dashed": false
+    }
+   ],
+   "clashes": [
+    {
+     "at": [
+      44.42,
+      32.54
+     ],
+     "start": 3.63
+    },
+    {
+     "at": [
+      48.26,
+      32.19
+     ],
+     "start": 7.41
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.15,
+      36.36
+     ],
+     "label": "Ninova",
+     "start": 0.44,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      44.42,
+      32.54
+     ],
+     "label": "Babil",
+     "start": 0.73,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      48.26,
+      32.19
+     ],
+     "label": "Susa",
+     "start": 4.21,
+     "major": true,
+     "side": "right"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.36,
+     "text": "MÖ 652"
+    },
+    {
+     "t": 4.72,
+     "text": "MÖ ~647"
+    }
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      45.5,
+      33.5
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_cokus": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 40.5,
+    "east": 49.5,
+    "south": 31.9688,
+    "north": 37.0312
+   },
+   "durationSec": 24.8,
+   "title": "Asur'un Çöküşü",
+   "subtitle": "MÖ 614–612",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.5,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 1.82,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "regions": [
+    {
+     "name": "Medler",
+     "color": "#8a6a3a",
+     "poly": [
+      [
+       46.5,
+       37.6
+      ],
+      [
+       50.5,
+       37.2
+      ],
+      [
+       51.0,
+       34.0
+      ],
+      [
+       47.6,
+       33.6
+      ],
+      [
+       46.0,
+       35.0
+      ]
+     ],
+     "start": 1.32,
+     "label": [
+      48.6,
+      35.8
+     ]
+    },
+    {
+     "name": "Babil",
+     "color": "#c99a2e",
+     "poly": [
+      [
+       43.4,
+       33.7
+      ],
+      [
+       45.8,
+       33.1
+      ],
+      [
+       47.6,
+       31.0
+      ],
+      [
+       46.0,
+       30.4
+      ],
+      [
+       44.0,
+       31.8
+      ]
+     ],
+     "start": 1.32,
+     "label": [
+      45.3,
+      32.3
+     ]
+    },
+    {
+     "name": "Asur",
+     "color": "#b5302a",
+     "poly": [
+      [
+       42.4,
+       37.0
+      ],
+      [
+       44.5,
+       37.0
+      ],
+      [
+       44.8,
+       35.2
+      ],
+      [
+       43.8,
+       34.6
+      ],
+      [
+       42.4,
+       35.2
+      ]
+     ],
+     "start": 1.32,
+     "label": [
+      43.6,
+      36.0
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       48.51,
+       34.8
+      ],
+      [
+       46.0,
+       35.4
+      ],
+      [
+       43.26,
+       35.46
+      ]
+     ],
+     "color": "#8a6a3a",
+     "start": 3.3,
+     "duration": 5.78,
+     "label": "Medler",
+     "dashed": false
+    },
+    {
+     "points": [
+      [
+       44.42,
+       32.54
+      ],
+      [
+       43.8,
+       34.0
+      ],
+      [
+       43.5,
+       35.6
+      ],
+      [
+       43.15,
+       36.36
+      ]
+     ],
+     "color": "#c99a2e",
+     "start": 10.73,
+     "duration": 5.78,
+     "label": "Babil",
+     "dashed": false
+    },
+    {
+     "points": [
+      [
+       43.26,
+       35.46
+      ],
+      [
+       43.4,
+       36.0
+      ],
+      [
+       43.15,
+       36.36
+      ]
+     ],
+     "color": "#8a6a3a",
+     "start": 11.56,
+     "duration": 4.95,
+     "dashed": false
+    }
+   ],
+   "clashes": [
+    {
+     "at": [
+      43.26,
+      35.46
+     ],
+     "start": 9.25
+    },
+    {
+     "at": [
+      43.15,
+      36.36
+     ],
+     "start": 17.17
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.26,
+      35.46
+     ],
+     "label": "Aşşur",
+     "start": 0.99,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      43.15,
+      36.36
+     ],
+     "label": "Ninova",
+     "start": 0.99,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      48.51,
+      34.8
+     ],
+     "label": "Ekbatana",
+     "start": 1.98,
+     "side": "right"
+    },
+    {
+     "at": [
+      44.42,
+      32.54
+     ],
+     "label": "Babil",
+     "start": 1.98,
+     "side": "left"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.83,
+     "text": "MÖ 614"
+    },
+    {
+     "t": 10.73,
+     "text": "MÖ 612"
+    }
+   ],
+   "note": "Yaklaşık sınırlar",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      45.5,
+      34.3
+     ],
+     "zoom": 1.0
+    },
+    {
+     "t": 15.69,
+     "center": [
+      43.4,
+      35.9
+     ],
+     "zoom": 1.6
+    }
+   ]
+  },
+  "m_harran": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 36.5,
+    "east": 43.5,
+    "south": 34.4312,
+    "north": 38.3687
+   },
+   "durationSec": 10.2,
+   "title": "Son Direniş",
+   "subtitle": "Harran ve Kargamış, MÖ 610–605",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.23,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 0.86,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       43.15,
+       36.36
+      ],
+      [
+       41.5,
+       36.6
+      ],
+      [
+       39.03,
+       36.86
+      ]
+     ],
+     "color": "#b5302a",
+     "start": 0.78,
+     "duration": 2.74,
+     "label": "Asur'un kalanları",
+     "dashed": true
+    },
+    {
+     "points": [
+      [
+       36.5,
+       33.5
+      ],
+      [
+       37.0,
+       35.5
+      ],
+      [
+       38.04,
+       36.83
+      ]
+     ],
+     "color": "#d0a040",
+     "start": 3.52,
+     "duration": 2.34,
+     "label": "Mısır ordusu",
+     "dashed": false
+    },
+    {
+     "points": [
+      [
+       44.42,
+       32.54
+      ],
+      [
+       41.0,
+       34.4
+      ],
+      [
+       39.0,
+       35.9
+      ],
+      [
+       38.04,
+       36.83
+      ]
+     ],
+     "color": "#c99a2e",
+     "start": 5.47,
+     "duration": 2.74,
+     "label": "Babil ordusu",
+     "dashed": false
+    }
+   ],
+   "clashes": [
+    {
+     "at": [
+      39.03,
+      36.86
+     ],
+     "start": 3.6
+    },
+    {
+     "at": [
+      38.04,
+      36.83
+     ],
+     "start": 8.44
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.15,
+      36.36
+     ],
+     "label": "Ninova",
+     "start": 0.47,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      39.03,
+      36.86
+     ],
+     "label": "Harran (Şanlıurfa)",
+     "start": 0.78,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      38.04,
+      36.83
+     ],
+     "label": "Kargamış (Gaziantep)",
+     "start": 3.75,
+     "major": true,
+     "side": "left"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.39,
+     "text": "MÖ 610"
+    },
+    {
+     "t": 5.47,
+     "text": "MÖ 605"
+    }
+   ],
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      40.5,
+      36.4
+     ],
+     "zoom": 1.0
+    },
+    {
+     "t": 7.03,
+     "center": [
+      38.6,
+      36.8
+     ],
+     "zoom": 1.5
+    }
+   ]
+  },
+  "m_eyalet": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 31.0,
+    "east": 49.0,
+    "south": 28.9375,
+    "north": 39.0625
+   },
+   "durationSec": 24.3,
+   "title": "Eyaletler ve Ulak Yolları",
+   "subtitle": "Asur yönetim düzeni",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.52,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       38.8,
+       38.8
+      ],
+      [
+       38.3,
+       37.5
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 1.91,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "regions": [
+    {
+     "name": "Asur İmparatorluğu",
+     "color": "#b5302a",
+     "poly": [
+      [
+       30.2,
+       31.4
+      ],
+      [
+       31.0,
+       29.4
+      ],
+      [
+       32.6,
+       29.6
+      ],
+      [
+       34.9,
+       31.0
+      ],
+      [
+       35.8,
+       34.0
+      ],
+      [
+       35.9,
+       36.0
+      ],
+      [
+       35.2,
+       37.2
+      ],
+      [
+       37.0,
+       38.2
+      ],
+      [
+       42.0,
+       38.1
+      ],
+      [
+       44.6,
+       37.6
+      ],
+      [
+       46.8,
+       35.5
+      ],
+      [
+       47.8,
+       33.0
+      ],
+      [
+       48.0,
+       31.2
+      ],
+      [
+       47.4,
+       30.1
+      ],
+      [
+       45.0,
+       31.4
+      ],
+      [
+       41.5,
+       33.0
+      ],
+      [
+       38.6,
+       33.2
+      ],
+      [
+       36.2,
+       31.0
+      ],
+      [
+       33.0,
+       30.6
+      ]
+     ],
+     "start": 1.39,
+     "label": [
+      40.5,
+      34.8
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       43.15,
+       36.36
+      ],
+      [
+       39.03,
+       36.86
+      ],
+      [
+       38.04,
+       36.83
+      ],
+      [
+       36.29,
+       33.51
+      ]
+     ],
+     "color": "#c99a2e",
+     "start": 5.21,
+     "duration": 6.94,
+     "dashed": true
+    },
+    {
+     "points": [
+      [
+       43.15,
+       36.36
+      ],
+      [
+       43.26,
+       35.46
+      ],
+      [
+       44.42,
+       32.54
+      ]
+     ],
+     "color": "#c99a2e",
+     "start": 6.94,
+     "duration": 5.21,
+     "dashed": true
+    },
+    {
+     "points": [
+      [
+       43.15,
+       36.36
+      ],
+      [
+       44.0,
+       37.2
+      ],
+      [
+       43.35,
+       38.5
+      ]
+     ],
+     "color": "#c99a2e",
+     "start": 8.67,
+     "duration": 4.34,
+     "dashed": true
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      43.15,
+      36.36
+     ],
+     "label": "Ninova",
+     "start": 1.04,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      39.03,
+      36.86
+     ],
+     "label": "Harran",
+     "start": 6.07,
+     "side": "right"
+    },
+    {
+     "at": [
+      36.29,
+      33.51
+     ],
+     "label": "Şam",
+     "start": 11.28,
+     "side": "left"
+    },
+    {
+     "at": [
+      44.42,
+      32.54
+     ],
+     "label": "Babil",
+     "start": 11.28,
+     "side": "right"
+    },
+    {
+     "at": [
+      38.04,
+      36.83
+     ],
+     "label": "Kargamış",
+     "start": 8.67,
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      34.0,
+      34.0
+     ],
+     "text": "Akdeniz",
+     "start": 0.69,
+     "kind": "sea"
+    },
+    {
+     "at": [
+      49.6,
+      28.6
+     ],
+     "text": "Basra Körfezi",
+     "start": 0.69,
+     "kind": "sea"
+    }
+   ],
+   "note": "Yaklaşık sınırlar ve güzergâhlar",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      40.0,
+      34.0
+     ],
+     "zoom": 1.0
+    }
+   ]
+  }
+ },
  "chapters": [
   {
    "title": "Giriş",
@@ -94,7 +4252,24 @@
      "text": "[sakin] Milattan önce dört yüz bir yılında, yorgun bir Yunan ordusu Dicle Nehri boyunca kuzeye yürüyordu. Komutanlarından biri, Ksenefon, yolda gördüklerini not aldı. Nehrin kıyısında dev surlarla çevrili, terk edilmiş iki şehirden geçtiler. Surların yüksekliği onları şaşırttı. [duraksama 0.8] Ama Ksenefon bu şehirleri kimin kurduğunu bilmiyordu. Yanındakiler de bilmiyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "nehir_gunbatimi",
+       "start": 0.0
+      },
+      {
+       "image": "ninova_kapi",
+       "move": "in",
+       "label": {
+        "title": "NİNOVA",
+        "subtitle": "MUSUL, IRAK"
+       }
+      },
+      {
+       "image": "ninova_nergal",
+       "move": "left"
+      },
+      {
+       "stock": "col_ruzgar",
+       "start": 4.0
       }
      ]
     },
@@ -102,7 +4277,24 @@
      "text": "[hayret] Oysa bu şehirlerden biri, yalnızca iki yüz yıl önce, dünyanın en büyük imparatorluğunun başkentiydi. Adı Ninova'ydı. Ve bu imparatorluk, Mısır'dan İran'a, Anadolu'dan Basra Körfezi'ne kadar uzanan toprakları yöneten ilk büyük gücün merkeziydi. İki yüz yıl içinde adı bile unutulmuştu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "lamassu_yan",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.35
+       ]
+      },
+      {
+       "image": "lamassu1",
+       "move": "out"
+      },
+      {
+       "image": "lamassu_yuz",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.45
+       ]
       }
      ]
     },
@@ -110,7 +4302,20 @@
      "text": "Bu, Asurluların hikâyesi. Düşmanlarına korku salmayı bir devlet politikası hâline getiren, ama aynı zamanda dünyanın ilk büyük kütüphanelerinden birini kuran bir halkın hikâyesi. [duraksama 0.6] Gılgamış Destanı'nı bize ulaştıran tabletler onların sarayından çıktı. Anadolu'nun ilk yazılı belgelerini onların tüccarları yazdı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "laki3",
+       "move": "right"
+      },
+      {
+       "image": "aslan_genis",
+       "move": "in"
+      },
+      {
+       "image": "tufan1",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.45
+       ]
       }
      ]
     },
@@ -118,7 +4323,20 @@
      "text": "Bu yolculukta, Kayseri'de dört bin yıllık mektuplar okuyacağız. Altmış dokuz bin kişilik bir ziyafete katılacağız. Bir kralın ölümünden korkup yerine sahte bir kral oturttuğu günlere tanıklık edeceğiz. [ağır] Ve dünyanın ilk süper gücünün, birkaç yıl içinde nasıl yok olduğunu göreceğiz. Ama önce, küçük bir şehre gidelim. Dicle'nin kıyısında, bir tanrıyla aynı adı taşıyan bir şehre.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kt1",
+       "move": "in"
+      },
+      {
+       "image": "asurnasirpal_met",
+       "move": "left"
+      },
+      {
+       "image": "karaciger",
+       "move": "in"
+      },
+      {
+       "image": "ninova_kapi2",
+       "move": "out"
       }
      ]
     }
@@ -132,7 +4350,8 @@
      "text": "[sakin] Aşşur, Dicle Nehri'nin batı kıyısında, bir kayalığın üzerine kurulmuş küçük bir şehirdi. Şehrin tanrısının adı da Aşşur'du. Bu şehrin halkına, binlerce yıl sonra, onun adıyla Asurlular denecekti. Ama hikâyenin başında Asurlular ne fatih ne de imparatordu. Onlar tüccardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_kervan",
+       "transition": "dissolve"
       }
      ]
     },
@@ -140,7 +4359,24 @@
      "text": "Milattan önce yaklaşık bin dokuz yüz elli ile bin yedi yüz elli yılları arasında, Asurlu tüccarlar eşek kervanlarıyla yüzlerce kilometre yol yürüyüp Anadolu'ya geldi. Getirdikleri mallar kalay ve kumaştı. Kalay, bronz yapmak için gerekliydi ve Anadolu'da azdı. Dönüşte yanlarında gümüş ve altın götürüyorlardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kultepe_saray",
+       "move": "in",
+       "label": {
+        "title": "KÜLTEPE (KANİŞ)",
+        "subtitle": "KAYSERİ"
+       }
+      },
+      {
+       "image": "kultepe_cesme",
+       "move": "right"
+      },
+      {
+       "image": "kultepe_kap",
+       "move": "in"
+      },
+      {
+       "stock": "bugday_ruzgar",
+       "start": 0.0
       }
      ]
     },
@@ -148,7 +4384,24 @@
      "text": "Bu ticaretin merkezi, bugün Kayseri yakınlarındaki Kültepe'de, antik adı Kaniş olan şehirdi. Asurlu tüccarlar burada kendi mahallelerini kurdu ve evlerinde, Aşşur'daki aileleriyle yazıştıkları mektupları sakladı. [hayret] Kazılarda bu mektuplardan ve belgelerden yirmi binden fazlası bulundu. Bunlar, Anadolu'da yazılmış bilinen en eski belgeler.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kultepe_tabletler",
+       "move": "in",
+       "label": {
+        "title": "KÜLTEPE TABLETLERİ",
+        "subtitle": "ANADOLU MEDENİYETLERİ MÜZESİ"
+       }
+      },
+      {
+       "image": "kt1",
+       "move": "left"
+      },
+      {
+       "image": "zarf2",
+       "move": "in"
+      },
+      {
+       "image": "kt2",
+       "move": "out"
       }
      ]
     },
@@ -156,7 +4409,20 @@
      "text": "Mektupların bir kısmını Aşşur'da kalan kadınlar yazmıştı. Evde kumaş dokuyan, kervana mal gönderen, hesap soran kadınlar. Bir mektupta bir kadın, kocasına gönderdiği kumaşların parasının hâlâ gelmediğinden yakınır. [duraksama 0.6] Dört bin yıl önce, bir ev ekonomisinin bütün dertleri bu küçük kil tabletlerde duruyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kt_mektup",
+       "move": "in"
+      },
+      {
+       "image": "kt_vasiyet",
+       "move": "right"
+      },
+      {
+       "image": "zarf1",
+       "move": "in"
+      },
+      {
+       "image": "kt_zarf",
+       "move": "out"
       }
      ]
     },
@@ -164,14 +4430,28 @@
      "text": "Bu dönemde Aşşur'un büyük bir ordusu yoktu. Gücü, ticaret ağından geliyordu. Ama Mezopotamya'nın kuzeyi, büyük güçlerin çarpıştığı bir yerdi. Ve Asurlular, hayatta kalmak için yalnızca tüccar olmanın yetmeyeceğini zamanla öğrenecekti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kultepe_cesme",
+       "move": "out",
+       "focus": [
+        0.4,
+        0.5
+       ]
+      },
+      {
+       "stock": "harabe_gunbatimi",
+       "start": 10.0
+      },
+      {
+       "image": "zarf3",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM I",
-    "date": "MÖ 2000–1750 · Aşşur ve Kaniş"
+    "date": "MÖ 2000–1750 · Aşşur ve Kaniş",
+    "image": "kt1"
    },
    "music": "derin"
   },
@@ -182,7 +4462,8 @@
      "text": "[sakin] Milattan önce on beşinci yüzyılda Aşşur, kuzeyde güçlü bir krallık olan Mitanni'nin gölgesinde kalmıştı. Ama Mitanni zayıflayınca, Aşşur'un kralları başlarını kaldırdı. Bunlardan biri, Aşşur-uballit, kendini artık \"büyük kral\" olarak görüyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_mitanni",
+       "transition": "dissolve"
       }
      ]
     },
@@ -190,7 +4471,24 @@
      "text": "[hayret] Aşşur-uballit, Mısır firavununa mektup yazdı. Bu mektuplar, Mısır'daki Amarna arşivinde bulundu. Bir mektubunda firavundan altın istiyor ve şöyle diyor: Sizin ülkenizde altın toprak kadar boldur. Asur artık uluslararası diplomasinin içindeydi; Mısır, Babil ve Hititlerle aynı masaya oturmak istiyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "amarna1",
+       "move": "in",
+       "label": {
+        "title": "AMARNA MEKTUBU",
+        "subtitle": "AŞŞUR-UBALLİT'TEN FİRAVUNA"
+       }
+      },
+      {
+       "image": "amarna2",
+       "move": "left"
+      },
+      {
+       "image": "amarna1",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.4
+       ]
       }
      ]
     },
@@ -198,7 +4496,8 @@
      "text": "Bir yüzyıl sonra, I. Tukulti-Ninurta döneminde Asur, Hitit İmparatorluğu'yla da karşı karşıya geldi. Asur kayıtlarına göre, Nihriya denen yerde Hitit ordusunu yendi ve binlerce esir aldı. Hititler bu yenilgiyi kendi kayıtlarında da anar. [duraksama 0.6] Aynı kral, Babil'i ele geçirdi ve Babil'in baş tanrısının heykelini Aşşur'a götürdü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_nihriya",
+       "transition": "dissolve"
       }
      ]
     },
@@ -206,7 +4505,20 @@
      "text": "Bu dönemden Asur yasaları da kaldı. Bu yasalar, Sümer ve Babil yasalarına göre çok daha serttir. Ama Tukulti-Ninurta'nın sonu da sertti. Kendi oğullarından biri ona karşı ayaklandı ve kral öldürüldü. Asur, ilk büyük yükselişinden sonra yeniden içine kapandı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "orta_tablet",
+       "move": "in"
+      },
+      {
+       "image": "tukulti",
+       "move": "right",
+       "label": {
+        "title": "I. TUKULTİ-NİNURTA'NIN SUNAĞI",
+        "subtitle": "İSTANBUL"
+       }
+      },
+      {
+       "image": "tukulti2",
+       "move": "in"
       }
      ]
     },
@@ -214,14 +4526,24 @@
      "text": "Milattan önce on ikinci yüzyılın sonlarında, büyük bir karışıklık dönemi başladı. Hitit İmparatorluğu çöktü. Mısır geriledi. Arami kabileleri Suriye çöllerinden Mezopotamya'ya yayıldı. [ağır] Asur yok olmadı, ama yaklaşık iki yüz yıl boyunca kendi çekirdek topraklarına sıkışıp kaldı. Bu sessizlik, çok daha büyük bir fırtınanın öncesiydi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "kurak_toprak",
+       "start": 0.0
+      },
+      {
+       "stock": "col_ruzgar",
+       "start": 10.0
+      },
+      {
+       "stock": "harabe_gunbatimi",
+       "start": 0.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM II",
-    "date": "MÖ 1400–1050 · Orta Asur Dönemi"
+    "date": "MÖ 1400–1050 · Orta Asur Dönemi",
+    "image": "amarna1"
    },
    "music": "agir"
   },
@@ -232,7 +4554,8 @@
      "text": "[sakin] Milattan önce dokuzuncu yüzyılın başında, II. Aşurnasirpal adında bir kral tahta çıktı. Asur'un yeniden yükselişi onunla başladı. Aşurnasirpal, yönetimini eski başkent Aşşur'dan kuzeye, Dicle kıyısındaki Kalhu şehrine taşıdı. Bu şehir bugün Nemrut adıyla bilinir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_kalhu",
+       "transition": "dissolve"
       }
      ]
     },
@@ -240,7 +4563,28 @@
      "text": "Kalhu'da devasa bir saray yaptırdı. Duvarları, kralı, tanrıları, kanatlı koruyucu ruhları ve savaş sahnelerini gösteren taş kabartmalarla kaplandı. Kapılarda, insan başlı, kanatlı dev boğa ve aslan heykelleri duruyordu. Asurlular bunlara lamassu diyordu. [duraksama 0.6] Saraya girenleri ve kötü ruhları karşılayan taş muhafızlar.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "asurnasirpal1",
+       "move": "in",
+       "label": {
+        "title": "II. AŞURNASİRPAL",
+        "subtitle": "IRAK MÜZESİ"
+       }
+      },
+      {
+       "image": "ruh1",
+       "move": "right"
+      },
+      {
+       "image": "apkallu1",
+       "move": "in"
+      },
+      {
+       "image": "lamassu_met",
+       "move": "out",
+       "label": {
+        "title": "LAMASSU",
+        "subtitle": "KAPI KORUYUCUSU"
+       }
       }
      ]
     },
@@ -248,7 +4592,20 @@
      "text": "[hayret] Saray bitince Aşurnasirpal büyük bir ziyafet verdi. Bu ziyafetin kaydı bir taşa kazındı. Yazıta göre ziyafete altmış dokuz bin beş yüz yetmiş dört kişi katıldı ve on gün sürdü. Taşta, kesilen öküzlerin, koyunların, içilen bira ve şarabın miktarı tek tek sayılır. Bu, belki de tarihin kaydı kalan en büyük sofralarından biri.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "asurnasirpal_met",
+       "move": "in"
+      },
+      {
+       "image": "ruh_yakin",
+       "move": "left"
+      },
+      {
+       "image": "apkallu2",
+       "move": "in"
+      },
+      {
+       "image": "asurnasirpal2",
+       "move": "out"
       }
      ]
     },
@@ -256,7 +4613,24 @@
      "text": "Ama aynı kral, yazıtlarında düşmanlarına ne yaptığını da gururla anlatıyordu. İsyan eden şehirlerin nasıl yakıldığını, esirlere nasıl davranıldığını ayrıntılarıyla yazdırdı. Bu yazıtlar yalnızca bir övünme değildi. [ağır] Bunlar, okuyan herkese gönderilen bir mesajdı: Asur'a karşı gelmenin bedeli ağırdır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "asurnasirpal2",
+       "move": "in",
+       "focus": [
+        0.4,
+        0.4
+       ]
+      },
+      {
+       "image": "suvari1",
+       "move": "right"
+      },
+      {
+       "image": "asurnasirpal1",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.35
+       ]
       }
      ]
     },
@@ -264,14 +4638,32 @@
      "text": "Kalhu'nun kabartmalarının bir kısmı bugün Londra'da, New York'ta ve dünyanın birçok müzesinde. Yerinde kalan kısmı ise çok daha acı bir kader yaşadı. İki bin on beş yılında, Irak'ı işgal eden bir terör örgütü, Nemrut harabelerinin büyük kısmını patlayıcılarla yıktı. Üç bin yıl ayakta kalan duvarlar birkaç günde yok edildi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "nemrut_kapi",
+       "move": "in"
+      },
+      {
+       "image": "lamassu_yan",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "stock": "harabe_gunbatimi",
+       "start": 6.0
+      },
+      {
+       "stock": "katman_toz",
+       "start": 0.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM III",
-    "date": "MÖ 883–859 · Kalhu"
+    "date": "MÖ 883–859 · Kalhu",
+    "image": "apkallu1"
    },
    "music": "tapinak"
   },
@@ -282,7 +4674,8 @@
      "text": "[sakin] Aşurnasirpal'in oğlu III. Salmanasar, neredeyse her yıl sefere çıktı. Milattan önce sekiz yüz elli üç yılında, Suriye'deki Karkar'da, birçok krallığın birleşik ordusuyla karşılaştı. Asur kaydına göre bu orduda İsrail kralı Ahab'ın iki bin savaş arabası da vardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_karkar",
+       "transition": "dissolve"
       }
      ]
     },
@@ -290,7 +4683,24 @@
      "text": "[hayret] Bu savaşı anlatan taş, Türkiye'de, Diyarbakır'ın Bismil ilçesine bağlı Üçtepe yakınlarında bulundu. Bugün British Museum'da. Taşta Salmanasar büyük bir zafer kazandığını söyler. Ama sonraki yıllarda aynı bölgeye tekrar tekrar sefer düzenlemek zorunda kalması, zaferin anlatıldığı kadar kesin olmadığını düşündürüyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kurkh1",
+       "move": "in",
+       "label": {
+        "title": "KURKH STELİ",
+        "subtitle": "ÜÇTEPE, DİYARBAKIR"
+       }
+      },
+      {
+       "image": "kurkh2",
+       "move": "left"
+      },
+      {
+       "image": "kurkh1",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.3
+       ]
       }
      ]
     },
@@ -298,7 +4708,28 @@
      "text": "Salmanasar'ın başka bir anıtı, Kara Dikilitaş, bugün de British Museum'da durur. Üzerinde, Asur kralının önünde yere kapanmış bir adam görülür. Yazıt onu İsrail kralı Yehu ya da onun adına gelen biri olarak tanıtır. [duraksama 0.6] Bu, bir İsrail kralının ya da temsilcisinin bilinen en eski tasvirlerinden biri.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "dikilitas",
+       "move": "in",
+       "label": {
+        "title": "KARA DİKİLİTAŞ",
+        "subtitle": "BRITISH MUSEUM"
+       }
+      },
+      {
+       "image": "yehu",
+       "move": "right"
+      },
+      {
+       "image": "yehu2",
+       "move": "in"
+      },
+      {
+       "image": "dikilitas",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.6
+       ]
       }
      ]
     },
@@ -306,7 +4737,28 @@
      "text": "Bir yüzyıl sonra, III. Tiglat-Pileser, Asur'u gerçek bir imparatorluğa dönüştürdü. Daha önce ordular çoğunlukla sefer mevsiminde toplanırdı. Tiglat-Pileser'in döneminde sürekli bir ordu oluşturulduğu düşünülüyor. Asur ordusu demir silahlar, tekerlekli koçbaşları, kuşatma kuleleri ve giderek büyüyen süvari birlikleriyle döneminin en güçlü askerî gücü hâline geldi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tp3",
+       "move": "in",
+       "label": {
+        "title": "III. TİGLAT-PİLESER",
+        "subtitle": "MÖ 745–727"
+       }
+      },
+      {
+       "image": "kusatma1",
+       "move": "right"
+      },
+      {
+       "image": "kusatma2",
+       "move": "in"
+      },
+      {
+       "image": "suvari2",
+       "move": "left"
+      },
+      {
+       "image": "migfer",
+       "move": "in"
       }
      ]
     },
@@ -314,14 +4766,28 @@
      "text": "Fethedilen topraklar artık yerel krallara bırakılmıyor, Asur valilerinin yönettiği eyaletlere bölünüyordu. Ve Asur, isyanları önlemek için toplu sürgün uyguladı. Fethedilen halkların bir kısmı, imparatorluğun başka bir ucuna taşındı. [ağır] Bazı tarihçilerin tahminine göre, üç yüz yıl içinde sürgün edilen insan sayısı milyonları bulabilir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "surgun1",
+       "move": "in"
+      },
+      {
+       "image": "surgun2",
+       "move": "right"
+      },
+      {
+       "image": "surgun3",
+       "move": "in"
+      },
+      {
+       "image": "tp3_saldiri",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM IV",
-    "date": "MÖ 858–727 · Asur Ordusu"
+    "date": "MÖ 858–727 · Asur Ordusu",
+    "image": "kusatma1"
    },
    "music": "karanlik"
   },
@@ -332,7 +4798,17 @@
      "text": "[sakin] Milattan önce yedi yüz yirmi iki yılında tahta çıkan II. Sargon, adını iki bin yıl önceki büyük Akad kralından almıştı. Sümerler bölümünde anlattığımız Sargon'dan. Bu ad bir iddiaydı: dünyanın kralı olmak.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "lamassu_louvre",
+       "move": "in",
+       "transition": "dissolve",
+       "label": {
+        "title": "DUR-ŞARRUKİN LAMASSULARI",
+        "subtitle": "LOUVRE"
+       }
+      },
+      {
+       "image": "sargon1",
+       "move": "out"
       }
      ]
     },
@@ -340,7 +4816,16 @@
      "text": "Sargon'un en ünlü seferi, kuzeydeki büyük rakibine, Urartu'ya karşıydı. Urartu, bugünkü Van Gölü çevresinde güçlü bir krallıktı. Milattan önce yedi yüz on dört yılında Sargon, dağları aşarak Urartu'ya girdi ve Musasir'deki büyük tapınağı yağmaladı. [hayret] Bu seferi, tanrıya yazılmış uzun bir mektup biçiminde anlattırdı. Mektupta götürülen ganimet, ton ton altın ve gümüş, tek tek sayılır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_urartu",
+       "transition": "dissolve"
+      },
+      {
+       "image": "van",
+       "move": "in",
+       "label": {
+        "title": "VAN KALESİ",
+        "subtitle": "URARTU BAŞKENTİ TUŞPA"
+       }
       }
      ]
     },
@@ -348,7 +4833,24 @@
      "text": "Sargon, kendi adını taşıyan yepyeni bir başkent kurdurdu: Dur-Şarrukin, yani \"Sargon'un Kalesi\". Bugün bu yere Horsabad denir. Şehir yaklaşık on yılda, sıfırdan inşa edildi. Saray kapılarında dört metreyi aşan lamassular duruyordu. Bunlardan bazıları bugün Paris'te, Louvre Müzesi'nde.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "horsabad1",
+       "move": "in"
+      },
+      {
+       "image": "lamassu_louvre2",
+       "move": "right"
+      },
+      {
+       "image": "botta_lamassu",
+       "move": "in"
+      },
+      {
+       "image": "sargon2",
+       "move": "out",
+       "label": {
+        "title": "II. SARGON",
+        "subtitle": "LOUVRE"
+       }
       }
      ]
     },
@@ -356,7 +4858,8 @@
      "text": "[ağır] Ama Sargon, yeni başkentinde uzun yaşayamadı. Milattan önce yedi yüz beş yılında, Anadolu'da, Tabal bölgesinde bir savaşa gitti. Ve o savaşta öldü. Asurlular için bundan daha korkunç bir şey düşünülemezdi: Kralın cesedi bulunamamıştı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_tabal",
+       "transition": "dissolve"
       }
      ]
     },
@@ -364,14 +4867,28 @@
      "text": "Bir Asur kralının cenazesinin yapılmaması, tanrıların gazabının işareti sayılıyordu. Oğlu Sanherib, babasının hangi günahı yüzünden bu sonu yaşadığını öğrenmek için kâhinlere danıştı. [duraksama 0.8] Ve babasının yaptırdığı başkenti terk etti. Dur-Şarrukin, bitirildikten kısa süre sonra boş kaldı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "mum_isigi",
+       "start": 0.0
+      },
+      {
+       "image": "sargon_irak",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.35
+       ]
+      },
+      {
+       "image": "sargon_araba",
+       "move": "left"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM V",
-    "date": "MÖ 722–705 · Dur-Şarrukin"
+    "date": "MÖ 722–705 · Dur-Şarrukin",
+    "image": "lamassu_louvre"
    },
    "music": "agir"
   },
@@ -382,7 +4899,8 @@
      "text": "[sakin] Sanherib, başkenti Ninova'ya taşıdı. Ninova'yı, döneminin en büyük şehirlerinden birine dönüştürdü. Şehri onlarca kilometrelik surlarla çevirdi. Kendisi için yaptırdığı saraya \"Rakipsiz Saray\" adını verdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_ninova",
+       "transition": "dissolve"
       }
      ]
     },
@@ -390,7 +4908,24 @@
      "text": "Ninova'ya su getirmek için dağlardan uzanan kanallar kazdırdı. Bu kanal sisteminin bir parçası olan Jerwan'daki taş su kemeri, dünyanın bilinen en eski su kemerlerinden biri sayılır. [hayret] Bazı araştırmacılar, Babil'in ünlü Asma Bahçeleri'nin aslında Babil'de değil, burada, Sanherib'in Ninova'sında olduğunu ileri sürer. Ama bu fikir hâlâ tartışmalı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "jerwan1",
+       "move": "in",
+       "label": {
+        "title": "JERWAN SU KEMERİ",
+        "subtitle": "MÖ ~690"
+       }
+      },
+      {
+       "image": "jerwan2",
+       "move": "right"
+      },
+      {
+       "image": "jerwan3",
+       "move": "in"
+      },
+      {
+       "image": "bahce",
+       "move": "out"
       }
      ]
     },
@@ -398,7 +4933,24 @@
      "text": "Milattan önce yedi yüz bir yılında Sanherib, Yahuda Krallığı'na sefer düzenledi. Yahuda'nın en güçlü kalelerinden biri olan Laki'yi kuşattı ve aldı. Bu kuşatma, Ninova'daki sarayın bir odasının duvarlarına baştan sona işlendi. Rampalar, okçular, koçbaşları, şehirden çıkarılan aileler. [duraksama 0.6] Bu kabartmalar bugün British Museum'da ve bir kuşatmanın en ayrıntılı tasvirlerinden biri.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "laki1",
+       "move": "right",
+       "label": {
+        "title": "LAKİ KUŞATMASI",
+        "subtitle": "BRITISH MUSEUM"
+       }
+      },
+      {
+       "image": "laki3",
+       "move": "in"
+      },
+      {
+       "image": "laki2",
+       "move": "out"
+      },
+      {
+       "image": "laki4",
+       "move": "left"
       }
      ]
     },
@@ -406,7 +4958,20 @@
      "text": "Sonra Sanherib Kudüs'e yöneldi. Ama Kudüs'ü almadı. Kendi yıllıklarında, Yahuda kralı Hizkiya'yı \"kafesteki bir kuş gibi\" şehrine kapattığını söyler. Ve haraç aldığını yazar. [hayret] Tevrat ise başka bir şey anlatır: Asur ordusunun bir gecede büyük kayıp verdiğini ve geri çekildiğini. Gerçekte ne olduğu bugün de tartışılıyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "taylor1",
+       "move": "in",
+       "label": {
+        "title": "SANHERİB PRİZMASI",
+        "subtitle": "BRITISH MUSEUM"
+       }
+      },
+      {
+       "image": "taylor2",
+       "move": "right"
+      },
+      {
+       "image": "sanherib_asker",
+       "move": "in"
       }
      ]
     },
@@ -414,14 +4979,24 @@
      "text": "Sanherib, isyan eden Babil'i yıktı. Ama kendi sonu da şiddetli oldu. [ağır] Milattan önce altı yüz seksen bir yılında, kendi oğullarından biri ya da birkaçı tarafından öldürüldü. Taht, başka bir oğluna, Esarhaddon'a kaldı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "sanherib_sapan",
+       "move": "in"
+      },
+      {
+       "image": "sanherib_muhafiz",
+       "move": "left"
+      },
+      {
+       "stock": "mum_isigi",
+       "start": 8.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VI",
-    "date": "MÖ 705–681 · Ninova"
+    "date": "MÖ 705–681 · Ninova",
+    "image": "laki3"
    },
    "music": "gizem"
   },
@@ -432,7 +5007,8 @@
      "text": "[sakin] Esarhaddon, babasının yıktığı Babil'i yeniden inşa ettirdi. Sonra gözünü, daha önce hiçbir Mezopotamya kralının fethedemediği bir ülkeye dikti: Mısır'a. Milattan önce altı yüz yetmiş bir yılında Asur ordusu Mısır'a girdi ve Memfis'i ele geçirdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_misir",
+       "transition": "dissolve"
       }
      ]
     },
@@ -440,7 +5016,20 @@
      "text": "[hayret] Bu zaferi anlatan bir taş, bugün Gaziantep yakınlarındaki Zincirli'de bulundu. Taşta Esarhaddon, elinde iplerle tuttuğu iki küçük figürün karşısında dev gibi durur. Bunlardan birinin Mısır'ı yöneten hanedanın veliahtı olduğu düşünülüyor. O sırada Asur, tarihinin en geniş sınırlarına ulaşmıştı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "zincirli1",
+       "move": "in",
+       "label": {
+        "title": "ESARHADDON'UN ZAFER STELİ",
+        "subtitle": "ZİNCİRLİ, GAZİANTEP"
+       }
+      },
+      {
+       "image": "zincirli_detay",
+       "move": "right"
+      },
+      {
+       "image": "zincirli2",
+       "move": "out"
       }
      ]
     },
@@ -448,7 +5037,20 @@
      "text": "Ama dünyanın en güçlü adamı, sürekli bir korku içinde yaşıyordu. Esarhaddon'un döneminden kâhinlerle yazışmalarının yüzlercesi kaldı. Hastalıklarını, kâbuslarını, kötü işaretleri soruyor. [duraksama 0.6] Gökte bir ay tutulması olduğunda ise çok tuhaf bir törene başvuruyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "karaciger",
+       "move": "in",
+       "label": {
+        "title": "KİL KARACİĞER MODELİ",
+        "subtitle": "KEHANET"
+       }
+      },
+      {
+       "image": "karaciger2",
+       "move": "left"
+      },
+      {
+       "image": "esarhaddon_prizma",
+       "move": "in"
       }
      ]
     },
@@ -456,7 +5058,20 @@
      "text": "Asurlulara göre bazı tutulmalar, kralın ölümünü haber veriyordu. Bu tehlikeyi savuşturmak için, kralın yerine geçici olarak \"sahte bir kral\" tahta oturtulurdu. [hayret] Gerçek kral bu sürede saklanır, kendine \"çiftçi\" denirdi. Tehlike geçince sahte kral ortadan kaldırılırdı. Esarhaddon döneminde bu tören birkaç kez yapıldı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "yildizli_gece",
+       "start": 0.0
+      },
+      {
+       "image": "karaciger",
+       "move": "out",
+       "focus": [
+        0.4,
+        0.5
+       ]
+      },
+      {
+       "stock": "mum_isigi",
+       "start": 14.0
       }
      ]
     },
@@ -464,14 +5079,32 @@
      "text": "Esarhaddon, babasının başına gelenleri unutmamıştı. Ölmeden önce, oğlu Asurbanipal'i veliaht ilan etti ve bütün saray halkına ona sadakat yemini ettirdi. Bu yeminlerin metinleri bugün de duruyor. Milattan önce altı yüz altmış dokuz yılında, Mısır'a giden yeni bir seferde hastalandı ve yolda öldü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "esarhaddon_prizma",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "zincirli2",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "stock": "nehir_gunbatimi",
+       "start": 12.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VII",
-    "date": "MÖ 681–669 · Esarhaddon"
+    "date": "MÖ 681–669 · Esarhaddon",
+    "image": "zincirli1"
    },
    "music": "ses"
   },
@@ -482,7 +5115,21 @@
      "text": "[sakin] Asurbanipal, Asur'un son büyük kralıydı. Ve birçok açıdan diğerlerinden farklıydı. Yazıtlarında, kâtiplik sanatını öğrendiğini, en zor tabletleri okuyabildiğini söyler. [duraksama 0.6] Okuma yazma bilen bir hükümdar, o çağda gerçekten nadirdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "asurbanipal1",
+       "move": "in",
+       "transition": "dissolve",
+       "label": {
+        "title": "ASURBANİPAL",
+        "subtitle": "MÖ 669–631"
+       }
+      },
+      {
+       "image": "aslan_genis",
+       "move": "right"
+      },
+      {
+       "image": "asurbanipal2",
+       "move": "out"
       }
      ]
     },
@@ -490,7 +5137,24 @@
      "text": "Asurbanipal, Ninova'daki sarayında büyük bir tablet koleksiyonu topladı. İmparatorluğun dört bir yanına adamlar gönderdi, eski metinleri buldurdu, kopyalattı. Fal metinleri, tıp metinleri, dualar, sözlükler, destanlar… [hayret] Bugün British Museum'da bu koleksiyondan otuz bine yakın tablet ve tablet parçası bulunuyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kutup1",
+       "move": "in"
+      },
+      {
+       "image": "kutup_enuma",
+       "move": "left"
+      },
+      {
+       "image": "kutup_istar",
+       "move": "in"
+      },
+      {
+       "image": "kutup1",
+       "move": "out",
+       "focus": [
+        0.4,
+        0.4
+       ]
       }
      ]
     },
@@ -498,7 +5162,24 @@
      "text": "Sümerler bölümünde, George Smith'in bir tablet okurken heyecandan yerinden fırladığını anlatmıştık. O tablet, işte bu kütüphaneden çıkmıştı. Gılgamış Destanı'nın bugün bildiğimiz en eksiksiz hâli, Asurbanipal'in kâtiplerinin kopyaladığı tabletlerden geliyor. [duraksama 0.6] Yani dünyanın en eski destanını, büyük ölçüde bir Asur kralının merakına borçluyuz.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tufan1",
+       "move": "in",
+       "label": {
+        "title": "TUFAN TABLETİ",
+        "subtitle": "GILGAMIŞ DESTANI"
+       }
+      },
+      {
+       "image": "smith",
+       "move": "right"
+      },
+      {
+       "image": "tufan2",
+       "move": "out"
+      },
+      {
+       "image": "kutup_tufan",
+       "move": "in"
       }
      ]
     },
@@ -506,7 +5187,20 @@
      "text": "Ama Asurbanipal'in sarayının duvarları, yalnızca bilgeliği değil gücü de anlatıyordu. Kralın aslan avını gösteren kabartmalar, Asur sanatının en ünlü eserleri arasında. [ağır] Okla yaralanmış, arka ayaklarını sürüyerek ilerleyen bir dişi aslan, üç bin yıla yakın bir süre sonra bile insanı etkileyen bir sahne.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "aslan_olen",
+       "move": "in",
+       "label": {
+        "title": "ASLAN AVI",
+        "subtitle": "BRITISH MUSEUM"
+       }
+      },
+      {
+       "image": "aslan_kral",
+       "move": "right"
+      },
+      {
+       "image": "aslan_donus",
+       "move": "out"
       }
      ]
     },
@@ -514,14 +5208,24 @@
      "text": "Asurbanipal'in saltanatı da savaşlarla geçti. Babil'i yönetmesi için atadığı kendi kardeşi, ona karşı ayaklandı. Dört yıl süren bir iç savaş çıktı ve Babil kuşatıldı. Ardından Asurbanipal, doğudaki Elam krallığına yöneldi ve başkent Susa'yı yerle bir etti. [duraksama 0.6] İmparatorluk hâlâ ayaktaydı. Ama bu savaşlar onu tüketiyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_elam",
+       "transition": "dissolve"
+      },
+      {
+       "image": "elam",
+       "move": "in"
+      },
+      {
+       "image": "aslan_kopek",
+       "move": "left"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VIII",
-    "date": "MÖ 669–631 · Ninova"
+    "date": "MÖ 669–631 · Ninova",
+    "image": "aslan_olen"
    },
    "music": "derin"
   },
@@ -532,7 +5236,20 @@
      "text": "[sakin] Asurbanipal'in son yılları belirsizdir. Kayıtlar azalır. Ölümünden sonra ise imparatorluk, taht kavgalarıyla sarsıldı. Bu kargaşadan yararlanan biri vardı: Babil'de Nabopolassar adında bir lider. Milattan önce altı yüz yirmi altı yılında Babil, Asur'a karşı ayaklandı ve bağımsızlığını ilan etti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "kurak_toprak",
+       "start": 8.0
+      },
+      {
+       "image": "ninova_kapi2",
+       "move": "in"
+      },
+      {
+       "image": "asurbanipal2",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.4
+       ]
       }
      ]
     },
@@ -540,7 +5257,8 @@
      "text": "Doğuda, bugünkü İran'da ise Medler güçlenmişti. Milattan önce altı yüz on dört yılında Medler, Asur'un kutsal şehri Aşşur'u ele geçirdi. İki yıl sonra, altı yüz on iki yılında, Med ve Babil orduları birlikte Ninova'yı kuşattı. [ağır] Ve dünyanın en büyük şehirlerinden biri düştü. Saraylar yakıldı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_cokus",
+       "transition": "dissolve"
       }
      ]
     },
@@ -548,7 +5266,24 @@
      "text": "Ninova'nın düşüşünü anlatan bir Babil kroniği bugün de duruyor. Yakılan saraylarda, Asurbanipal'in kil tabletleri de yangının altında kaldı. [hayret] Ama kil, ateşte yanmaz; pişer. Yangın, tabletlerin çoğunu yok etmek yerine sertleştirdi ve iki bin beş yüz yıl boyunca toprağın altında korudu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kutup1",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "tufan2",
+       "move": "in",
+       "focus": [
+        0.4,
+        0.5
+       ]
+      },
+      {
+       "stock": "katman_toz",
+       "start": 0.0
       }
      ]
     },
@@ -556,7 +5291,24 @@
      "text": "Asur'un son kralı, II. Aşşur-uballit, kalan kuvvetleriyle batıya, bugün Şanlıurfa sınırları içindeki Harran'a çekildi. Mısır, Babil'in büyümesinden korktuğu için Asur'a yardım gönderdi. Ama Harran da düştü. Milattan önce altı yüz beş yılında, Kargamış'ta, bugünkü Gaziantep sınırında, Babil ordusu Mısır ordusunu yendi. Asur'dan geriye bir şey kalmamıştı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_harran",
+       "transition": "dissolve"
+      },
+      {
+       "image": "harran1",
+       "move": "in",
+       "label": {
+        "title": "HARRAN",
+        "subtitle": "ŞANLIURFA"
+       }
+      },
+      {
+       "image": "kargamis1",
+       "move": "right",
+       "label": {
+        "title": "KARGAMIŞ",
+        "subtitle": "GAZİANTEP ARKEOLOJİ MÜZESİ"
+       }
       }
      ]
     },
@@ -564,14 +5316,28 @@
      "text": "Bu kadar büyük bir imparatorluk neden bu kadar hızlı çöktü? Tarihçiler iç savaşları, aşırı genişlemeyi, sürgün edilen halkların biriken öfkesini sayar. [duraksama 0.6] Bazı yeni araştırmalar, bu dönemde bölgede ağır kuraklıklar yaşandığını ve bunun Asur'u zayıflatmış olabileceğini ileri sürüyor. Ama bu hâlâ tartışılan bir görüş.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "harabe_gunbatimi",
+       "start": 2.0
+      },
+      {
+       "image": "harran3",
+       "move": "in"
+      },
+      {
+       "image": "ninova_nergal",
+       "move": "out"
+      },
+      {
+       "stock": "col_ruzgar",
+       "start": 16.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM IX",
-    "date": "MÖ 631–605 · Ninova ve Harran"
+    "date": "MÖ 631–605 · Ninova ve Harran",
+    "image": "ninova_kapi2"
    },
    "music": "karanlik"
   },
@@ -582,7 +5348,17 @@
      "text": "[sakin] Ksenefon'un geçtiği şehirler, iki bin yıldan uzun bir süre toprak tepeler olarak kaldı. Asurlular, yalnızca Tevrat'ta ve Yunan yazarlarının anlattıklarında yaşıyordu. Sonra on dokuzuncu yüzyılın ortasında, Musul'un karşısındaki tepelerde kazılar başladı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "musul2",
+       "move": "in",
+       "transition": "dissolve"
+      },
+      {
+       "image": "ninova_kapi",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.5
+       ]
       }
      ]
     },
@@ -590,7 +5366,24 @@
      "text": "Bin sekiz yüz kırk üç yılında Musul'daki Fransız konsolosu Paul-Émile Botta, Horsabad'da Sargon'un sarayını buldu. İki yıl sonra İngiliz Austen Henry Layard, Nemrut'ta kazmaya başladı. [hayret] Toprağın altından dev lamassular çıktı. Yüzlerce işçi, bu tonlarca ağırlıktaki heykelleri Dicle'ye kadar sürükledi ve sallarla Basra Körfezi'ne indirdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "botta_kereste",
+       "move": "in"
+      },
+      {
+       "image": "sal_lamassu",
+       "move": "right"
+      },
+      {
+       "image": "layard_portre",
+       "move": "in",
+       "label": {
+        "title": "AUSTEN HENRY LAYARD",
+        "subtitle": "1817–1894"
+       }
+      },
+      {
+       "image": "botta_lamassu",
+       "move": "out"
       }
      ]
     },
@@ -598,7 +5391,20 @@
      "text": "Musullu arkeolog Hürmüz Rassam, Ninova'da Asurbanipal'in sarayını buldu. Aslan avı kabartmaları ve on binlerce tablet gün yüzüne çıktı. Ama bu tabletlerdeki çivi yazısını henüz kimse güvenle okuyamıyordu. Okuduğunu iddia eden birkaç bilgin vardı, ama onlara inanan azdı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "rassam",
+       "move": "in",
+       "label": {
+        "title": "HÜRMÜZ RASSAM",
+        "subtitle": "1826–1910"
+       }
+      },
+      {
+       "image": "aslan_sergi",
+       "move": "left"
+      },
+      {
+       "image": "kutup_istar",
+       "move": "out"
       }
      ]
     },
@@ -606,7 +5412,24 @@
      "text": "[hayret] Bin sekiz yüz elli yedi yılında Londra'da bir sınav yapıldı. Yeni bulunmuş bir Asur yazıtı, dört bilgine ayrı ayrı gönderildi. Birbirleriyle konuşmadan çevirdiler ve çevirilerini mühürlü zarflarla teslim ettiler. Zarflar açıldığında, dört çevirinin büyük ölçüde aynı olduğu görüldü. [duraksama 0.8] O gün, Asurluların dili yeniden konuşmaya başlamıştı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tp1_prizma",
+       "move": "in",
+       "label": {
+        "title": "I. TİGLAT-PİLESER PRİZMASI",
+        "subtitle": "1857 SINAVI"
+       }
+      },
+      {
+       "image": "kutup_enuma",
+       "move": "right"
+      },
+      {
+       "image": "tp1_prizma",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.35
+       ]
       }
      ]
     },
@@ -614,14 +5437,24 @@
      "text": "Hikâye bugün de sürüyor. İki bin on yedi yılında, Musul'da yıkılan bir türbenin altında açılan tüneller, Esarhaddon'un sarayının daha önce bilinmeyen bölümlerini ortaya çıkardı. [duraksama 0.6] Asur, iki bin altı yüz yıl sonra hâlâ toprağın altından yeni şeyler söylüyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "musul1",
+       "move": "in"
+      },
+      {
+       "image": "ninova_kapi2",
+       "move": "left",
+       "focus": [
+        0.4,
+        0.5
+       ]
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM X",
-    "date": "1843–1857 · Musul"
+    "date": "1843–1857 · Musul",
+    "image": "sal_lamassu"
    },
    "music": "gizem"
   },
@@ -632,7 +5465,8 @@
      "text": "[sakin] Asurlular, birçok farklı halkı tek bir merkezden yöneten ilk büyük devletlerden biriydi. Eyaletler, valiler, düzenli vergi, sürekli ordu ve imparatorluğun dört bir yanından başkente haber taşıyan ulak yolları. Bu düzeni, Asur'u yıkan Babilliler ve onlardan sonra gelen Persler büyük ölçüde devraldı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_eyalet",
+       "transition": "dissolve"
       }
      ]
     },
@@ -640,7 +5474,16 @@
      "text": "[hayret] Asur kabartmalarında ilginç bir sahne vardır: Yan yana duran iki kâtip. Biri kil tablete çivi yazısı basar, diğeri bir tomara mürekkeple yazar. Bu ikinci kâtip Aramice yazıyordu. Asur'un sürgün politikası, bu dili imparatorluğun her yerine taşıdı. Aramice, sonraki yüzyıllarda Ortadoğu'nun ortak dili oldu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "katip1",
+       "move": "in"
+      },
+      {
+       "image": "katip2",
+       "move": "right"
+      },
+      {
+       "image": "katip_anah",
+       "move": "in"
       }
      ]
     },
@@ -648,7 +5491,28 @@
      "text": "Asur'un kabartmaları ve lamassuları bugün Londra, Paris, Berlin, New York ve Bağdat'taki müzelerin en çok ziyaret edilen salonlarında duruyor. [duraksama 0.6] Kültepe'deki tabletler ise Ankara'da, Anadolu Medeniyetleri Müzesi'nde. Anadolu'nun yazılı tarihi, bu tüccarların mektuplarıyla başlıyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "lamassu1",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "asur_kabartma",
+       "move": "left"
+      },
+      {
+       "image": "kultepe_tabletler",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "kargamis2",
+       "move": "out"
       }
      ]
     },
@@ -656,14 +5520,28 @@
      "text": "Asur adı da tamamen kaybolmadı. Bugün Irak'ta, Suriye'de, İran'da ve Türkiye'de yaşayan ve kendilerini Asuri olarak tanımlayan topluluklar, bu adı yaşatıyor. [ağır] Bir imparatorluk yıkıldı, ama adı ve dilinin izleri yaşamaya devam etti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "nehir_gunbatimi",
+       "start": 20.0
+      },
+      {
+       "image": "lamassu_yan",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "image": "zirh",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM XI",
-    "date": ""
+    "date": "",
+    "image": "katip1"
    },
    "music": "huzun"
   },
@@ -674,7 +5552,21 @@
      "text": "[sakin] Asurlular, korkuyu bir yönetim aracına dönüştürdü. Kayalara zaferlerini, düşmanlarının acılarını kazıdılar. Ve belki de tam bu yüzden, düştüklerinde arkalarında onları savunacak kimse kalmadı. Ksenefon geçtiğinde, Ninova'nın adını bilen yoktu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "lamassu_yuz",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.45
+       ],
+       "transition": "dissolve"
+      },
+      {
+       "image": "laki3",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.5
+       ]
       }
      ]
     },
@@ -682,7 +5574,24 @@
      "text": "Ama aynı insanlar, bir kütüphane kurdu. Kayseri'de bir kadının kocasına yazdığı mektubu, Gılgamış'ın ölümsüzlük arayışını, bir kralın kâbuslarını bugüne taşıdılar. [duraksama 1.0] Bir imparatorluğun gücü yıkıldı. Ama yazdıkları, kil ateşte pişerek hayatta kaldı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kt1",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "tufan1",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "stock": "harabe_gunbatimi",
+       "start": 12.0
       }
      ]
     },
@@ -690,7 +5599,12 @@
      "text": "Tarih Dosyaları'nın bir sonraki bölümünde görüşmek üzere. Kanalımıza abone olmayı unutmayın.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "lamassu1",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.45
+       ]
       }
      ]
     }
