@@ -31,7 +31,7 @@ IMAGES = {
     "zarf2": {"commons": "File:Tablet and its envelope Old Assyrian 113583.jpg", "min_width": 800},
     "zarf3": {"commons": "File:Tablet envelope sealed Old Assyrian 113581.jpg", "min_width": 800},
     "amarna1": {"commons": "File:Amarna letter- Royal Letter from Ashur-uballit, the king of Assyria, to the king of Egypt MET 24.2.11 EGDP021806.jpg", "min_width": 800},
-    "amarna2": {"commons": "File:Amarna letter- Royal Letter from Ashur-uballit, the king of Assyria, to the king of Egypt MET DP-211-143.jpg", "min_width": 800},
+    "amarna3": {"commons": "File:Amarna letter- Royal Letter from Ashur-uballit, the king of Assyria, to the king of Egypt MET 24.2.11 EGDP021808.jpg", "min_width": 800},
     "tukulti": {"commons": "File:Altar, from Assur, Iraq, offered by Tukulti-Ninurta I, 1233-1197 BCE. Ancient Orient Museum, Istanbul.jpg", "min_width": 800},
     "tukulti2": {"commons": "File:Temple altar offered by Tukulti-Ninurta I. 1243-1207 BCE. From Assur, Iraq. Ancient Orient Museum, Istanbul.jpg", "min_width": 800},
     "orta_tablet": {"commons": "File:Foundation tablet with historical inscription in Assyrian of King Tukulti-Ninurta I, Mesopotamia, Middle Assyrian period, c. 1243-1207 BC, gypsum alabaster- Morgan Library & Museum - New York City - DSC06611.jpg", "min_width": 800},
