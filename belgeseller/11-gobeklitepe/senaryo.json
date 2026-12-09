@@ -85,9 +85,949 @@
  },
  "images": {},
  "thumbnails": [],
- "stock": {},
+ "stock": {
+  "ova_sabah": {
+   "q": "plain hills morning mist turkey"
+  },
+  "kuru_ot": {
+   "q": "dry grass hill wind"
+  },
+  "step_ruzgar": {
+   "q": "steppe grassland wind"
+  },
+  "baraj_golu": {
+   "q": "lake reservoir calm water hills"
+  },
+  "bugday_tarla": {
+   "q": "wheat field wind close up"
+  },
+  "ates_gece": {
+   "q": "campfire night"
+  },
+  "kirsal_tepe": {
+   "q": "rural hill landscape aerial"
+  },
+  "gun_batimi_tepe": {
+   "q": "sunset hills landscape"
+  },
+  "yildizli_gece": {
+   "q": "starry night sky timelapse"
+  },
+  "nehir_ova": {
+   "q": "river plain aerial"
+  }
+ },
  "films": {},
- "maps": {},
+ "maps": {
+  "m_bolge": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 35.9,
+    "east": 41.9,
+    "south": 35.7625,
+    "north": 39.1375
+   },
+   "durationSec": 14,
+   "title": "Göbeklitepe ve Nevalı Çori",
+   "subtitle": "Şanlıurfa, Fırat havzası",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.2,
+       38.6
+      ],
+      [
+       38.8,
+       37.95
+      ],
+      [
+       38.5,
+       37.62
+      ],
+      [
+       38.32,
+       37.48
+      ],
+      [
+       38.1,
+       37.25
+      ],
+      [
+       37.99,
+       37.03
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       38.3,
+       36.2
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 0.3,
+     "labelAt": [
+      38.15,
+      37.05
+     ]
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      38.79,
+      37.16
+     ],
+     "label": "Şanlıurfa",
+     "start": 0.6,
+     "side": "left"
+    },
+    {
+     "at": [
+      38.92,
+      37.22
+     ],
+     "label": "Göbeklitepe",
+     "start": 1.2,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      38.6,
+      37.48
+     ],
+     "label": "Nevalı Çori",
+     "start": 5.0,
+     "major": true,
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      38.55,
+      37.78
+     ],
+     "text": "Atatürk Barajı Gölü",
+     "start": 7.5,
+     "kind": "sea"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.5,
+     "text": "1983–1991"
+    }
+   ],
+   "note": "Konumlar yaklaşıktır",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      38.9,
+      37.3
+     ],
+     "zoom": 1.3
+    },
+    {
+     "t": 5.0,
+     "center": [
+      38.8,
+      37.45
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_hilal": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 30.8,
+    "east": 48.8,
+    "south": 29.5375,
+    "north": 39.6625
+   },
+   "durationSec": 15,
+   "title": "Bereketli Hilal",
+   "subtitle": "Çanak Çömleksiz Neolitik, MÖ ~9500–7000",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.3,
+     "labelAt": [
+      43.9,
+      35.0
+     ]
+    },
+    {
+     "points": [
+      [
+       39.2,
+       38.6
+      ],
+      [
+       38.8,
+       37.95
+      ],
+      [
+       38.5,
+       37.62
+      ],
+      [
+       38.32,
+       37.48
+      ],
+      [
+       38.1,
+       37.25
+      ],
+      [
+       37.99,
+       37.03
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       38.3,
+       36.2
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 1.1,
+     "labelAt": [
+      40.3,
+      34.7
+     ]
+    }
+   ],
+   "regions": [
+    {
+     "name": "Bereketli Hilal",
+     "color": "#5f8f4e",
+     "poly": [
+      [
+       35.0,
+       31.0
+      ],
+      [
+       35.6,
+       34.0
+      ],
+      [
+       36.2,
+       36.4
+      ],
+      [
+       37.8,
+       37.6
+      ],
+      [
+       40.0,
+       38.1
+      ],
+      [
+       43.0,
+       37.4
+      ],
+      [
+       45.6,
+       35.2
+      ],
+      [
+       47.8,
+       32.0
+      ],
+      [
+       48.6,
+       30.2
+      ],
+      [
+       46.8,
+       30.4
+      ],
+      [
+       44.6,
+       32.4
+      ],
+      [
+       42.6,
+       34.6
+      ],
+      [
+       40.0,
+       36.2
+      ],
+      [
+       37.6,
+       35.8
+      ],
+      [
+       36.4,
+       33.4
+      ],
+      [
+       35.8,
+       30.6
+      ]
+     ],
+     "start": 1.8,
+     "label": [
+      41.6,
+      35.6
+     ]
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      38.92,
+      37.22
+     ],
+     "label": "Göbeklitepe",
+     "start": 3.0,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      38.6,
+      37.48
+     ],
+     "label": "Nevalı Çori",
+     "start": 5.0,
+     "side": "left"
+    },
+    {
+     "at": [
+      39.73,
+      38.22
+     ],
+     "label": "Çayönü",
+     "start": 6.0,
+     "side": "right"
+    },
+    {
+     "at": [
+      39.42,
+      37.1
+     ],
+     "label": "Karahantepe",
+     "start": 7.0,
+     "side": "right"
+    },
+    {
+     "at": [
+      32.83,
+      37.67
+     ],
+     "label": "Çatalhöyük (daha sonra)",
+     "start": 9.0,
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      33.8,
+      34.2
+     ],
+     "text": "Akdeniz",
+     "start": 0.4,
+     "kind": "sea"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.5,
+     "text": "MÖ ~9500"
+    }
+   ],
+   "note": "Konumlar ve sınırlar yaklaşıktır",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      39.8,
+      34.6
+     ],
+     "zoom": 1.0
+    },
+    {
+     "t": 6.5,
+     "center": [
+      39.0,
+      37.0
+     ],
+     "zoom": 1.8
+    }
+   ]
+  },
+  "m_karacadag": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 36.45,
+    "east": 42.45,
+    "south": 35.8125,
+    "north": 39.1875
+   },
+   "durationSec": 14,
+   "title": "Karacadağ",
+   "subtitle": "Siyez buğdayının yabani akrabası",
+   "rivers": [
+    {
+     "points": [
+      [
+       39.2,
+       38.6
+      ],
+      [
+       38.8,
+       37.95
+      ],
+      [
+       38.5,
+       37.62
+      ],
+      [
+       38.32,
+       37.48
+      ],
+      [
+       38.1,
+       37.25
+      ],
+      [
+       37.99,
+       37.03
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       38.3,
+       36.2
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 0.3,
+     "labelAt": [
+      38.15,
+      37.05
+     ]
+    },
+    {
+     "points": [
+      [
+       39.3,
+       38.5
+      ],
+      [
+       40.2,
+       37.9
+      ],
+      [
+       41.5,
+       37.2
+      ],
+      [
+       43.1,
+       36.3
+      ],
+      [
+       43.7,
+       35.0
+      ],
+      [
+       44.4,
+       33.3
+      ],
+      [
+       45.8,
+       32.5
+      ],
+      [
+       46.7,
+       31.6
+      ],
+      [
+       47.4,
+       31.0
+      ],
+      [
+       47.8,
+       30.5
+      ],
+      [
+       48.5,
+       29.95
+      ]
+     ],
+     "name": "Dicle",
+     "start": 0.5,
+     "labelAt": [
+      40.6,
+      37.75
+     ]
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      38.92,
+      37.22
+     ],
+     "label": "Göbeklitepe",
+     "start": 0.9,
+     "major": true,
+     "side": "left"
+    },
+    {
+     "at": [
+      40.23,
+      37.91
+     ],
+     "label": "Diyarbakır",
+     "start": 1.2,
+     "side": "right"
+    }
+   ],
+   "regions": [
+    {
+     "name": "Karacadağ",
+     "color": "#5f8f4e",
+     "poly": [
+      [
+       39.45,
+       37.95
+      ],
+      [
+       40.15,
+       37.9
+      ],
+      [
+       40.25,
+       37.5
+      ],
+      [
+       39.85,
+       37.35
+      ],
+      [
+       39.45,
+       37.5
+      ]
+     ],
+     "start": 4.0,
+     "label": [
+      39.85,
+      37.66
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       39.8,
+       37.62
+      ],
+      [
+       39.4,
+       37.45
+      ],
+      [
+       38.92,
+       37.22
+      ]
+     ],
+     "color": "#5f8f4e",
+     "start": 7.0,
+     "duration": 3.0,
+     "dashed": true
+    }
+   ],
+   "years": [
+    {
+     "t": 0.5,
+     "text": "1997 genetik çalışma"
+    }
+   ],
+   "note": "Konumlar yaklaşıktır",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      39.2,
+      37.3
+     ],
+     "zoom": 1.2
+    },
+    {
+     "t": 4.0,
+     "center": [
+      39.45,
+      37.5
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_tastepeler": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 36.4,
+    "east": 41.8,
+    "south": 35.6813,
+    "north": 38.7188
+   },
+   "durationSec": 15,
+   "title": "Taş Tepeler",
+   "subtitle": "Şanlıurfa çevresindeki Neolitik yerleşimler",
+   "cities": [
+    {
+     "at": [
+      38.79,
+      37.16
+     ],
+     "label": "Şanlıurfa",
+     "start": 0.6,
+     "side": "left"
+    },
+    {
+     "at": [
+      38.92,
+      37.22
+     ],
+     "label": "Göbeklitepe",
+     "start": 1.2,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      39.42,
+      37.1
+     ],
+     "label": "Karahantepe",
+     "start": 4.5,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      38.6,
+      37.48
+     ],
+     "label": "Nevalı Çori",
+     "start": 6.5,
+     "side": "left"
+    },
+    {
+     "at": [
+      39.03,
+      36.86
+     ],
+     "label": "Harran",
+     "start": 8.0,
+     "side": "right"
+    }
+   ],
+   "regions": [
+    {
+     "name": "Taş Tepeler",
+     "color": "#c99a2e",
+     "poly": [
+      [
+       38.55,
+       37.55
+      ],
+      [
+       39.75,
+       37.5
+      ],
+      [
+       39.85,
+       36.95
+      ],
+      [
+       38.7,
+       36.95
+      ]
+     ],
+     "start": 3.0,
+     "label": [
+      39.25,
+      36.92
+     ]
+    }
+   ],
+   "rivers": [
+    {
+     "points": [
+      [
+       39.2,
+       38.6
+      ],
+      [
+       38.8,
+       37.95
+      ],
+      [
+       38.5,
+       37.62
+      ],
+      [
+       38.32,
+       37.48
+      ],
+      [
+       38.1,
+       37.25
+      ],
+      [
+       37.99,
+       37.03
+      ],
+      [
+       38.0,
+       36.7
+      ],
+      [
+       38.3,
+       36.2
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.1,
+       35.3
+      ],
+      [
+       41.0,
+       34.5
+      ],
+      [
+       42.2,
+       33.6
+      ],
+      [
+       43.8,
+       33.35
+      ],
+      [
+       44.4,
+       32.5
+      ],
+      [
+       45.3,
+       31.3
+      ],
+      [
+       46.25,
+       31.05
+      ],
+      [
+       47.4,
+       31.0
+      ]
+     ],
+     "name": "Fırat",
+     "start": 0.3,
+     "labelAt": [
+      38.15,
+      37.05
+     ]
+    }
+   ],
+   "years": [
+    {
+     "t": 0.5,
+     "text": "2021'den beri kazı"
+    }
+   ],
+   "note": "Konumlar yaklaşıktır",
+   "camera": [
+    {
+     "t": 0,
+     "center": [
+      38.95,
+      37.2
+     ],
+     "zoom": 1.4
+    },
+    {
+     "t": 4.0,
+     "center": [
+      39.1,
+      37.2
+     ],
+     "zoom": 1.0
+    }
+   ]
+  }
+ },
  "chapters": [
   {
    "title": "Giriş",
