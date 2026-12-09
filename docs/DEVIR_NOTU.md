@@ -62,6 +62,7 @@ Dosya haritası (önemli işlevler):
 8. Çift yayın: eşzamanlı run'lar → `_remote_production_taken`.
 9. GitHub push `fatal error in commit_refs` → push yeniden deneme.
 10. **Müzik telifi (Cem Sultan):** Cem Sultan belgeselinde bir fon müziğine telif talebi geldi, itiraz edildi (Aralık 2026 öncesi). Studio'daki "Potansiyel kazanç sınırlaması" uyarısı bu itirazdan; sonuç beklenir. Hangi parça olduğu henüz bilinmiyor; Kevin MacLeod parçaları serinin çoğunda ortak (Babil'de 8 parçanın 7'si aynı). Her yeni belgeseli yayına planlamadan önce Studio → İçerik → "Kısıtlamalar" sütununa baktır; talep varsa o parçayı değiştirip yeniden üret. Parça adı öğrenilince buraya yaz ve `music_sources`'tan çıkar.
+11. **Kesme işaretli ekler yanlış okunuyor (Babil izleme notu, 9 Aralık):** ElevenLabs "Tevrat'taki" kelimesini "Tevrataa ki" diye okuyor; özel isim + kesme işareti + ek gelen yerlerde ek Türkçe okunmuyor. Az ama art arda gelince rahatsız ediyor. Çözüm önerisi (onay bekliyor): seslendirmeye giden metinde kesme işaretini kaldır ("Tevrattaki", "Babil'e" → "Babile"); altyazı ve ekran yazısı kesme işaretiyle kalsın. Yeni seslendirmeden önce birkaç kelimeyle kısa deneme yap.
 
 ## 7. Durdurma / yeniden açma
 - Durduruldu: workflow `schedule:` blokları yorum satırı. Yeniden açmak için yalnızca kullanıcı isterse yorumları kaldır.
