@@ -1,6 +1,6 @@
-# Göbeklitepe: Tarihin Sıfır Noktası — Senaryo (taslak v1)
+# Göbeklitepe: Tarihin Sıfır Noktası — Senaryo (v1)
 
-**Durum:** Taslak, onay bekliyor (9 Aralık) · **Hedef süre:** ~23 dk (≈18 bin konuşma karakteri) · **Seslendirme:** ElevenLabs, ana hesap, Seyfullah Kartal · **Yeni:** kesme işaretli ekler birleşik okunur (`kesme_birlestir`)
+**Durum:** Onaylandı (9 Aralık) · **Hedef süre:** ~23 dk (≈18 bin konuşma karakteri) · **Seslendirme:** ElevenLabs, ana hesap, Seyfullah Kartal · **Yeni:** kesme işaretli ekler birleşik okunur (`kesme_birlestir`)
 **Görsel kavramı:** Önceki bölümler gibi **gerçek fotoğraflar (Göbeklitepe, Karahantepe, Şanlıurfa Müzesi), gerçek mekân videoları ve hareketli haritalar.** Yapay zekâ klibi yok.
 **Başlık önerisi:** Göbeklitepe'nin Tam Hikâyesi | 12 Bin Yıllık Tapınağın Gerçeği
 **Kapak taslakları:** "PİRAMİTLERDEN / 7000 YIL ÖNCE" (Göbeklitepe genel görünüm) · "BUNU KİM / YAPTI?" (T biçimli dikilitaş, kabartmalı) · "AKBABA TAŞI / NE ANLATIYOR?" (43 numaralı dikilitaş)
@@ -29,7 +29,8 @@ Bu, Göbeklitepe'nin hikâyesi. Arkeologların "tarih kitaplarını yeniden yazd
 
 Bu yolculukta taşların üzerindeki tilkileri, akbabaları, yılanları okuyacağız. Bu dev taşları kimin, nasıl taşıdığını soracağız. "Önce tapınak, sonra şehir" fikrinin bugün neden tartışıldığını göreceğiz. [duraksama 0.6] Ve internette dolaşan efsanelerle, toprağın altından çıkan gerçeği birbirinden ayıracağız.
 
-## 1. UNUTULAN TEPE
+## BÖLÜM I — UNUTULAN TEPE
+*Kart: BÖLÜM I · Unutulan Tepe · 1963–1995 · Tepenin Keşfi*
 
 [EKRAN: Commons: Göbeklitepe tepesi, kazı öncesi görünüm (varsa) · Video: kırsal tepe, kuru ot]
 
@@ -51,7 +52,8 @@ Bu arada, yaklaşık kırk kilometre kuzeyde, Fırat'ın bir kolunun kıyısınd
 
 [hayret] Bin dokuz yüz doksan dört yılında Schmidt, eski yüzey araştırmasının raporunu okurken o kısa nota rastladı. Tepeye gitti. Tarlanın kenarındaki kırık taşlara baktığında, bunların mezar taşı olmadığını hemen anladı. Bunlar, Nevalı Çori'dekilere benzeyen T biçimli dikilitaşların parçalarıydı. Ertesi yıl, Şanlıurfa Müzesi ile birlikte kazı başladı.
 
-## 2. BUZUL ÇAĞINDAN SONRA
+## BÖLÜM II — BUZUL ÇAĞINDAN SONRA
+*Kart: BÖLÜM II · Buzul Çağından Sonra · MÖ 10.000 · Avcı Toplayıcılar*
 
 [EKRAN: Video: geniş step, rüzgârda ot · Commons: yabani buğday başakları]
 
@@ -69,7 +71,8 @@ Bu topraklarda yaşayan insanlar avcı toplayıcıydı. Ceylan, yaban eşeği, y
 
 Bu insanlar tamamen yalnız da değildi. Güneydoğu Anadolu'da, Göbeklitepe ile aynı dönemlerde yaşamış başka topluluklar da vardı. Diyarbakır yakınlarındaki Çayönü, Fırat kıyısındaki Nevalı Çori ve son yıllarda kazılan Karahantepe, aynı dünyanın parçalarıydı. Arkeologlar bu döneme "Çanak Çömleksiz Neolitik" diyor.
 
-## 3. TAŞ ÇEMBERLER
+## BÖLÜM III — TAŞ ÇEMBERLER
+*Kart: BÖLÜM III · Taş Çemberler · MÖ 9500 · A, B, C ve D Yapıları*
 
 [EKRAN: Commons: Göbeklitepe kazı alanı genel görünüm, koruma çatısı altında]
 
@@ -87,7 +90,8 @@ Duvarların dibinde oturmak için yapılmış taş sekiler vardır. Bazı yapıl
 
 [duraksama 0.6] Ve bunlar, tepedeki yapıların yalnızca küçük bir kısmı. Yer altını tarayan jeofizik ölçümlere göre tepede kazılmamış daha pek çok yapı var. Kaynaklara göre sayıları yirmiye yaklaşıyor. Bugüne kadar kazılan alan, tepenin yalnızca küçük bir bölümü.
 
-## 4. TAŞTAKİ İNSANLAR
+## BÖLÜM IV — TAŞTAKİ İNSANLAR
+*Kart: BÖLÜM IV · Taştaki İnsanlar · Dikilitaşların Sırrı*
 
 [EKRAN: Commons: 18 numaralı dikilitaş, yandan, kol kabartması]
 
@@ -105,7 +109,8 @@ Ama bu figürlerin yüzü yoktur. Gözleri, ağızları, saçları işlenmemişt
 
 İlginç olan şu: Aynı dönemde, aynı bölgede, insanları gerçekçi biçimde de yapabiliyorlardı. Şanlıurfa'nın merkezinde bulunan ve yaklaşık on bir bin yıllık olduğu düşünülen bir heykel, gözleri siyah obsidyenden yapılmış, ellerini karnında birleştirmiş bir adamı gösterir. Yani dikilitaşların yüzsüz olması bir beceri eksikliği değildi. Bilinçli bir tercihti.
 
-## 5. TAŞA KAZINAN HAYVANLAR
+## BÖLÜM V — TAŞA KAZINAN HAYVANLAR
+*Kart: BÖLÜM V · Taşa Kazınan Hayvanlar · Tilkiler, Yılanlar, Akbabalar*
 
 [EKRAN: Commons: tilki kabartması (B yapısı) · Commons: yaban domuzu kabartması]
 
@@ -123,7 +128,8 @@ D yapısındaki 43 numaralı dikilitaş, bunların en ünlüsüdür. Arkeologlar
 
 [duraksama 0.6] Bu sahne ne anlatıyor? Bazı arkeologlar, ölülerin bedenlerinin açık havada akbabalara bırakıldığı bir ölü gömme geleneğiyle ilişkili olabileceğini düşünüyor. Benzer akbaba sahneleri, birkaç bin yıl sonra Konya'daki Çatalhöyük'te de görülür. Ama bu da bir yorum. Sahnenin kesin anlamını bilmiyoruz.
 
-## 6. TAŞLARI KİM TAŞIDI?
+## BÖLÜM VI — TAŞLARI KİM TAŞIDI?
+*Kart: BÖLÜM VI · Taşları Kim Taşıdı? · Taş Ocakları ve Şölenler*
 
 [EKRAN: Commons: tepedeki taş ocağı, kayada oyuk izleri · Commons: yarım kalmış dikilitaş (ocakta)]
 
@@ -141,7 +147,8 @@ O hâlde bu insanlar nasıl bir araya geldi ve onları ne doyurdu? Kazılarda on
 
 [duraksama 0.6] Bu buluntular, Göbeklitepe'de büyük toplu yemekler yapıldığını düşündürüyor. Bazı araştırmacılar, büyük taş kaplarda tahıldan bira benzeri bir içecek yapılmış olabileceğini ileri sürdü. Bu fikir tartışmalı. Ama şu açık: Burası, çok sayıda insanın aynı yerde toplanıp birlikte çalıştığı ve birlikte yediği bir yerdi.
 
-## 7. ÖNCE TAPINAK MI?
+## BÖLÜM VII — ÖNCE TAPINAK MI?
+*Kart: BÖLÜM VII · Önce Tapınak mı? · Tapınak mı, Köy mü?*
 
 [EKRAN: Commons: Klaus Schmidt kazı başında (varsa, lisanslı) · Commons: Göbeklitepe, yapılar ve tepe]
 
@@ -159,7 +166,8 @@ Ama Schmidt, iki bin on dört yılında hayatını kaybetti. Kazılara devam ede
 
 [duraksama 0.6] Bugün pek çok araştırmacı, Göbeklitepe'de insanların yaşadığını ve büyük yapıların bu yerleşimin içinde durduğunu düşünüyor. Yani burası yalnızca bir tapınak değil, aynı zamanda bir köy olabilirdi. Tartışma sürüyor. Ama bu, Göbeklitepe'yi daha az şaşırtıcı yapmıyor. Avcı toplayıcı oldukları düşünülen insanlar, hem yerleşmiş hem de bu dev yapıları inşa etmişti.
 
-## 8. KAFATASLARININ SIRRI
+## BÖLÜM VIII — KAFATASLARININ SIRRI
+*Kart: BÖLÜM VIII · Kafataslarının Sırrı · Ölüler ve Atalar*
 
 [EKRAN: Commons: Göbeklitepe, kazı çukurları ve dolgu toprağı · yumuşak geçiş, karanlık ton]
 
@@ -177,7 +185,8 @@ Bu, bölgede tek örnek değil. Aynı dönemin başka yerleşimlerinde de kafata
 
 [duraksama 0.6] Bu kafatasları kime aitti? Saygı duyulan atalara mı, yoksa düşmanlara mı? Araştırmacılar bu sorulara henüz cevap veremiyor. Bildiğimiz şu: Göbeklitepe'yi yapan insanların dünyasında ölüm, ölüler ve atalar, çok önemli bir yer tutuyordu.
 
-## 9. BUĞDAYIN DOĞDUĞU YER
+## BÖLÜM IX — BUĞDAYIN DOĞDUĞU YER
+*Kart: BÖLÜM IX · Buğdayın Doğduğu Yer · Karacadağ · Tarımın Eşiği*
 
 [EKRAN: Video: buğday tarlası, rüzgâr · Commons: siyez (einkorn) buğdayı başakları]
 
@@ -195,7 +204,8 @@ Göbeklitepe'de bulunan binlerce öğütme taşı da, tahılın burada büyük m
 
 [duraksama 0.6] Göbeklitepe'nin kullanıldığı yaklaşık bin beş yüz yıl içinde, bölgedeki insanlar adım adım tarıma ve hayvancılığa geçti. Aynı bölgede, Çayönü gibi yerleşimlerde ilk evcil hayvanların izleri bulunur. Göbeklitepe bu değişimin sebebi miydi, yoksa sadece tanığı mı? Bu da cevabı aranan sorulardan biri.
 
-## 10. TOPRAĞIN ALTINDA KALAN TAPINAK
+## BÖLÜM X — TOPRAĞIN ALTINDA KALAN TAPINAK
+*Kart: BÖLÜM X · Toprağın Altında Kalan Tapınak · MÖ 8000 · Terk Edilen Tepe*
 
 [EKRAN: Commons: dikdörtgen küçük yapılar (II. tabaka) · Commons: yapıları dolduran taş ve toprak]
 
@@ -213,7 +223,8 @@ Daha yeni araştırmalar ise başka bir ihtimal gösteriyor. Tepenin yamacından
 
 [duraksama 0.6] Nasıl olursa olsun, Göbeklitepe toprağın altında kaldı. Üzerinden on bin yıl geçti. Bölgede köyler kuruldu, şehirler yükseldi, imparatorluklar gelip geçti. Ve tepe, bin dokuz yüz doksan dört yılına kadar sırrını sakladı.
 
-## 11. TAŞ TEPELER
+## BÖLÜM XI — TAŞ TEPELER
+*Kart: BÖLÜM XI · Taş Tepeler · Karahantepe, Sayburç, Urfa Adamı*
 
 [EKRAN: HARİTA: Şanlıurfa ve çevresi, Taş Tepeler yerleşimleri (Göbeklitepe, Karahantepe, Sayburç, Sefer Tepe, Hamzan Tepe, Harbetsuvan) belirerek]
 
@@ -231,7 +242,8 @@ Daha yeni araştırmalar ise başka bir ihtimal gösteriyor. Tepenin yamacından
 
 [duraksama 0.6] Ve daha önce gördüğümüz o heykel: Şanlıurfa'da, Balıklıgöl yakınında bir inşaat sırasında bulunan Urfa Adamı. Kaynaklara göre bilinen en eski gerçek boyutlu insan heykellerinden biri. Bugün Şanlıurfa Arkeoloji Müzesi'nde. [hayret] Görünen o ki, Göbeklitepe tek başına bir mucize değildi. Bütün bir bölgenin, bütün bir dünyanın parçasıydı.
 
-## 12. EFSANELER VE GERÇEKLER
+## BÖLÜM XII — EFSANELER VE GERÇEKLER
+*Kart: BÖLÜM XII · Efsaneler ve Gerçekler · İddialar ve Bulgular*
 
 [EKRAN: Commons: Akbaba Taşı · yazı kartı "İddia" / "Bilinen"]
 
@@ -249,7 +261,7 @@ Kaybolmuş ileri uygarlık iddiası için de aynı şey geçerli. Göbeklitepe'd
 
 [ağır] Belki de asıl şaşırtıcı olan, efsanelere hiç ihtiyaç olmamasıdır. Göbeklitepe'yi uzaylılar ya da kayıp bir uygarlık yapmadı. Bizim gibi insanlar yaptı. Yazıları, metalleri, tarlaları olmayan, ama yüzlercesi bir araya gelip on tonluk taşları dikebilen insanlar. Gerçek hikâye, efsanelerden daha etkileyici.
 
-## 13. KAPANIŞ
+## KAPANIŞ
 
 [EKRAN: Commons: koruma çatısı, ziyaretçi yolları · Video: ziyaretçiler, uzaktan (yüzler seçilmeden)]
 
@@ -263,14 +275,14 @@ Sümerler bölümünde, yazıyı icat eden insanları anlatmıştık. Göbeklite
 
 Tarih Dosyaları'nın bir sonraki bölümünde görüşmek üzere. Kanalımıza abone olmayı unutmayın.
 
----
+# DOĞRULA TABLOSU
 
 ## İlk yorum (sabitlenecek)
 Sizce Göbeklitepe bir tapınak mıydı, yoksa bir köy mü? Akbaba Taşı sizce ne anlatıyor? Yorumlarda konuşalım.
 
 🔔 Serinin sıradaki bölümü için kanala abone olun.
 
-## Doğrula
+## Doğrulama
 🟡 = güvenilir kaynakla uyumlu, metinde uygun ifade · ⚠️ = tartışmalı, metinde "kaynaklara göre / tartışmalı / bazı araştırmacılar"
 
 | # | İddia | Durum | Not |
