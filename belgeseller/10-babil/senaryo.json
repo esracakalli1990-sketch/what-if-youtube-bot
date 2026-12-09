@@ -995,8 +995,8 @@
      ],
      "start": 10.0,
      "label": [
-      43.0,
-      33.4
+      43.9,
+      34.3
      ]
     }
    ],
@@ -1019,7 +1019,6 @@
      "color": "#c99a2e",
      "start": 1.5,
      "duration": 2.5,
-     "label": "Larsa",
      "dashed": false
     },
     {
@@ -1064,7 +1063,6 @@
      "color": "#c99a2e",
      "start": 7.0,
      "duration": 2.8,
-     "label": "Mari",
      "dashed": false
     }
    ],
@@ -1164,10 +1162,10 @@
   "m_mursili": {
    "taban": "dunya",
    "bounds": {
-    "west": 32.5,
-    "east": 46.5,
-    "south": 32.2625,
-    "north": 40.1375
+    "west": 30.5,
+    "east": 48.5,
+    "south": 31.1375,
+    "north": 41.2625
    },
    "durationSec": 14,
    "title": "Hitit Seferi",
@@ -1411,13 +1409,13 @@
       37.0,
       38.0
      ],
-     "zoom": 1.3
+     "zoom": 1.7
     },
     {
      "t": 5.0,
      "center": [
-      40.5,
-      35.0
+      39.8,
+      36.0
      ],
      "zoom": 1.0
     }
@@ -2322,10 +2320,10 @@
   "m_nabonid": {
    "taban": "dunya",
    "bounds": {
-    "west": 31.8,
-    "east": 49.8,
-    "south": 27.1375,
-    "north": 37.2625
+    "west": 30.8,
+    "east": 50.8,
+    "south": 26.375,
+    "north": 37.625
    },
    "durationSec": 15,
    "title": "Nabonid'in Yolları",
@@ -2536,7 +2534,6 @@
      "color": "#c99a2e",
      "start": 1.5,
      "duration": 3.5,
-     "label": "Ay tanrısının şehri",
      "dashed": true
     },
     {
@@ -2561,7 +2558,6 @@
      "color": "#c99a2e",
      "start": 7.0,
      "duration": 4.5,
-     "label": "~10 yıl çölde",
      "dashed": false
     }
    ],
@@ -2626,13 +2622,13 @@
       41.0,
       34.6
      ],
-     "zoom": 1.4
+     "zoom": 1.55
     },
     {
      "t": 6.5,
      "center": [
       40.8,
-      32.2
+      32.0
      ],
      "zoom": 1.0
     }
@@ -2947,7 +2943,6 @@
      "color": "#5f8f4e",
      "start": 6.5,
      "duration": 3.5,
-     "label": "Savaşmadan",
      "dashed": true
     }
    ],
@@ -2978,7 +2973,7 @@
      ],
      "label": "Ekbatana",
      "start": 0.6,
-     "side": "right"
+     "side": "left"
     },
     {
      "at": [
@@ -3047,10 +3042,10 @@
     {
      "t": 4.5,
      "center": [
-      44.6,
-      33.2
+      45.0,
+      33.4
      ],
-     "zoom": 2.6
+     "zoom": 2.4
     }
    ]
   },

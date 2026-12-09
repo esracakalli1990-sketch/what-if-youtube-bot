@@ -70,20 +70,20 @@ M["m_hammurabi"] = {"taban": "dunya", "bounds": fit_bounds((43.5, 33.0), 10), "d
     "regions": [{"name": "Babil", "color": BABIL, "poly": BABIL_KUCUK, "start": 0.8, "end": 10.0,
                  "label": [44.4, 31.85]},
                 {"name": "Hammurabi'nin Babil'i", "color": BABIL, "poly": HAMMURABI_ULKE, "start": 10.0,
-                 "label": [43.0, 33.4]}],
+                 "label": [43.9, 34.3]}],
     "routes": [{"points": [C["Babil"], [45.2, 31.9], C["Larsa"]], "color": BABIL, "start": 1.5, "duration": 2.5,
-                "label": "Larsa", "dashed": False},
+                "dashed": False},
                {"points": [C["Babil"], [44.6, 33.0], C["Eşnunna"]], "color": BABIL, "start": 4.5, "duration": 2.0,
                 "dashed": False},
                {"points": [C["Babil"], [42.8, 33.7], [41.6, 34.2], C["Mari"]], "color": BABIL, "start": 7.0,
-                "duration": 2.8, "label": "Mari", "dashed": False}],
+                "duration": 2.8, "dashed": False}],
     "clashes": [{"at": C["Larsa"], "start": 4.0}, {"at": C["Eşnunna"], "start": 6.5}, {"at": C["Mari"], "start": 9.8}],
     "cities": [city("Babil", 0.6, True, "left"), city("Larsa", 1.0, side="right"), city("Eşnunna", 1.0, side="right"),
                city("Mari", 1.0, side="left"), city("Aşşur", 1.0, side="right")],
     "years": [{"t": 0.5, "text": "MÖ 1763"}, {"t": 7.0, "text": "MÖ ~1761"}], "note": "Yaklaşık sınırlar",
     "camera": [{"t": 0, "center": [43.5, 33.0], "zoom": 1.0}]}
 
-M["m_mursili"] = {"taban": "dunya", "bounds": fit_bounds((39.5, 36.2), 14), "durationSec": 14,
+M["m_mursili"] = {"taban": "dunya", "bounds": fit_bounds((39.5, 36.2), 18), "durationSec": 14,
     "title": "Hitit Seferi", "subtitle": "I. Murşili, MÖ 1595",
     "rivers": nehirler(0.3),
     "routes": [{"points": [C["Hattuşa"], [35.6, 38.6], [36.6, 37.0], C["Halep"], [38.6, 36.0], [40.1, 35.3],
@@ -94,7 +94,7 @@ M["m_mursili"] = {"taban": "dunya", "bounds": fit_bounds((39.5, 36.2), 14), "dur
     "labels": [{"at": [33.5, 39.2], "text": "Anadolu", "start": 0.4, "kind": "land"},
                {"at": [33.5, 34.4], "text": "Akdeniz", "start": 0.4, "kind": "sea"}],
     "years": [{"t": 0.5, "text": "MÖ 1595"}], "note": "Güzergâh yaklaşıktır",
-    "camera": [{"t": 0, "center": [37.0, 38.0], "zoom": 1.3}, {"t": 5.0, "center": [40.5, 35.0], "zoom": 1.0}]}
+    "camera": [{"t": 0, "center": [37.0, 38.0], "zoom": 1.7}, {"t": 5.0, "center": [39.8, 36.0], "zoom": 1.0}]}
 
 M["m_asur_golge"] = {"taban": "dunya", "bounds": fit_bounds((40.0, 33.8), 18), "durationSec": 13,
     "title": "Asur'un Gölgesinde", "subtitle": "MÖ 9.–7. yüzyıl",
@@ -136,19 +136,19 @@ M["m_kudus"] = {"taban": "dunya", "bounds": fit_bounds((39.8, 33.6), 13), "durat
     "years": [{"t": 0.5, "text": "MÖ 597"}, {"t": 6.0, "text": "MÖ ~586"}], "note": "Yaklaşık sınırlar ve güzergâh",
     "camera": [{"t": 0, "center": [39.8, 33.6], "zoom": 1.0}]}
 
-M["m_nabonid"] = {"taban": "dunya", "bounds": fit_bounds((40.8, 32.2), 18), "durationSec": 15,
+M["m_nabonid"] = {"taban": "dunya", "bounds": fit_bounds((40.8, 32.0), 20), "durationSec": 15,
     "title": "Nabonid'in Yolları", "subtitle": "Harran ve Teyma, MÖ 556–543",
     "rivers": nehirler(0.3),
     "regions": [{"name": "Yeni Babil", "color": BABIL, "poly": BABIL_YENI, "start": 0.8, "label": [41.0, 33.6]}],
     "routes": [{"points": [C["Babil"], [42.2, 33.6], [40.1, 35.3], C["Harran"]], "color": BABIL, "start": 1.5,
-                "duration": 3.5, "label": "Ay tanrısının şehri", "dashed": True},
+                "duration": 3.5, "dashed": True},
                {"points": [C["Babil"], [42.5, 31.0], [40.5, 29.2], C["Teyma"]], "color": BABIL, "start": 7.0,
-                "duration": 4.5, "label": "~10 yıl çölde", "dashed": False}],
+                "duration": 4.5, "dashed": False}],
     "cities": [city("Babil", 0.6, True, "right"), city("Harran", 1.0, True, "right", "Harran (Şanlıurfa)"),
                city("Teyma", 6.8, True, "left", "Teyma vahası")],
     "labels": [{"at": [39.8, 29.8], "text": "Arabistan Çölü", "start": 6.5, "kind": "land"}],
     "years": [{"t": 0.5, "text": "MÖ 556"}, {"t": 7.0, "text": "MÖ ~552"}], "note": "Güzergâh yaklaşıktır",
-    "camera": [{"t": 0, "center": [41.0, 34.6], "zoom": 1.4}, {"t": 6.5, "center": [40.8, 32.2], "zoom": 1.0}]}
+    "camera": [{"t": 0, "center": [41.0, 34.6], "zoom": 1.55}, {"t": 6.5, "center": [40.8, 32.0], "zoom": 1.0}]}
 
 M["m_kiros"] = {"taban": "dunya", "bounds": fit_bounds((44.0, 34.0), 22), "durationSec": 15,
     "title": "Pers Kralı Kiros", "subtitle": "Babil'in düşüşü, MÖ 539",
@@ -159,12 +159,12 @@ M["m_kiros"] = {"taban": "dunya", "bounds": fit_bounds((44.0, 34.0), 22), "durat
     "routes": [{"points": [C["Ekbatana"], [46.5, 34.2], C["Opis"]], "color": PERS, "start": 2.5, "duration": 3.0,
                 "dashed": False},
                {"points": [C["Opis"], C["Sippar"], C["Babil"]], "color": PERS, "start": 6.5, "duration": 3.5,
-                "label": "Savaşmadan", "dashed": True}],
+                "dashed": True}],
     "clashes": [{"at": C["Opis"], "start": 5.6}],
-    "cities": [city("Babil", 0.6, True, "left"), city("Ekbatana", 0.6, side="right"), city("Pasargad", 0.6, side="right"),
+    "cities": [city("Babil", 0.6, True, "left"), city("Ekbatana", 0.6, side="left"), city("Pasargad", 0.6, side="right"),
                city("Opis", 5.0, side="right"), city("Sippar", 7.5, side="left")],
     "labels": SEALAR, "years": [{"t": 0.5, "text": "MÖ 539"}], "note": "Yaklaşık sınırlar; Opis'in yeri tartışmalı",
-    "camera": [{"t": 0, "center": [44.0, 34.0], "zoom": 1.0}, {"t": 4.5, "center": [44.6, 33.2], "zoom": 2.6}]}
+    "camera": [{"t": 0, "center": [44.0, 34.0], "zoom": 1.0}, {"t": 4.5, "center": [45.0, 33.4], "zoom": 2.4}]}
 
 M["m_iskender"] = {"taban": "dunya", "bounds": fit_bounds((34.0, 36.0), 28), "durationSec": 15,
     "title": "İskender Babil'de", "subtitle": "MÖ 331–323",
