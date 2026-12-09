@@ -1162,10 +1162,10 @@
   "m_mursili": {
    "taban": "dunya",
    "bounds": {
-    "west": 30.5,
-    "east": 48.5,
-    "south": 31.1375,
-    "north": 41.2625
+    "west": 29.5,
+    "east": 49.5,
+    "south": 30.975,
+    "north": 42.225
    },
    "durationSec": 14,
    "title": "Hitit Seferi",
@@ -1409,13 +1409,13 @@
       37.0,
       38.0
      ],
-     "zoom": 1.7
+     "zoom": 1.9
     },
     {
      "t": 5.0,
      "center": [
-      39.8,
-      36.0
+      39.5,
+      36.6
      ],
      "zoom": 1.0
     }
@@ -2320,10 +2320,10 @@
   "m_nabonid": {
    "taban": "dunya",
    "bounds": {
-    "west": 30.8,
-    "east": 50.8,
-    "south": 26.375,
-    "north": 37.625
+    "west": 29.6,
+    "east": 51.6,
+    "south": 26.1125,
+    "north": 38.4875
    },
    "durationSec": 15,
    "title": "Nabonid'in Yolları",
@@ -2620,15 +2620,15 @@
      "t": 0,
      "center": [
       41.0,
-      34.6
+      34.4
      ],
-     "zoom": 1.55
+     "zoom": 1.7
     },
     {
      "t": 6.5,
      "center": [
-      40.8,
-      32.0
+      40.6,
+      32.3
      ],
      "zoom": 1.0
     }
