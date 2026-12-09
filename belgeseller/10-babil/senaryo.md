@@ -53,7 +53,7 @@ Bu yeni krallıklardan biri, Fırat Nehri'nin kıyısında, o güne kadar pek ö
 
 [EKRAN: Commons: Hammurabi'nin kabartması (British Museum), dua eden kral · alt bant "Hammurabi · MÖ ~1792–1750"]
 
-[sakin] Hammurabi, milattan önce yaklaşık bin yedi yüz doksan iki yılında tahta çıktı. Saltanatının ilk yirmi yılında büyük savaşlara girmedi. Kanallar kazdırdı, tapınaklar onarttı, şehirlerinin surlarını güçlendirdi. Ve komşularını dikkatle izledi.
+[sakin] Hammurabi, milattan önce yaklaşık bin yedi yüz doksan iki yılında tahta çıktı. Saltanatının ilk yıllarında birkaç küçük sefer dışında, enerjisini daha çok kendi ülkesine harcadı. Kanallar kazdırdı, tapınaklar onarttı, şehirlerinin surlarını güçlendirdi. Ve komşularını dikkatle izledi.
 
 [EKRAN: Commons: Mari mektupları, kil tabletler (Louvre) · Commons: Mari sarayı kalıntıları]
 
@@ -126,7 +126,7 @@ Milattan önce altı yüz beş yılında veliaht prens, bugünkü Gaziantep sın
 
 [sakin] Nebukadnezar kırk üç yıl hüküm sürdü. Seferleri onu Suriye'ye, Fenike kıyılarına, Kudüs'e kadar götürdü. Ama kendi yazıtlarında savaşlardan çok, yaptırdığı binalardan söz eder. Babil'de bugün bulunan tuğlaların çok büyük bir kısmının üzerinde aynı damga vardır: Babil kralı Nebukadnezar.
 
-[EKRAN: HARİTA — Babil şehir planı: Fırat şehrin ortasından geçer; iç ve dış surlar; Tören Yolu kuzeyden İştar Kapısı'ndan girer, Esagila tapınağına ve kuleye uzanır; Güney Sarayı]
+[EKRAN: Commons: Babil şehir planı (Koldewey kazı planı) · yavaş kayma → Commons: Babil kalıntıları, havadan]
 
 Nebukadnezar'ın Babil'i, Fırat'ın iki yakasına yayılmış, çifte surlarla çevrili dev bir şehirdi. Döneminin en büyük şehirlerinden biriydi. Şehre kuzeyden giren geniş bir tören yolu vardı. Yeni yıl bayramında tanrı heykelleri bu yoldan geçirilir, halk yolun iki yanında toplanırdı.
 
@@ -159,9 +159,9 @@ Nebukadnezar'ın seferlerinden biri, güneydeki Yahuda Krallığı'naydı. Milat
 
 Ama gerçek kule, çok farklı görünüyordu. Mezopotamya şehirlerinde, tapınakların yanında basamaklı, devasa kerpiç kuleler yapılırdı. Bunlara ziggurat denir. Sümerler bölümünde Ur'daki zigguratı görmüştük. Babil'in zigguratı ise hepsinden büyüktü. Adı Etemenanki'ydi. Yani "göğün ve yerin temel evi".
 
-[EKRAN: HARİTA — Babil şehir planında Etemenanki'ye yakınlaşma; kare taban, basamaklı yükselen silüet; yanında Esagila tapınağı]
+[EKRAN: Commons: Etemenanki ve Esagila'nın maketi ya da rekonstrüksiyon çizimi · yavaş yakınlaşma]
 
-[hayret] Bir kil tablet, bu kulenin ölçülerini verir. Bu tablete göre kulenin tabanı her kenarda yaklaşık doksan metreydi. Yüksekliğinin de yaklaşık bu kadar olduğu düşünülüyor. Yani bugünkü otuz katlı bir bina kadar. Kuleyi Nabopolassar başlattı, Nebukadnezar tamamladı. Nebukadnezar yazıtında, kulenin tepesini göğe yarıştırdığını söyler.
+[hayret] Bir kil tablet, bu kulenin ölçülerini verir. Bu tablete göre kulenin tabanı her kenarda yaklaşık doksan metreydi. Yüksekliğinin de yaklaşık bu kadar olduğu düşünülüyor. Yani bugünkü otuz katlı bir bina kadar. Kule çok daha eski temellerin üzerine kurulmuştu. Nabopolassar onu yeniden yaptırmaya başladı, Nebukadnezar tamamladı. Nebukadnezar yazıtında, kulenin tepesini göğe yarıştırdığını söyler.
 
 [EKRAN: Commons: Etemenanki'nin modeli ya da rekonstrüksiyon çizimi · Commons: Esagila tableti (Louvre)]
 
@@ -261,7 +261,7 @@ Kiros, Babil'e girdikten sonra bir kil silindir yazdırdı. Silindirde Nabonid'i
 
 [EKRAN: Commons: Kiros Silindiri, çivi yazısı yakın]
 
-Kiros Silindiri'ni bugün bazıları "dünyanın ilk insan hakları bildirgesi" olarak anar. Tarihçilerin çoğu bunu abartılı bulur. Silindir, Mezopotamya'da yeni kralların yazdırdığı geleneksel bir yazıttır ve yeni yönetimi meşru göstermeyi amaçlar. [ağır] Ama şurası kesin: Babil, bin yıl sonra ilk kez, kendi kralı olmayan bir şehre dönüşmüştü.
+Kiros Silindiri'ni bugün bazıları "dünyanın ilk insan hakları bildirgesi" olarak anar. Tarihçilerin çoğu bunu abartılı bulur. Silindir, Mezopotamya'da yeni kralların yazdırdığı geleneksel bir yazıttır ve yeni yönetimi meşru göstermeyi amaçlar. [ağır] Ama şurası kesin: Babil'in kendi krallarının dönemi, o gün sona ermişti.
 
 ---
 
@@ -332,7 +332,7 @@ Tarih Dosyaları'nın bir sonraki bölümünde görüşmek üzere. Kanalımıza 
 | 5 | Bab-ili = "tanrının kapısı" | 🟡 | Akadca halk etimolojisi; adın kökeni tartışmalı (Akad öncesi olabilir) — metinde "Akadca'da ... idi" |
 | 6 | Babil I. Hanedanı ~MÖ 1894 kuruldu; Hammurabi 6. kral | 🟡 | Orta kronoloji |
 | 7 | Hammurabi MÖ 1792–1750 | 🟡 | Orta kronoloji; metinde "yaklaşık" |
-| 8 | İlk yıllar: kanal, tapınak, sur (yıl adları) | 🟡 | Hammurabi yıl adları |
+| 8 | İlk yıllar: birkaç küçük sefer (Uruk, Isin ~1787); ağırlık kanal, tapınak, sur (yıl adları) | 🟡 | Hammurabi yıl adları |
 | 9 | Mari mektubu: "Tek başına güçlü kral yok; 10–15 kral Babilli Hammurabi'nin peşinden gider" | 🟡 | Dossin 1938 (ARM); metinde özetlenerek |
 | 10 | Larsa 1763, Eşnunna ~1762, Mari ~1761 (yıkım ~1759) | 🟡 | Charpin, *Hammurabi of Babylon* |
 | 11 | Stel: siyah taş (bazalt), ~2,25 m; ~282 madde | 🟡 | Louvre Sb 8; madde sayısı modern numaralama |
@@ -365,7 +365,7 @@ Tarih Dosyaları'nın bir sonraki bölümünde görüşmek üzere. Kanalımıza 
 | 38 | Etemenanki = "göğün ve yerin temel evi" | 🟡 | George |
 | 39 | Esagila tableti: taban ~91 m; yükseklik de benzer tahmin | ⚠️ | Louvre AO 6555 (MÖ 229 kopyası); yükseklik yorumu tartışmalı → "düşünülüyor" |
 | 40 | "30 katlı bina kadar" | 🟡 | ~90 m ≈ 30 kat (3 m/kat) |
-| 41 | Nabopolassar başlattı, Nebukadnezar tamamladı; "tepesini göğe yarıştırdı" | 🟡 | Nebukadnezar yazıtları (Etemenanki silindiri) |
+| 41 | Daha eski temeller (Asur dönemi onarımları dahil); Nabopolassar yeniden yapıma başladı, Nebukadnezar tamamladı; "tepesini göğe yarıştırdı" | 🟡 | George 2005/6; Nebukadnezar yazıtları |
 | 42 | Tevrat anlatısının Etemenanki'den etkilendiği | ⚠️ | Yaygın görüş — metinde "pek çok araştırmacı" |
 | 43 | İskender yıkıntıların temizlenmesini emretti; iş yarım kaldı | 🟡 | Strabon 16.1.5; Arrianos 7.17 — metinde "kaynaklara göre" |
 | 44 | Bugün yalnızca taban izi, sulu çukur | 🟡 | Ören yeri |
@@ -392,6 +392,7 @@ Tarih Dosyaları'nın bir sonraki bölümünde görüşmek üzere. Kanalımıza 
 | 65 | Herodot: Fırat'ın yönünü değiştirme | ⚠️ | Herodot 1.191 — metinde "büyük ihtimalle sonradan çıkmış hikâye" |
 | 66 | Kiros Silindiri içeriği; Rassam 1879'da buldu | 🟡 | British Museum (BM 90920) |
 | 67 | "İlk insan hakları bildirgesi" iddiası abartılı | 🟡 | Kuhrt 1983; BM |
+| 67b | "Babil'in kendi krallarının dönemi sona erdi" (Nabonid son yerli kral; sonraki isyancı "Nebukadnezar"ler kısa ömürlü) | 🟡 | Beaulieu 2018 |
 | 68 | Gaugamela (Erbil yakınları) MÖ 331; Babil savaşmadan açıldı | 🟡 | Arrianos |
 | 69 | İskender Haziran MÖ 323, Babil, 32 yaş; ölüm sebebi tartışmalı | 🟡 | |
 | 70 | Astronomi günlüğü: "Kral öldü" (BM 45962) | 🟡 | Sachs & Hunger, -322 |
