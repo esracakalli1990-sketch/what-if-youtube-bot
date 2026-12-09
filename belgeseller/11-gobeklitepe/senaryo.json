@@ -83,38 +83,433 @@
    "commons": "File:Kevin MacLeod - Silver Blue Light.ogg"
   }
  },
- "images": {},
- "thumbnails": [],
+ "images": {
+  "dunya": {
+   "commons": "File:Whole world - land and oceans 12000.jpg",
+   "original": true
+  },
+  "d_genel": {
+   "commons": "File:Göbeklitepe Building D 5310.jpg",
+   "min_width": 800
+  },
+  "d_cati": {
+   "commons": "File:Göbeklitepe Building D 5350.jpg",
+   "min_width": 800
+  },
+  "d_cati2": {
+   "commons": "File:Göbeklitepe Building D 5351.jpg",
+   "min_width": 800
+  },
+  "d_tilki": {
+   "commons": "File:Göbeklitepe Building D 5389.jpg",
+   "min_width": 800
+  },
+  "d_kemer": {
+   "commons": "File:Göbeklitepe Building D 5390.jpg",
+   "min_width": 800
+  },
+  "d_akbaba_ust": {
+   "commons": "File:Göbeklitepe Building D 5392.jpg",
+   "min_width": 800
+  },
+  "d_akbaba_alt": {
+   "commons": "File:Göbeklitepe Building D 5393.jpg",
+   "min_width": 800
+  },
+  "d_yan": {
+   "commons": "File:Göbeklitepe Building D 5387.jpg",
+   "min_width": 800
+  },
+  "d_kabartma": {
+   "commons": "File:Göbeklitepe Building D sept 2019 5387crop.jpg",
+   "min_width": 800
+  },
+  "d_tilki2": {
+   "commons": "File:Göbeklitepe Building D 5320.jpg",
+   "min_width": 800
+  },
+  "c_genel": {
+   "commons": "File:Göbeklitepe Building C 5299.jpg",
+   "min_width": 800
+  },
+  "c_genel2": {
+   "commons": "File:Göbeklitepe Building C 5305.jpg",
+   "min_width": 800
+  },
+  "c_genel3": {
+   "commons": "File:Göbeklitepe Building C 5306.jpg",
+   "min_width": 800
+  },
+  "c_seki": {
+   "commons": "File:Göbeklitepe Building C 5309.jpg",
+   "min_width": 800
+  },
+  "c_domuz": {
+   "commons": "File:Göbeklitepe Building C 5301.jpg",
+   "min_width": 800
+  },
+  "c_heykel": {
+   "commons": "File:Göbeklitepe Building C sept 2019 5373crop.jpg",
+   "min_width": 800
+  },
+  "c_kabartma": {
+   "commons": "File:Göbeklitepe Building C 3143.jpg",
+   "min_width": 800
+  },
+  "c_kabartma2": {
+   "commons": "File:Göbeklitepe Building C 5372.jpg",
+   "min_width": 800
+  },
+  "a_genel": {
+   "commons": "File:Urfa Gobeklitepe Building A sept 2019 5333.jpg",
+   "min_width": 800
+  },
+  "a_yilan": {
+   "commons": "File:Urfa Gobeklitepe Building A sept 2019 5334.jpg",
+   "min_width": 800
+  },
+  "a_okuz": {
+   "commons": "File:Urfa Göbeklitepe Building A sept 2019 5407.jpg",
+   "min_width": 800
+  },
+  "a_yurume": {
+   "commons": "File:Urfa Göbeklitepe Building A 5345.jpg",
+   "min_width": 800
+  },
+  "b_tilki": {
+   "commons": "File:Urfa Gobeklitepe Building B sept 2019 5332.jpg",
+   "min_width": 800
+  },
+  "cati_panorama": {
+   "commons": "File:Archäologiepark Göbekli Tepe.jpg",
+   "min_width": 800
+  },
+  "yapi_genel": {
+   "commons": "File:Circular stone enclosure with T-shaped pillars under a roof, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024.jpg",
+   "min_width": 800
+  },
+  "yapi_genel2": {
+   "commons": "File:Excavated stone enclosure with T-shaped pillars, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024.jpg",
+   "min_width": 800
+  },
+  "panorama": {
+   "commons": "File:Gobeklitepe Panorama.jpg",
+   "min_width": 800
+  },
+  "tepe_manzara": {
+   "commons": "File:Göbekli Tepe - landscape.jpg",
+   "min_width": 800
+  },
+  "ova_manzara": {
+   "commons": "File:Göbekli Tepe Fields.JPG",
+   "min_width": 800
+  },
+  "tepe_yamac": {
+   "commons": "File:Göbekli Tepe surrounding area.JPG",
+   "min_width": 800
+  },
+  "dikilitas_kabartma2": {
+   "commons": "File:Göbekli Tepe 14.09.2011 Tier-Stele 211.jpg",
+   "min_width": 800
+  },
+  "kazi_alani": {
+   "commons": "File:Gobekli Tepe enclosures under the protective roof, Turkey, 2024.jpg",
+   "min_width": 800
+  },
+  "kabartma_2011": {
+   "commons": "File:Göbekli Tepe - Türkei 2011 174.jpg",
+   "min_width": 800
+  },
+  "hayvan_giris": {
+   "commons": "File:Göbekli Tepe Animal Entrance.JPG",
+   "min_width": 800
+  },
+  "tepe_dis": {
+   "commons": "File:Göbekli2012-15.jpg",
+   "min_width": 800
+  },
+  "cati_dis": {
+   "commons": "File:Göbeklitepe Ören Yeri 2023.jpg",
+   "min_width": 800
+  },
+  "karahan_leopar": {
+   "commons": "File:Leopardenskulptur.Karahantepe.MNR.25966.P1067778.jpg",
+   "min_width": 800
+  },
+  "bas_heykel": {
+   "commons": "File:Periodo neolitico, testa umana, in calcare, da nevali çori-sanliurfa, 8500-7900 ac ca. (museo di sanliurfa).jpg",
+   "min_width": 800
+  },
+  "sayburc_replika": {
+   "commons": "File:Sayburc.Reliefszenen.Replik.jpg",
+   "min_width": 800
+  },
+  "karahan_kap": {
+   "commons": "File:Steingefaess.Chlorit.Karahantepe.MNR.25365.P1067751.jpg",
+   "min_width": 800
+  },
+  "plan_hava": {
+   "commons": "File:The archaeological site of Göbekli Tepe - main excavation area (rotated 270 deg).png",
+   "min_width": 800
+  },
+  "kazi_maketi": {
+   "commons": "File:Göbeklitepe kazı alanı maketi (2).jpg",
+   "min_width": 800
+  },
+  "yapi_yakin": {
+   "commons": "File:Two central pillars inside a stone-walled enclosure, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024.jpg",
+   "min_width": 800
+  },
+  "yamac": {
+   "commons": "File:View from near Gobekli Tepe.jpg",
+   "min_width": 800
+  },
+  "kus_insan": {
+   "commons": "File:Vogelmenschenrelief.Kalkstein.Goebeklitepe.MNR.23450.P1067712.jpg",
+   "min_width": 800
+  },
+  "domuz_heykel": {
+   "commons": "File:Wildschweinskulptur.Kalkstein.Goebeliktepe.MNR.25853.Replik.P1067669.jpg",
+   "min_width": 800
+  },
+  "akbaba": {
+   "commons": "File:Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey (cropped).jpg",
+   "min_width": 800
+  },
+  "akbaba2": {
+   "commons": "File:Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey.jpg",
+   "min_width": 800
+  },
+  "diorama_tas": {
+   "commons": "File:Şanlıurfa Müzesi kamusal alan (2).jpg",
+   "min_width": 800
+  },
+  "diorama_alet": {
+   "commons": "File:Şanlıurfa Müzesi kamusal alan (3).jpg",
+   "min_width": 800
+  },
+  "kabartma_blok": {
+   "commons": "File:Göbekli2012-3.jpg",
+   "min_width": 800
+  },
+  "tas_kap": {
+   "commons": "File:Şanlıurfa Müzesi Neotilik Çağ taş kase parçası.jpg",
+   "min_width": 800
+  },
+  "totem": {
+   "commons": "File:Urfa museum Totemlike head sept 2019 4855.jpg",
+   "min_width": 800
+  },
+  "totem2": {
+   "commons": "File:Urfa museum Totemlike head sept 2019 4858.jpg",
+   "min_width": 800
+  },
+  "nevali_maket": {
+   "commons": "File:Nevali Çori kazı alanı maketi (2).jpg",
+   "min_width": 800
+  },
+  "nevali_baslar": {
+   "commons": "File:Nevalı Çori portrait, Neolithic age (8400-8100 BCE), Urfa Museum.jpg",
+   "min_width": 800
+  },
+  "nevali_stel": {
+   "commons": "File:Nevalı Çori stela. Şanlıurfa - Archeology Museum, July 2025.jpg",
+   "min_width": 800
+  },
+  "nevali_totem": {
+   "commons": "File:Totem head. Nevalı Çori (8400-8100 BCE) Şanlıurfa - Archeology Museum, July 2025.jpg",
+   "min_width": 800
+  },
+  "nevali_heykelcik": {
+   "commons": "File:Urfa museum Human Statuette Nevalı Çori - Neolithic age 4781.jpg",
+   "min_width": 800
+  },
+  "nevali_kap": {
+   "commons": "File:Urfa museum Fragment of stone vessel Nevalı Çori - Neolithic age 4794.jpg",
+   "min_width": 800
+  },
+  "urfa_adami": {
+   "commons": "File:Urfa Adamı.jpg",
+   "min_width": 800
+  },
+  "urfa_yuz": {
+   "commons": "File:Urfa museum Urfa Man sept 2019 4884.jpg",
+   "min_width": 800
+  },
+  "urfa_eller": {
+   "commons": "File:Urfa museum Urfa Man in 2024 7294.jpg",
+   "min_width": 800
+  },
+  "urfa_yakin": {
+   "commons": "File:Urfa man portrait.jpg",
+   "min_width": 800
+  },
+  "f_yapi0": {
+   "commons": "File:Göbeklitepe Building F 3195.jpg",
+   "min_width": 800
+  },
+  "f_yapi": {
+   "commons": "File:Göbeklitepe Building F 3198.jpg",
+   "min_width": 800
+  },
+  "f_yapi2": {
+   "commons": "File:Göbeklitepe Building F 5370.jpg",
+   "min_width": 800
+  },
+  "karahan_genel": {
+   "commons": "File:Karahantepe2.jpg",
+   "min_width": 800
+  },
+  "karahan_bas": {
+   "commons": "File:Urfa museum Karahantepe Human face Neolithic Age in 2025 9277.jpg",
+   "min_width": 800
+  },
+  "karahan_genel2": {
+   "commons": "File:Karahan Tepe overview.jpg",
+   "min_width": 800
+  },
+  "karahan_oda": {
+   "commons": "File:Karahan Tepe stelae.jpg",
+   "min_width": 800
+  },
+  "karahan_oda2": {
+   "commons": "File:Karahan Tepe excavation.jpg",
+   "min_width": 800
+  },
+  "sayburc": {
+   "commons": "File:Master of animals. Sayburç reliefs man, 9th millenium BCE.jpg",
+   "min_width": 800
+  },
+  "sayburc2": {
+   "commons": "File:Urn cambridge.org id binary 20221201181421541-0856 S0003598X22001259 S0003598X22001259 fig6.png",
+   "min_width": 800
+  },
+  "tastepeler_harita": {
+   "commons": "File:Sayburç map.jpg",
+   "min_width": 800
+  },
+  "siyez": {
+   "commons": "File:Triticum monococcum MHNT.BOT.2015.2.37.jpg",
+   "min_width": 800
+  },
+  "bugday_cicek": {
+   "commons": "File:Einkorn(Blüte).JPG",
+   "min_width": 800
+  },
+  "bugday_yesil": {
+   "commons": "File:Blüte Einkorn Version II.JPG",
+   "min_width": 800
+  },
+  "ceylan": {
+   "commons": "File:Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg",
+   "min_width": 800
+  },
+  "ceylan_surusu": {
+   "commons": "File:Джейран (Gazella subgutturosa).jpg",
+   "min_width": 800
+  },
+  "yaban_esek": {
+   "commons": "File:Onagers Negev Mountains 1.jpg",
+   "min_width": 800
+  },
+  "karacadag": {
+   "commons": "File:Karapınar; Blick nach Osten auf Karacadağ-Berge.JPG",
+   "min_width": 800
+  },
+  "karacadag_ova": {
+   "commons": "File:Viranşehir 13.09.2011 Basaltplateau des Karacadağ 206.jpg",
+   "min_width": 800
+  },
+  "harran_ova": {
+   "commons": "File:Urfa-Harran Ovası 15 10 1984 Sultantepe bei Yardımcı.jpg",
+   "min_width": 800
+  },
+  "ataturk_uydu": {
+   "commons": "File:Atatürk Dam S2A 432 1282mixed crop 10 (35402786823).jpg",
+   "min_width": 800
+  },
+  "schmidt": {
+   "commons": "File:Klaus Schmidt Monumento 2014 4.jpg",
+   "min_width": 800
+  },
+  "schmidt2": {
+   "commons": "File:Klaus Schmidt Monumento 2014 (cropped).jpg",
+   "min_width": 800
+  },
+  "muze_salon": {
+   "commons": "File:UrfaMuseumGöbekli.jpg",
+   "min_width": 800
+  }
+ },
+ "thumbnails": [
+  {
+   "sablon": "v2",
+   "arka_plan": "d_genel",
+   "arka_plan_kadraj": "50% 45%",
+   "hale": "transparent",
+   "line1": "Piramitlerden",
+   "line2": "7.000 yıl önce",
+   "vurgu": "#FFC83D"
+  },
+  {
+   "sablon": "v2",
+   "arka_plan": "akbaba2",
+   "arka_plan_kadraj": "50% 40%",
+   "hale": "transparent",
+   "line1": "Akbaba Taşı",
+   "line2": "ne anlatıyor?",
+   "vurgu": "#FFC83D"
+  },
+  {
+   "sablon": "v2",
+   "arka_plan": "yapi_yakin",
+   "arka_plan_kadraj": "50% 50%",
+   "hale": "transparent",
+   "line1": "Önce tapınak",
+   "line2": "sonra şehir",
+   "vurgu": "#FF5A3C"
+  }
+ ],
  "stock": {
   "ova_sabah": {
-   "q": "plain hills morning mist turkey"
+   "q": "plain hills morning mist turkey",
+   "id": 11079795
   },
   "kuru_ot": {
-   "q": "dry grass hill wind"
+   "q": "dry grass hill wind",
+   "id": 6568462
   },
   "step_ruzgar": {
-   "q": "steppe grassland wind"
+   "q": "steppe grassland wind",
+   "id": 4818803
   },
   "baraj_golu": {
-   "q": "lake reservoir calm water hills"
+   "q": "lake reservoir calm water hills",
+   "id": 20151083
   },
   "bugday_tarla": {
-   "q": "wheat field wind close up"
+   "q": "wheat field wind close up",
+   "id": 8454409
   },
   "ates_gece": {
-   "q": "campfire night"
+   "q": "campfire night",
+   "id": 29379633
   },
   "kirsal_tepe": {
-   "q": "rural hill landscape aerial"
+   "q": "rural hill landscape aerial",
+   "id": 17128861
   },
   "gun_batimi_tepe": {
-   "q": "sunset hills landscape"
+   "q": "sunset hills landscape",
+   "id": 26202244
   },
   "yildizli_gece": {
-   "q": "starry night sky timelapse"
+   "q": "starry night sky timelapse",
+   "id": 8644889
   },
   "nehir_ova": {
-   "q": "river plain aerial"
+   "q": "river plain aerial",
+   "id": 29491771
   }
  },
  "films": {},
@@ -1036,7 +1431,24 @@
      "text": "[sakin] Şanlıurfa'nın on beş kilometre kuzeydoğusunda, Germuş dağlarının eteğinde, alçak, yuvarlak bir tepe vardır. Köylüler ona yüzyıllardır Göbekli Tepe der. Tepenin üstünde tek bir dut ağacı, etrafında taş yığınları. [duraksama 0.6] Kimse bu taşların altında ne olduğunu bilmiyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "ova_sabah",
+       "start": 0.0,
+       "label": {
+        "title": "ŞANLIURFA",
+        "subtitle": "GÜNEYDOĞU ANADOLU"
+       }
+      },
+      {
+       "image": "cati_dis",
+       "move": "in",
+       "label": {
+        "title": "GÖBEKLİTEPE",
+        "subtitle": "ŞANLIURFA"
+       }
+      },
+      {
+       "image": "panorama",
+       "move": "right"
       }
      ]
     },
@@ -1044,7 +1456,20 @@
      "text": "[hayret] Bugün biliyoruz. Bu tepenin altında, yaklaşık on bir bin beş yüz yıl önce dikilmiş dev taş çemberler var. Stonehenge'den de, Mısır piramitlerinden de yaklaşık yedi bin yıl daha eski. Üstelik onları yapan insanlar ne yazıyı biliyordu, ne metali, ne tekerleği. Tarım bile daha yeni yeni başlıyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yapi_genel",
+       "move": "in"
+      },
+      {
+       "image": "c_genel",
+       "move": "out"
+      },
+      {
+       "image": "d_genel",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.45
+       ]
       }
      ]
     },
@@ -1052,7 +1477,20 @@
      "text": "Bu, Göbeklitepe'nin hikâyesi. Arkeologların \"tarih kitaplarını yeniden yazdırdı\" dediği bir tepenin, ve onu yapan, adlarını hiçbir zaman bilemeyeceğimiz insanların hikâyesi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "d_kemer",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "urfa_adami",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.35
+       ]
       }
      ]
     },
@@ -1060,7 +1498,20 @@
      "text": "Bu yolculukta taşların üzerindeki tilkileri, akbabaları, yılanları okuyacağız. Bu dev taşları kimin, nasıl taşıdığını soracağız. \"Önce tapınak, sonra şehir\" fikrinin bugün neden tartışıldığını göreceğiz. [duraksama 0.6] Ve internette dolaşan efsanelerle, toprağın altından çıkan gerçeği birbirinden ayıracağız.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "akbaba",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "karahan_genel",
+       "move": "right"
+      },
+      {
+       "image": "karahan_oda",
+       "move": "in"
       }
      ]
     }
@@ -1074,7 +1525,16 @@
      "text": "[sakin] Göbekli Tepe'nin bilim dünyasına ilk girişi, bin dokuz yüz altmış üç yılındadır. İstanbul Üniversitesi ile Chicago Üniversitesi'nin ortak bir yüzey araştırması bu bölgeden geçti. Araştırmacılar tepede çok sayıda çakmaktaşı parçası ve kırık kireçtaşı levhalar gördü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tepe_dis",
+       "move": "in"
+      },
+      {
+       "stock": "kirsal_tepe",
+       "start": 0.0
+      },
+      {
+       "stock": "kuru_ot",
+       "start": 2.0
       }
      ]
     },
@@ -1082,7 +1542,16 @@
      "text": "[hayret] Ama bu taşlara pek önem vermediler. Kırık levhaları, Orta Çağ'dan kalma bir mezarlığın taşları sandılar. Tepe, kısa bir notla rapora geçti ve otuz yıl boyunca unutuldu. [duraksama 0.6] O otuz yıl içinde tepe tarlaya dönüştü. Köylüler, sabanlarına takılan taşları kenara yığdı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kabartma_blok",
+       "move": "in"
+      },
+      {
+       "image": "tepe_yamac",
+       "move": "right"
+      },
+      {
+       "image": "kabartma_2011",
+       "move": "out"
       }
      ]
     },
@@ -1090,7 +1559,16 @@
      "text": "Bu arada, yaklaşık kırk kilometre kuzeyde, Fırat'ın bir kolunun kıyısında başka bir kazı yapılıyordu. Nevalı Çori adlı bu yerleşimde, Alman arkeolog Harald Hauptmann'ın ekibi, daha önce hiç görülmemiş bir şey buldu: Üst kısmı T harfi biçiminde yontulmuş, kollar kabartılmış dikilitaşlar.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_bolge",
+       "transition": "dissolve"
+      },
+      {
+       "stock": "baraj_golu",
+       "start": 0.0
+      },
+      {
+       "image": "ataturk_uydu",
+       "move": "in"
       }
      ]
     },
@@ -1098,7 +1576,20 @@
      "text": "[ağır] Nevalı Çori'nin kazısı uzun sürmedi. Atatürk Barajı'nın gölü dolduğunda yerleşim suların altında kaldı. Çıkarılan eserler müzeye taşındı. [duraksama 0.6] Ama o T biçimli taşlar, bir arkeoloğun aklında kalmıştı. Ekipte çalışmış olan Klaus Schmidt adında genç bir Alman araştırmacının.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "nevali_maket",
+       "move": "in",
+       "label": {
+        "title": "NEVALI ÇORİ",
+        "subtitle": "ŞANLIURFA ARKEOLOJİ MÜZESİ"
+       }
+      },
+      {
+       "image": "nevali_baslar",
+       "move": "in"
+      },
+      {
+       "stock": "baraj_golu",
+       "start": 30.0
       }
      ]
     },
@@ -1106,14 +1597,28 @@
      "text": "[hayret] Bin dokuz yüz doksan dört yılında Schmidt, eski yüzey araştırmasının raporunu okurken o kısa nota rastladı. Tepeye gitti. Tarlanın kenarındaki kırık taşlara baktığında, bunların mezar taşı olmadığını hemen anladı. Bunlar, Nevalı Çori'dekilere benzeyen T biçimli dikilitaşların parçalarıydı. Ertesi yıl, Şanlıurfa Müzesi ile birlikte kazı başladı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "schmidt",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "tepe_dis",
+       "move": "out"
+      },
+      {
+       "image": "d_cati",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM I",
-    "date": "1963–1995 · Tepenin Keşfi"
+    "date": "1963–1995 · Tepenin Keşfi",
+    "image": "tepe_dis"
    },
    "music": "derin"
   },
@@ -1124,7 +1629,16 @@
      "text": "[sakin] Göbeklitepe'yi anlamak için, onu yapan insanların dünyasına bakmak gerekiyor. Yaklaşık on iki bin yıl önce son buzul çağı sona ermişti. İklim ısınıyor, Mezopotamya'nın kuzeyindeki tepeler yabani tahıllarla, meşe ve fıstık ağaçlarıyla kaplanıyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "step_ruzgar",
+       "start": 0.0
+      },
+      {
+       "image": "bugday_yesil",
+       "move": "in"
+      },
+      {
+       "stock": "kuru_ot",
+       "start": 10.0
       }
      ]
     },
@@ -1132,7 +1646,16 @@
      "text": "Bu topraklarda yaşayan insanlar avcı toplayıcıydı. Ceylan, yaban eşeği, yaban domuzu avlıyor, yabani buğday, arpa, mercimek ve fıstık topluyorlardı. Çanak çömlekleri yoktu. Metal bilmiyorlardı. Yazı, ancak yedi bin yıl sonra, güneydeki Sümer şehirlerinde icat edilecekti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "ceylan",
+       "move": "in"
+      },
+      {
+       "image": "ceylan_surusu",
+       "move": "right"
+      },
+      {
+       "image": "yaban_esek",
+       "move": "left"
       }
      ]
     },
@@ -1140,7 +1663,16 @@
      "text": "[hayret] Ders kitaplarında uzun süre şöyle anlatıldı: İnsanlar önce tarıma geçti, köylerde yerleşti, sonra artan ürünle zenginleşti. Ancak ondan sonra, zengin şehirler tapınaklar ve anıtlar yapabildi. [duraksama 0.6] Göbeklitepe bu sıralamayı karıştırdı. Çünkü onu yapanlar, henüz çiftçi değildi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "diorama_alet",
+       "move": "in"
+      },
+      {
+       "image": "diorama_tas",
+       "move": "right"
+      },
+      {
+       "image": "muze_salon",
+       "move": "out"
       }
      ]
     },
@@ -1148,14 +1680,24 @@
      "text": "Bu insanlar tamamen yalnız da değildi. Güneydoğu Anadolu'da, Göbeklitepe ile aynı dönemlerde yaşamış başka topluluklar da vardı. Diyarbakır yakınlarındaki Çayönü, Fırat kıyısındaki Nevalı Çori ve son yıllarda kazılan Karahantepe, aynı dünyanın parçalarıydı. Arkeologlar bu döneme \"Çanak Çömleksiz Neolitik\" diyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_hilal",
+       "transition": "dissolve"
+      },
+      {
+       "stock": "nehir_ova",
+       "start": 0.0
+      },
+      {
+       "image": "karacadag_ova",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM II",
-    "date": "MÖ 10.000 · Avcı Toplayıcılar"
+    "date": "MÖ 10.000 · Avcı Toplayıcılar",
+    "image": "ceylan"
    },
    "music": "derin"
   },
@@ -1166,7 +1708,16 @@
      "text": "[sakin] Kazılar ilerledikçe, tepenin altından yuvarlak ya da oval yapılar çıkmaya başladı. Arkeologlar bunlara A, B, C ve D adını verdi. Her birinin çevresinde taş duvarlar, duvarların içinde de belirli aralıklarla dikilmiş T biçimli dikilitaşlar vardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kazi_alani",
+       "move": "in"
+      },
+      {
+       "image": "cati_panorama",
+       "move": "right"
+      },
+      {
+       "image": "yapi_genel2",
+       "move": "out"
       }
      ]
     },
@@ -1174,7 +1725,24 @@
      "text": "[hayret] Her yapının ortasında ise, diğerlerinden daha büyük iki dikilitaş karşı karşıya duruyordu. D yapısının ortasındaki taşların boyu beş buçuk metreyi bulur. Ağırlıklarının yaklaşık on ton olduğu tahmin ediliyor. Bu taşlar, tek parça kireçtaşından yontulmuştu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "d_genel",
+       "move": "in",
+       "label": {
+        "title": "D YAPISI",
+        "subtitle": "GÖBEKLİTEPE"
+       }
+      },
+      {
+       "image": "yapi_yakin",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "d_cati2",
+       "move": "left"
       }
      ]
     },
@@ -1182,7 +1750,20 @@
      "text": "Duvarların dibinde oturmak için yapılmış taş sekiler vardır. Bazı yapılarda iç içe geçmiş birden fazla duvar halkası görülür. Bu da yapıların bir kerede değil, uzun zaman içinde, defalarca yeniden düzenlendiğini gösteriyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "c_genel",
+       "move": "in",
+       "label": {
+        "title": "C YAPISI",
+        "subtitle": "GÖBEKLİTEPE"
+       }
+      },
+      {
+       "image": "c_seki",
+       "move": "right"
+      },
+      {
+       "image": "c_genel2",
+       "move": "out"
       }
      ]
     },
@@ -1190,14 +1771,24 @@
      "text": "[duraksama 0.6] Ve bunlar, tepedeki yapıların yalnızca küçük bir kısmı. Yer altını tarayan jeofizik ölçümlere göre tepede kazılmamış daha pek çok yapı var. Kaynaklara göre sayıları yirmiye yaklaşıyor. Bugüne kadar kazılan alan, tepenin yalnızca küçük bir bölümü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "plan_hava",
+       "move": "in"
+      },
+      {
+       "image": "kazi_maketi",
+       "move": "right"
+      },
+      {
+       "image": "c_genel3",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM III",
-    "date": "MÖ 9500 · A, B, C ve D Yapıları"
+    "date": "MÖ 9500 · A, B, C ve D Yapıları",
+    "image": "d_genel"
    },
    "music": "tapinak"
   },
@@ -1208,7 +1799,20 @@
      "text": "[sakin] İlk bakışta bu T biçimli taşlar soyut sütunlar gibi görünür. Ama yakından bakınca, yanlarında kabartma kollar fark edilir. Kollar omuzdan aşağı iner, dirsekten bükülür ve eller karnın üzerinde, parmaklar birbirine dönük şekilde birleşir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "d_yan",
+       "move": "in"
+      },
+      {
+       "image": "d_kabartma",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "d_genel",
+       "move": "right"
       }
      ]
     },
@@ -1216,7 +1820,20 @@
      "text": "[hayret] D yapısının ortasındaki büyük taşlardan birinde kolların altında bir kemer görülür. Kemerin üzerinde semboller, kemerden aşağı sarkan bir de tilki postu vardır. Yani bu taşlar sütun değil, insan figürüdür. T harfinin üst kısmı baş, gövde ise vücuttur.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "d_kemer",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.6
+       ]
+      },
+      {
+       "image": "d_tilki",
+       "move": "in"
+      },
+      {
+       "image": "d_tilki2",
+       "move": "right"
       }
      ]
     },
@@ -1224,7 +1841,20 @@
      "text": "Ama bu figürlerin yüzü yoktur. Gözleri, ağızları, saçları işlenmemiştir. [duraksama 0.6] Klaus Schmidt, bunların sıradan insanları değil, ataları ya da insan dışı, kutsal varlıkları temsil ettiğini düşünüyordu. Bugün de kesin bir cevap yok. Kim olduklarını bilmiyoruz.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yapi_yakin",
+       "move": "out"
+      },
+      {
+       "image": "d_cati",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.35
+       ]
+      },
+      {
+       "image": "yapi_genel2",
+       "move": "left"
       }
      ]
     },
@@ -1232,14 +1862,36 @@
      "text": "İlginç olan şu: Aynı dönemde, aynı bölgede, insanları gerçekçi biçimde de yapabiliyorlardı. Şanlıurfa'nın merkezinde bulunan ve yaklaşık on bir bin yıllık olduğu düşünülen bir heykel, gözleri siyah obsidyenden yapılmış, ellerini karnında birleştirmiş bir adamı gösterir. Yani dikilitaşların yüzsüz olması bir beceri eksikliği değildi. Bilinçli bir tercihti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "urfa_adami",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.3
+       ],
+       "label": {
+        "title": "URFA ADAMI",
+        "subtitle": "ŞANLIURFA ARKEOLOJİ MÜZESİ"
+       }
+      },
+      {
+       "image": "urfa_yuz",
+       "move": "in"
+      },
+      {
+       "image": "urfa_eller",
+       "move": "right"
+      },
+      {
+       "image": "urfa_yakin",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM IV",
-    "date": "Dikilitaşların Sırrı"
+    "date": "Dikilitaşların Sırrı",
+    "image": "d_kemer"
    },
    "music": "gizem"
   },
@@ -1250,7 +1902,20 @@
      "text": "[sakin] Dikilitaşların üzerinde insanlardan çok hayvanlar vardır. Tilkiler dişlerini gösterir, yaban domuzları yürür, yılanlar taşın üzerinden aşağı akar gibi iner. Turnalar, yaban öküzleri, akrepler, örümcekler. Her yapının kendine özgü hayvanları var gibidir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "b_tilki",
+       "move": "in",
+       "label": {
+        "title": "B YAPISI",
+        "subtitle": "GÖBEKLİTEPE"
+       }
+      },
+      {
+       "image": "c_domuz",
+       "move": "in"
+      },
+      {
+       "image": "domuz_heykel",
+       "move": "right"
       }
      ]
     },
@@ -1258,7 +1923,24 @@
      "text": "[hayret] Arkeologların dikkatini çeken bir şey var: Taşlara kazınan hayvanların çoğu, bu insanların yediği hayvanlar değil. Yerleşimde bulunan kemiklerin büyük kısmı ceylan ve yaban öküzüne ait. Ama taşlarda en çok tilki, yılan, akbaba ve yaban domuzu görülür. Yani daha çok tehlikeli, korkutucu ya da ölümle ilişkilendirilen hayvanlar.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "a_genel",
+       "move": "in",
+       "label": {
+        "title": "A YAPISI",
+        "subtitle": "GÖBEKLİTEPE"
+       }
+      },
+      {
+       "image": "a_yilan",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "a_okuz",
+       "move": "right"
       }
      ]
     },
@@ -1266,7 +1948,24 @@
      "text": "D yapısındaki 43 numaralı dikilitaş, bunların en ünlüsüdür. Arkeologlar ona \"Akbaba Taşı\" der. Üzerinde kanatlarını açmış bir akbaba, akrepler, kuşlar ve yuvarlak bir nesne görülür. Taşın alt kısmında ise başsız bir insan figürü vardır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "akbaba2",
+       "move": "in",
+       "label": {
+        "title": "AKBABA TAŞI",
+        "subtitle": "43 NUMARALI DİKİLİTAŞ"
+       }
+      },
+      {
+       "image": "d_akbaba_ust",
+       "move": "out"
+      },
+      {
+       "image": "akbaba",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.35
+       ]
       }
      ]
     },
@@ -1274,14 +1973,28 @@
      "text": "[duraksama 0.6] Bu sahne ne anlatıyor? Bazı arkeologlar, ölülerin bedenlerinin açık havada akbabalara bırakıldığı bir ölü gömme geleneğiyle ilişkili olabileceğini düşünüyor. Benzer akbaba sahneleri, birkaç bin yıl sonra Konya'daki Çatalhöyük'te de görülür. Ama bu da bir yorum. Sahnenin kesin anlamını bilmiyoruz.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "akbaba",
+       "move": "in",
+       "focus": [
+        0.4,
+        0.3
+       ]
+      },
+      {
+       "image": "d_akbaba_alt",
+       "move": "right"
+      },
+      {
+       "image": "c_kabartma",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM V",
-    "date": "Tilkiler, Yılanlar, Akbabalar"
+    "date": "Tilkiler, Yılanlar, Akbabalar",
+    "image": "akbaba2"
    },
    "music": "karanlik"
   },
@@ -1292,7 +2005,16 @@
      "text": "[sakin] Bu dev taşlar uzaktan getirilmedi. Tepenin üstündeki kireçtaşı kayalıkta, dikilitaşların çıkarıldığı ocaklar hâlâ görülebiliyor. Bunlardan birinde, kayadan tam ayrılamamış, yaklaşık yedi metre uzunluğunda bir dikilitaş yarım kalmış olarak duruyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "hayvan_giris",
+       "move": "in"
+      },
+      {
+       "image": "tepe_yamac",
+       "move": "right"
+      },
+      {
+       "image": "f_yapi",
+       "move": "out"
       }
      ]
     },
@@ -1300,7 +2022,16 @@
      "text": "[hayret] Bu taşlar çakmaktaşından aletlerle yontuldu. Metal yoktu. Tekerlek yoktu. Taşları çekecek evcil hayvanlar da yoktu. On tonluk bir taşı ocaktan çıkarıp taşımak ve dikmek için, ip, kaldıraç, kızak ve çok sayıda insanın birlikte çalışması gerekiyordu. Kaç kişinin çalıştığı kesin bilinmiyor, ama tahminler yüzlerle ifade ediliyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "diorama_alet",
+       "move": "in"
+      },
+      {
+       "image": "diorama_tas",
+       "move": "right"
+      },
+      {
+       "image": "c_kabartma2",
+       "move": "in"
       }
      ]
     },
@@ -1308,7 +2039,16 @@
      "text": "O hâlde bu insanlar nasıl bir araya geldi ve onları ne doyurdu? Kazılarda on binlerce hayvan kemiği, özellikle ceylan kemiği bulundu. Bunun yanında binlerce öğütme taşı ve kireçtaşından oyulmuş, bazıları yüz altmış litreye kadar sıvı alabilen büyük kaplar çıktı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tas_kap",
+       "move": "in"
+      },
+      {
+       "image": "nevali_kap",
+       "move": "right"
+      },
+      {
+       "image": "karahan_kap",
+       "move": "in"
       }
      ]
     },
@@ -1316,14 +2056,24 @@
      "text": "[duraksama 0.6] Bu buluntular, Göbeklitepe'de büyük toplu yemekler yapıldığını düşündürüyor. Bazı araştırmacılar, büyük taş kaplarda tahıldan bira benzeri bir içecek yapılmış olabileceğini ileri sürdü. Bu fikir tartışmalı. Ama şu açık: Burası, çok sayıda insanın aynı yerde toplanıp birlikte çalıştığı ve birlikte yediği bir yerdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "karahan_kap",
+       "move": "out"
+      },
+      {
+       "stock": "ates_gece",
+       "start": 0.0
+      },
+      {
+       "image": "muze_salon",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VI",
-    "date": "Taş Ocakları ve Şölenler"
+    "date": "Taş Ocakları ve Şölenler",
+    "image": "yapi_genel"
    },
    "music": "agir"
   },
@@ -1334,7 +2084,20 @@
      "text": "[sakin] Klaus Schmidt, Göbeklitepe'yi bir dağ tapınağı olarak yorumladı. Ona göre tepede kimse yaşamıyordu. Uzak yerlerden gelen avcı toplayıcı gruplar, belirli zamanlarda burada toplanıyor, törenler yapıyor, sonra dağılıyordu. Göbeklitepe, ona göre bir yerleşim değil, bir buluşma ve inanç merkeziydi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "schmidt2",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "panorama",
+       "move": "right"
+      },
+      {
+       "image": "c_genel3",
+       "move": "in"
       }
      ]
     },
@@ -1342,7 +2105,16 @@
      "text": "[hayret] Schmidt bu fikri tek bir cümleyle özetledi: \"Önce tapınak geldi, sonra şehir.\" Yani insanları bir araya getiren şey tarım değil, inanç olabilirdi. Büyük toplantıları doyurmak için gereken yiyecek ihtiyacı da, belki tarıma geçişi hızlandırmıştı. Bu fikir bütün dünyada büyük ses getirdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "cati_panorama",
+       "move": "in"
+      },
+      {
+       "image": "d_genel",
+       "move": "out"
+      },
+      {
+       "stock": "gun_batimi_tepe",
+       "start": 0.0
       }
      ]
     },
@@ -1350,7 +2122,16 @@
      "text": "Ama Schmidt, iki bin on dört yılında hayatını kaybetti. Kazılara devam eden ekipler yeni sorular sordu ve yeni şeyler buldu. Kayaya oyulmuş, yağmur suyunu toplayan sarnıçlar ve kanallar ortaya çıktı. Bazı yapıların günlük yaşam için kullanılan evler olabileceği anlaşıldı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "f_yapi2",
+       "move": "in"
+      },
+      {
+       "image": "f_yapi0",
+       "move": "right"
+      },
+      {
+       "image": "c_seki",
+       "move": "out"
       }
      ]
     },
@@ -1358,14 +2139,28 @@
      "text": "[duraksama 0.6] Bugün pek çok araştırmacı, Göbeklitepe'de insanların yaşadığını ve büyük yapıların bu yerleşimin içinde durduğunu düşünüyor. Yani burası yalnızca bir tapınak değil, aynı zamanda bir köy olabilirdi. Tartışma sürüyor. Ama bu, Göbeklitepe'yi daha az şaşırtıcı yapmıyor. Avcı toplayıcı oldukları düşünülen insanlar, hem yerleşmiş hem de bu dev yapıları inşa etmişti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kazi_alani",
+       "move": "out"
+      },
+      {
+       "image": "yapi_genel",
+       "move": "in"
+      },
+      {
+       "stock": "gun_batimi_tepe",
+       "start": 0.0
+      },
+      {
+       "image": "tepe_manzara",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VII",
-    "date": "Tapınak mı, Köy mü?"
+    "date": "Tapınak mı, Köy mü?",
+    "image": "panorama"
    },
    "music": "gizem"
   },
@@ -1376,7 +2171,16 @@
      "text": "[sakin] Göbeklitepe'de mezar bulunmadı. Ama dolgu toprağının içinden, insan kemiklerinin küçük parçaları çıktı. Bunların çoğu kafatası parçalarıydı. İki bin on yedi yılında yayımlanan bir araştırma, bu parçalardan üçünün üzerinde ilginç izler olduğunu gösterdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tepe_yamac",
+       "move": "in"
+      },
+      {
+       "image": "c_genel2",
+       "move": "out"
+      },
+      {
+       "stock": "kuru_ot",
+       "start": 15.0
       }
      ]
     },
@@ -1384,7 +2188,16 @@
      "text": "[hayret] Bu kafataslarına, ölümden sonra taş aletlerle derin çizgiler oyulmuştu. Birinde ise küçük bir delik açılmıştı. Araştırmacılara göre bu delik, kafatasının bir iple asılması için açılmış olabilir. [duraksama 0.6] Yani bazı kafatasları korunmuş, işlenmiş ve belki de bir yerde sergilenmişti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "nevali_baslar",
+       "move": "in"
+      },
+      {
+       "image": "bas_heykel",
+       "move": "in"
+      },
+      {
+       "image": "karahan_bas",
+       "move": "right"
       }
      ]
     },
@@ -1392,7 +2205,16 @@
      "text": "Bu, bölgede tek örnek değil. Aynı dönemin başka yerleşimlerinde de kafataslarına özel bir ilgi görülür. Bazı yerlerde kafatasları evlerin altına gömülmüş, bazılarında üzerleri sıvanmıştır. Göbeklitepe'deki heykellerde de taş insan başları sık görülür.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bas_heykel",
+       "move": "out"
+      },
+      {
+       "image": "kus_insan",
+       "move": "in"
+      },
+      {
+       "image": "nevali_heykelcik",
+       "move": "right"
       }
      ]
     },
@@ -1400,14 +2222,28 @@
      "text": "[duraksama 0.6] Bu kafatasları kime aitti? Saygı duyulan atalara mı, yoksa düşmanlara mı? Araştırmacılar bu sorulara henüz cevap veremiyor. Bildiğimiz şu: Göbeklitepe'yi yapan insanların dünyasında ölüm, ölüler ve atalar, çok önemli bir yer tutuyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "totem",
+       "move": "in",
+       "label": {
+        "title": "GÖBEKLİTEPE TOTEMİ",
+        "subtitle": "ŞANLIURFA ARKEOLOJİ MÜZESİ"
+       }
+      },
+      {
+       "image": "totem2",
+       "move": "in"
+      },
+      {
+       "image": "nevali_totem",
+       "move": "right"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VIII",
-    "date": "Ölüler ve Atalar"
+    "date": "Ölüler ve Atalar",
+    "image": "nevali_baslar"
    },
    "music": "karanlik"
   },
@@ -1418,7 +2254,12 @@
      "text": "[sakin] Göbeklitepe'nin bulunduğu bölgenin bir özelliği daha var. Bugün dünyada yetiştirilen buğdayların en eski atalarından biri, siyez buğdayı, yabani hâliyle bu topraklarda yetişir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "bugday_tarla",
+       "start": 0.0
+      },
+      {
+       "image": "siyez",
+       "move": "in"
       }
      ]
     },
@@ -1426,7 +2267,20 @@
      "text": "[hayret] Bin dokuz yüz doksan yedi yılında yayımlanan genetik bir araştırma, evcil siyez buğdayının, Göbeklitepe'nin kuzeydoğusundaki Karacadağ'da yetişen yabani siyeze en yakın akraba olduğunu gösterdi. Yani insanlığın ilk evcilleştirdiği buğdaylardan birinin kökeni, Göbeklitepe'nin hemen yakınında olabilir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_karacadag",
+       "transition": "dissolve"
+      },
+      {
+       "image": "karacadag",
+       "move": "in",
+       "label": {
+        "title": "KARACADAĞ",
+        "subtitle": "ŞANLIURFA – DİYARBAKIR"
+       }
+      },
+      {
+       "stock": "bugday_tarla",
+       "start": 12.0
       }
      ]
     },
@@ -1434,7 +2288,12 @@
      "text": "Göbeklitepe'de bulunan binlerce öğütme taşı da, tahılın burada büyük miktarlarda işlendiğini gösteriyor. Ama ilk dönemde bu tahıllar büyük ihtimalle hâlâ yabaniydi. Yani bu insanlar tarıma geçişin tam eşiğindeydi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "diorama_tas",
+       "move": "in"
+      },
+      {
+       "image": "ova_manzara",
+       "move": "right"
       }
      ]
     },
@@ -1442,14 +2301,24 @@
      "text": "[duraksama 0.6] Göbeklitepe'nin kullanıldığı yaklaşık bin beş yüz yıl içinde, bölgedeki insanlar adım adım tarıma ve hayvancılığa geçti. Aynı bölgede, Çayönü gibi yerleşimlerde ilk evcil hayvanların izleri bulunur. Göbeklitepe bu değişimin sebebi miydi, yoksa sadece tanığı mı? Bu da cevabı aranan sorulardan biri.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bugday_cicek",
+       "move": "in"
+      },
+      {
+       "stock": "nehir_ova",
+       "start": 0.0
+      },
+      {
+       "image": "harran_ova",
+       "move": "right"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM IX",
-    "date": "Karacadağ · Tarımın Eşiği"
+    "date": "Karacadağ · Tarımın Eşiği",
+    "image": "siyez"
    },
    "music": "derin"
   },
@@ -1460,7 +2329,16 @@
      "text": "[sakin] Zamanla Göbeklitepe değişti. Daha sonraki dönemlerde büyük yuvarlak yapılar yerine, daha küçük, dikdörtgen yapılar yapıldı. Dikilitaşlar küçüldü, bazen bir metreye kadar indi. Yaklaşık milattan önce sekiz binli yıllarda tepe tamamen terk edildi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "f_yapi",
+       "move": "in"
+      },
+      {
+       "image": "f_yapi2",
+       "move": "right"
+      },
+      {
+       "image": "kabartma_blok",
+       "move": "out"
       }
      ]
     },
@@ -1468,7 +2346,16 @@
      "text": "[hayret] Klaus Schmidt, yapıların bir gün bilerek gömüldüğünü düşünüyordu. Ona göre insanlar, kutsal saydıkları yapıları kullanmayı bıraktıklarında, üzerlerini taş, toprak ve hayvan kemikleriyle doldurmuşlardı. Bu yüzden dikilitaşlar on bin yıl boyunca bu kadar iyi korunmuştu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "d_cati2",
+       "move": "out"
+      },
+      {
+       "image": "c_genel3",
+       "move": "in"
+      },
+      {
+       "image": "yapi_yakin",
+       "move": "out"
       }
      ]
     },
@@ -1476,7 +2363,16 @@
      "text": "Daha yeni araştırmalar ise başka bir ihtimal gösteriyor. Tepenin yamacından kayan moloz ve toprağın, yapıları yüzyıllar içinde yavaş yavaş doldurmuş olabileceği düşünülüyor. Muhtemelen her ikisi de oldu. Bu konu da hâlâ tartışılıyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yamac",
+       "move": "in"
+      },
+      {
+       "image": "tepe_yamac",
+       "move": "right"
+      },
+      {
+       "image": "kazi_alani",
+       "move": "in"
       }
      ]
     },
@@ -1484,14 +2380,24 @@
      "text": "[duraksama 0.6] Nasıl olursa olsun, Göbeklitepe toprağın altında kaldı. Üzerinden on bin yıl geçti. Bölgede köyler kuruldu, şehirler yükseldi, imparatorluklar gelip geçti. Ve tepe, bin dokuz yüz doksan dört yılına kadar sırrını sakladı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "kirsal_tepe",
+       "start": 20.0
+      },
+      {
+       "image": "tepe_manzara",
+       "move": "in"
+      },
+      {
+       "stock": "step_ruzgar",
+       "start": 15.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM X",
-    "date": "MÖ 8000 · Terk Edilen Tepe"
+    "date": "MÖ 8000 · Terk Edilen Tepe",
+    "image": "f_yapi"
    },
    "music": "huzun"
   },
@@ -1502,7 +2408,16 @@
      "text": "[sakin] Uzun yıllar boyunca Göbeklitepe benzersiz sanıldı. Ama son yıllarda durum değişti. Şanlıurfa çevresinde, aynı döneme ait ve benzer T biçimli dikilitaşlar taşıyan çok sayıda yer tespit edildi. Bunların kazısı için \"Taş Tepeler\" adlı büyük bir proje başlatıldı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_tastepeler",
+       "transition": "dissolve"
+      },
+      {
+       "image": "tastepeler_harita",
+       "move": "in"
+      },
+      {
+       "image": "karahan_genel2",
+       "move": "right"
       }
      ]
     },
@@ -1510,7 +2425,20 @@
      "text": "[hayret] Bunların en dikkat çekicisi Karahantepe'dir. Göbeklitepe'nin yaklaşık kırk altı kilometre doğusundaki bu yerde, ana kayaya oyulmuş bir oda bulundu. Odanın duvarından dışarı uzanan bir insan başı, karşısında ise kayadan oyulmuş dikilitaşlar duruyor. Bu yapı, Göbeklitepe'nin yaşıtı ya da biraz daha eski olabilir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "karahan_oda",
+       "move": "in",
+       "label": {
+        "title": "KARAHANTEPE",
+        "subtitle": "ŞANLIURFA"
+       }
+      },
+      {
+       "image": "karahan_oda2",
+       "move": "right"
+      },
+      {
+       "image": "karahan_leopar",
+       "move": "in"
       }
      ]
     },
@@ -1518,7 +2446,20 @@
      "text": "Şanlıurfa'nın bir mahallesinde, bugünkü evlerin altında bulunan Sayburç'ta ise bir duvara oyulmuş bir sahne çıktı. Sahnede iki leoparın arasında duran bir insan figürü ve bir boğayla karşı karşıya gelen başka bir insan görülüyor. Bu, o dönemden kalan en eski anlatı sahnelerinden biri olabilir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "sayburc",
+       "move": "in",
+       "label": {
+        "title": "SAYBURÇ",
+        "subtitle": "ŞANLIURFA"
+       }
+      },
+      {
+       "image": "sayburc_replika",
+       "move": "right"
+      },
+      {
+       "image": "sayburc2",
+       "move": "out"
       }
      ]
     },
@@ -1526,14 +2467,32 @@
      "text": "[duraksama 0.6] Ve daha önce gördüğümüz o heykel: Şanlıurfa'da, Balıklıgöl yakınında bir inşaat sırasında bulunan Urfa Adamı. Kaynaklara göre bilinen en eski gerçek boyutlu insan heykellerinden biri. Bugün Şanlıurfa Arkeoloji Müzesi'nde. [hayret] Görünen o ki, Göbeklitepe tek başına bir mucize değildi. Bütün bir bölgenin, bütün bir dünyanın parçasıydı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "urfa_adami",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "muze_salon",
+       "move": "right",
+       "label": {
+        "title": "ŞANLIURFA ARKEOLOJİ MÜZESİ",
+        "subtitle": "ŞANLIURFA"
+       }
+      },
+      {
+       "image": "totem2",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM XI",
-    "date": "Karahantepe, Sayburç, Urfa Adamı"
+    "date": "Karahantepe, Sayburç, Urfa Adamı",
+    "image": "karahan_oda"
    },
    "music": "tapinak"
   },
@@ -1544,7 +2503,20 @@
      "text": "[sakin] Göbeklitepe bu kadar eski ve bu kadar şaşırtıcı olunca, etrafında efsaneler de çoğaldı. İnternette, kitaplarda ve bazı televizyon programlarında, Göbeklitepe'yi kaybolmuş ileri bir uygarlığın, hatta uzaylıların yaptığı bile iddia edildi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "akbaba2",
+       "move": "out"
+      },
+      {
+       "image": "d_akbaba_ust",
+       "move": "in"
+      },
+      {
+       "image": "akbaba",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.5
+       ]
       }
      ]
     },
@@ -1552,7 +2524,20 @@
      "text": "[hayret] En çok konuşulan iddialardan biri, Akbaba Taşı'nın bir yıldız haritası olduğu ve buz çağının sonunda Dünya'ya çarpan bir kuyruklu yıldızı anlattığıdır. İki bin on yedi yılında bir makalede ileri sürülen bu fikir çok yayıldı. Ama Göbeklitepe'de kazı yapan arkeologlar başta olmak üzere çoğu uzman, bu yorumu kabul etmiyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "akbaba",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "image": "d_akbaba_alt",
+       "move": "right"
+      },
+      {
+       "image": "a_yurume",
+       "move": "out"
       }
      ]
     },
@@ -1560,7 +2545,20 @@
      "text": "Kaybolmuş ileri uygarlık iddiası için de aynı şey geçerli. Göbeklitepe'de metal, yazı ya da ileri bir teknolojinin izi yok. Bulunan her şey, çakmaktaşı aletler, öğütme taşları, hayvan kemikleri, o dönemin avcı toplayıcılarının dünyasına uyuyor. [duraksama 0.6] Ocakta yarım kalmış dikilitaş da, bu işin el emeğiyle, taş aletlerle yapıldığını gösteriyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "diorama_alet",
+       "move": "in"
+      },
+      {
+       "image": "hayvan_giris",
+       "move": "right"
+      },
+      {
+       "image": "c_kabartma",
+       "move": "out"
+      },
+      {
+       "image": "dikilitas_kabartma2",
+       "move": "in"
       }
      ]
     },
@@ -1568,14 +2566,24 @@
      "text": "[ağır] Belki de asıl şaşırtıcı olan, efsanelere hiç ihtiyaç olmamasıdır. Göbeklitepe'yi uzaylılar ya da kayıp bir uygarlık yapmadı. Bizim gibi insanlar yaptı. Yazıları, metalleri, tarlaları olmayan, ama yüzlercesi bir araya gelip on tonluk taşları dikebilen insanlar. Gerçek hikâye, efsanelerden daha etkileyici.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "gun_batimi_tepe",
+       "start": 0.0
+      },
+      {
+       "image": "panorama",
+       "move": "in"
+      },
+      {
+       "image": "cati_panorama",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM XII",
-    "date": "İddialar ve Bulgular"
+    "date": "İddialar ve Bulgular",
+    "image": "akbaba"
    },
    "music": "gizem"
   },
@@ -1586,7 +2594,12 @@
      "text": "[sakin] Göbeklitepe, iki bin on sekiz yılında UNESCO Dünya Mirası Listesi'ne girdi. Bugün dikilitaşlar dev bir koruma çatısının altında, ziyaretçilere açık. Kazılar hâlâ sürüyor ve tepenin büyük kısmı hâlâ toprağın altında.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "cati_dis",
+       "move": "in"
+      },
+      {
+       "image": "a_yurume",
+       "move": "right"
       }
      ]
     },
@@ -1594,7 +2607,20 @@
      "text": "Sümerler bölümünde, yazıyı icat eden insanları anlatmıştık. Göbeklitepe, ondan yaklaşık altı bin yıl önce dikildi. Hititlerden, Asurlulardan, Babil'den önce, bu topraklarda, adlarını hiç bilmediğimiz insanlar taşa kendi hikâyelerini kazıdı. [duraksama 1.0] Ve o hikâyeyi henüz tam olarak okuyamıyoruz.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "d_kemer",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "d_yan",
+       "move": "right"
+      },
+      {
+       "image": "urfa_yuz",
+       "move": "in"
       }
      ]
     },
@@ -1602,7 +2628,9 @@
      "text": "Tarih Dosyaları'nın bir sonraki bölümünde görüşmek üzere. Kanalımıza abone olmayı unutmayın.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "yildizli_gece",
+       "start": 0.0,
+       "transition": "black"
       }
      ]
     }
