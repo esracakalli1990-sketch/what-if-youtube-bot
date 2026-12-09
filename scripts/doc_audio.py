@@ -71,6 +71,18 @@ def apply_pronunciations(text: str, pronunciations: dict) -> str:
     return text
 
 
+# Özel ad + kesme işareti + ek ("Tevrat'taki", "Babil'e"): ElevenLabs kesme
+# işaretinde duraklayıp eki ayrı okuyor ("Tevrataa ki"). Seslendirilen metinde
+# işaret kaldırılır, kelime tek parça okunur. Yalnızca harf-harf arası: sayılar
+# ("1857'de") ve tırnak içi metin dokunulmaz. Kelime sayısı değişmez.
+_SUFFIX_APOSTROPHE = re.compile(r"(?<=[^\W\d_])['’](?=[^\W\d_])")
+
+
+def join_suffixes(text: str) -> str:
+    """Seslendirme metninde kesme işaretli ekleri birleştir: "Tevrat'taki" → "Tevrattaki"."""
+    return _SUFFIX_APOSTROPHE.sub("", text)
+
+
 def display_text(text: str) -> str:
     """Ekranda/altyazıda görünecek metin: [işaretler] ve <break> etiketleri olmadan."""
     text = MARKER.sub(" ", text)
@@ -273,12 +285,15 @@ def reference_rate(all_words: list[list[dict]]) -> float:
 def synthesize(paragraphs: list[str], out_dir: Path, voice_id: str = "",
                api_key: str = "", pronunciations: dict | None = None,
                engine: str = "auto", voice_settings: dict | None = None,
-               rush_budget: int = 0, model: str = ELEVEN_MODEL) -> list[dict]:
+               rush_budget: int = 0, model: str = ELEVEN_MODEL,
+               suffix_join: bool = False) -> list[dict]:
     """
     Paragrafları seslendir. Sonuç: [{"path", "duration", "words", "engine"}].
 
     engine: "auto" (ElevenLabs, olmazsa edge), "elevenlabs", "edge".
     Diskte hazır olan paragraflar yeniden üretilmez (kredi koruması).
+    suffix_join: kesme işaretli ekleri birleştir (senaryo.json "kesme_birlestir").
+    Eski projelerde kapalı: açmak önbellek parmak izini değiştirir, ses yeniden üretilir.
     """
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -310,6 +325,8 @@ def synthesize(paragraphs: list[str], out_dir: Path, voice_id: str = "",
 
     # Okunuşlar → duygu işaretleri (modele göre). Ekrandaki metin işaretsiz.
     spoken = [apply_directions(apply_pronunciations(p, pronunciations), model) for p in paragraphs]
+    if suffix_join:
+        spoken = [join_suffixes(t) for t in spoken]
     shown_texts = [display_text(p) for p in paragraphs]
     results = []
     for i, text in enumerate(paragraphs):
@@ -341,7 +358,7 @@ def synthesize(paragraphs: list[str], out_dir: Path, voice_id: str = "",
                 if i == 0 and not any(out_dir.glob("p*.mp3")):
                     logger.warning("ElevenLabs kullanılamadı (%s) — tüm video edge-tts ile", e)
                     return synthesize(paragraphs, out_dir, pronunciations=pronunciations,
-                                      engine="edge")
+                                      engine="edge", suffix_join=suffix_join)
                 raise TTSError(f"ElevenLabs paragraf {i} hatası (video yarıda; "
                                f"karışık ses olmasın diye durduruldu): {e}") from e
             mp3.write_bytes(audio)
