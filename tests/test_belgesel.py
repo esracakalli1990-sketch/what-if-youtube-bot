@@ -53,6 +53,13 @@ def test_pronunciation_must_be_single_word():
         da.apply_pronunciations("Muvattali", {"Muvattali": "Mu vattali"})
 
 
+def test_join_suffixes_only_between_letters():
+    text = "Tevrat'taki kule, Babil'e ve Kudüs’ü; 1857'de 'göze göz' dedi."
+    out = da.join_suffixes(text)
+    assert out == "Tevrattaki kule, Babile ve Kudüsü; 1857'de 'göze göz' dedi."
+    assert len(out.split()) == len(text.split())
+
+
 def test_words_from_alignment_uses_display_text():
     spoken = "Hattu-şa yandı."
     chars = list(spoken)

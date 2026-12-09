@@ -95,6 +95,7 @@ class Production:
             voice_settings=self.data.get("voice_settings"),
             rush_budget=int(os.getenv("DOC_RUSH_BUDGET", "0")),
             model=self.data.get("tts_model", doc_audio.ELEVEN_MODEL),
+            suffix_join=bool(self.data.get("kesme_birlestir", False)),
         )
         self._send_credit_report(results, before, key)
         self._send_rush_report()
