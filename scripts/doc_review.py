@@ -88,14 +88,18 @@ def commons_sheets(queries: dict, out_dir: Path, per_query: int = 10, min_width:
     session = _session()
     sheets, report = [], {}
     for key, q in queries.items():
+        # Sorgu yerine dosya listesi de verilebilir (kategori taramasından): hepsi tek sayfada
+        listed = isinstance(q, list)
         try:
-            titles = search_commons(q, limit=per_query * 3, session=session)
+            titles = list(q) if listed else search_commons(q, limit=per_query * 3, session=session)
             infos = file_infos(titles, session=session) if titles else {}
         except Exception as e:  # tek sorgu hatası tümünü durdurmasın
             logger.warning("Commons araması başarısız (%s): %s", key, e)
             continue
         ok = [i for t in titles if (i := infos.get(t)) and str(i.get("mime", "")).startswith("image/")
-              and license_allowed(i.get("license", "")) and max(i["width"], i["height"]) >= min_width][:per_query]
+              and license_allowed(i.get("license", "")) and max(i["width"], i["height"]) >= min_width]
+        ok = ok if listed else ok[:per_query]
+        q = f"{len(q)} dosya" if listed else q
         report[key] = {"q": q, "adaylar": [{"n": n + 1, "title": i["title"], "w": i["width"], "h": i["height"],
                                             "license": i["license"]} for n, i in enumerate(ok)]}
         cells = []
