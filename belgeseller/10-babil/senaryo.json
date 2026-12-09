@@ -81,8 +81,425 @@
    "commons": "File:Kevin MacLeod - Silver Blue Light.ogg"
   }
  },
- "images": {},
- "thumbnails": [],
+ "images": {
+  "dunya": {
+   "commons": "File:Whole world - land and oceans 12000.jpg",
+   "original": true
+  },
+  "istanbul_aslan": {
+   "commons": "File:Lion in relief, from the procession street in Babylon, Nebuchadnezzar II period, 604-562 BC, Istanbul Archaeology Museum (12252049776).jpg",
+   "min_width": 800
+  },
+  "istanbul_aslan2": {
+   "commons": "File:Lion Ishtar gate IAM inv88.144.jpg",
+   "min_width": 800
+  },
+  "istanbul_aslan3": {
+   "commons": "File:Lion Ishtar gate IAM inv88.143.jpg",
+   "min_width": 800
+  },
+  "istanbul_aslan4": {
+   "commons": "File:Lion in relief, from the procession street in Babylon, Nebuchadnezzar II period, 604-562 BC, Istanbul Archaeology Museum (12251936944).jpg",
+   "min_width": 800
+  },
+  "istanbul_boga": {
+   "commons": "File:Glazed Brick Relief of a Bull from Ishtar Gate Babylon Istanbul Archaeology Museums.jpg",
+   "min_width": 800
+  },
+  "istar_kapisi": {
+   "commons": "File:Ishtar Gate - Pergamon Museum - Joy of Museums - 5.jpg",
+   "min_width": 800
+  },
+  "istar_salon": {
+   "commons": "File:Ishtar gate in Pergamon museum in Berlin..jpg",
+   "min_width": 800
+  },
+  "istar_ejderha": {
+   "commons": "File:One dragon of the Ishtar Gate of Babylon, Iraq, colored glazed and molded bricks, 6th century BCE. Pergamon Museum in Berlin.jpg",
+   "min_width": 800
+  },
+  "istar_boga": {
+   "commons": "File:Ishtar Gate - Pergamon Museum - Joy of Museums - 6.jpg",
+   "min_width": 800
+  },
+  "istar_boga2": {
+   "commons": "File:One of the aurochs of the the Ishtar Gate of Babylon, colored glazed and molded bricks, 6th century BCE. Pergamon Museum.jpg",
+   "min_width": 800
+  },
+  "toren_aslan": {
+   "commons": "File:Striding Lion 2 from Processional Way in Babylon, Neo-Babylonian Period, c. 604-562 BC, molded and glazed brick - Oriental Institute Museum, University of Chicago - DSC07258.JPG",
+   "min_width": 800
+  },
+  "toren_duvar": {
+   "commons": "File:Reconstructed Processional Street of Babylon showing striding and roaring lions. From Babylon, Iraq. Pergamon Museum.jpg",
+   "min_width": 800
+  },
+  "aslan_louvre": {
+   "commons": "File:Passing lion Babylon AO21118.jpg",
+   "min_width": 800
+  },
+  "babil_harabe": {
+   "commons": "File:Ruins of Babylon, Mesopotamia, Iraq.jpg",
+   "min_width": 800
+  },
+  "babil_harabe2": {
+   "commons": "File:The ruins of the North Palace of king Nebuchadnezzar II at Babylon, Iraq.jpg",
+   "min_width": 800
+  },
+  "babil_harabe3": {
+   "commons": "File:Ruins of the so-called North Palace of king Nebuchadnezzar II at Babylon, Iraq.jpg",
+   "min_width": 800
+  },
+  "babil_harabe4": {
+   "commons": "File:Ruins of the ancient city of Babylon in Mesopotamia, Iraq reign of Nebuchadnezzar II, 6th century BC.jpg",
+   "min_width": 800
+  },
+  "babil_sokak": {
+   "commons": "File:Street in Babylon.jpg",
+   "min_width": 800
+  },
+  "saddam_tugla": {
+   "commons": "File:Stamped brick at the ancient city of Babylon bearing the name of Saddam Hussein.jpg",
+   "min_width": 800
+  },
+  "saddam_tugla2": {
+   "commons": "File:A stamped brick at the ancient city of Babylon, bearing the name of Saddam Hussein, 1988 AD.jpg",
+   "min_width": 800
+  },
+  "saray_yeni_duvar": {
+   "commons": "File:One of the modern walls at the reconstructed South Palace of Nebuchadnezzar II, a stamped brick bearing the name of Saddam Hussein was removed.jpg",
+   "min_width": 800
+  },
+  "istar_replika": {
+   "commons": "File:The Ishtar Gate Replica in Hillah, Iraq.JPG",
+   "min_width": 800
+  },
+  "hammurabi_tam": {
+   "commons": "File:P1050763 Louvre code Hammurabi face rwk.JPG",
+   "min_width": 800
+  },
+  "hammurabi_ust": {
+   "commons": "File:Code of Hammurabi (Louvre Sb 8)-31434550325.jpg",
+   "min_width": 800
+  },
+  "hammurabi_ust2": {
+   "commons": "File:Code of Hammurabi Louvre Sb8 - 08a.jpg",
+   "min_width": 800
+  },
+  "hammurabi_yazi": {
+   "commons": "File:P1050553 Louvre code Hammurabi détail rwk.JPG",
+   "min_width": 800
+  },
+  "hammurabi_salon": {
+   "commons": "File:Code of Hammurabi Louvre Museum.jpg",
+   "min_width": 800
+  },
+  "tablet_zarf": {
+   "commons": "File:Clay tablet and its sealed clay envelope. Legal document, listing of land and their distribution to several sons. From Sippar, Iraq. Old-Babylonian period. Reign of Sin-Muballit, 1812-1793 BCE. Vorderasiatisches Museum, Berlin, Germany.jpg",
+   "min_width": 800
+  },
+  "tablet_eski": {
+   "commons": "File:Cuneiform Akkadian clay tablet 2.jpg",
+   "min_width": 800
+  },
+  "tablet_vitrin": {
+   "commons": "File:Clay Tablets Old Babylonian Period (10466078404).jpg",
+   "min_width": 800
+  },
+  "muhur": {
+   "commons": "File:Old Babylonian Cylinder Seal LACMA M.71.73.11a.jpg",
+   "min_width": 800
+  },
+  "muhur2": {
+   "commons": "File:Old Babylonian Cylinder Seal, formerly in the Charterhouse Collection 09.jpg",
+   "min_width": 800
+  },
+  "kudurru": {
+   "commons": "File:Babylonian Kassite Kudurru Boundary Stone Louvre Museum.jpg",
+   "min_width": 800
+  },
+  "kudurru_bm": {
+   "commons": "File:Kudurru of Ritti-Marduk, from Sippar, Iraq, 1125-1104 BCE. British Museum in London.jpg",
+   "min_width": 800
+  },
+  "kudurru_detay": {
+   "commons": "File:Detail, upper part. Kudurru of Ritti-Marduk, from Sippar, Iraq, 1125-1104 BCE. British Museum.jpg",
+   "min_width": 800
+  },
+  "kudurru_neb1": {
+   "commons": "File:Babylonian Limestone Boundary Stele (Kudurru), Reign of Nebuchadnezzar I.jpg",
+   "min_width": 800
+  },
+  "amarna_babil": {
+   "commons": "File:TablillaBurnaburiashAAjenatón (31261052197).jpg",
+   "min_width": 800
+  },
+  "marduk": {
+   "commons": "File:Marduk and pet.jpg",
+   "min_width": 800
+  },
+  "enuma_elis": {
+   "commons": "File:Enuma Elish K.3473.jpg",
+   "min_width": 800
+  },
+  "nabopolassar": {
+   "commons": "File:Cylinder of Nabopolassar from Babylon, Mesopotamia..JPG",
+   "min_width": 800
+  },
+  "neb_tugla": {
+   "commons": "File:Stamped mud-brick of king Nebuchadnezzar II at Babylon, Iraq, 6th century BC.jpg",
+   "min_width": 800
+  },
+  "neb_tugla2": {
+   "commons": "File:Stamped mud-brick with a cuneiform text, procession street, Babylon, Iraq.jpg",
+   "min_width": 800
+  },
+  "neb_silindir": {
+   "commons": "File:Clay Barrel Cylinder with Inscription of Nebuchadnezzar II, King of Babylonia, 605-562 BC (43169990592).jpg",
+   "min_width": 800
+  },
+  "neb_silindir2": {
+   "commons": "File:Cuneiform cylinder- inscription of Nebuchadnezzar II describing the construction of the outer city wall of Babylon MET DP360616.jpg",
+   "min_width": 800
+  },
+  "kargamis": {
+   "commons": "File:Gaziantep Archaeology museum Carchemish orthostats 4334.jpg",
+   "min_width": 800
+  },
+  "yehoyakin": {
+   "commons": "File:Jehoiachin Ration Tablet.JPG",
+   "min_width": 800
+  },
+  "kudus_kronik": {
+   "commons": "File:The cuneiform inscription highlights the conquest of Jerusalem and the surrender of Jehoiakim, king of Judah, in 597 BCE. From Babylon, Iraq.jpg",
+   "min_width": 800
+  },
+  "bruegel": {
+   "commons": "File:Bruegel, Tower of Babel (Kunsthistorisches Museum, Vienna).jpg",
+   "min_width": 800
+  },
+  "bruegel2": {
+   "commons": "File:Pieter Bruegel the Elder - The Tower of Babel (Rotterdam) - Google Art Project - edited.jpg",
+   "min_width": 800
+  },
+  "ur_ziggurat": {
+   "commons": "File:Ziggurat of Ur Site in Nasiriyah 16.jpg",
+   "min_width": 800
+  },
+  "esagila_cizim": {
+   "commons": "File:Reconstruction of the peribolos at Babylon, including the temple of Esagila.jpg",
+   "min_width": 800
+  },
+  "istar_kazi": {
+   "commons": "File:General view of Ishtar Gate from the north.png",
+   "min_width": 800
+  },
+  "istar_kazi2": {
+   "commons": "File:Ishtar gate from the west.png",
+   "min_width": 800
+  },
+  "boga_kazi": {
+   "commons": "File:Bull of Ishtar gate.png",
+   "min_width": 800
+  },
+  "ejderha_kazi": {
+   "commons": "File:Ishtar gate sirrush.png",
+   "min_width": 800
+  },
+  "istar_yazit": {
+   "commons": "File:Nebuchadnezzar II's Building Inscription plaque of the Ishtar Gate, from Babylon, Iraq. 6th century BCE. Pergamon Museum.jpg",
+   "min_width": 800
+  },
+  "asma_gravur": {
+   "commons": "File:Muren van Babylon, RP-P-2005-214-25-1 (cropped).jpg",
+   "min_width": 800
+  },
+  "asma_gravur2": {
+   "commons": "File:Muren van Babylon Babylonis Mvri (titel op object) De acht wereldwonderen (serietitel), RP-P-1904-3304.jpg",
+   "min_width": 800
+  },
+  "bahce_ziyafeti": {
+   "commons": "File:Assyrian Relief Garden of Ashurbanipal Nineveh Gypsum N Palace Ashurbanipal British Museum AG 01.jpg",
+   "min_width": 800
+  },
+  "gunluk_iskender": {
+   "commons": "File:Babylonian astronomical diary recording the death of Alexander the Great (British Museum).jpg",
+   "min_width": 800
+  },
+  "gunluk": {
+   "commons": "File:British Museum, Babylon Astronomical Diary, 331-330 BC.jpg",
+   "min_width": 800
+  },
+  "plimpton": {
+   "commons": "File:Plimpton 322.jpg",
+   "min_width": 800
+  },
+  "ybc": {
+   "commons": "File:YBC-7289-OBV-labeled.jpg",
+   "min_width": 800
+  },
+  "dunya_haritasi": {
+   "commons": "File:Babylonian Map of the World, 700-500 BC.jpg",
+   "min_width": 800
+  },
+  "dunya_haritasi2": {
+   "commons": "File:Map of the World from Sippar, Iraq. 6th century BCE. British Museum.jpg",
+   "min_width": 800
+  },
+  "nabonid_stel": {
+   "commons": "File:Neo-Babylonian Basalt Stele of Nabonidus, Babylon, 554-539 BC.jpg",
+   "min_width": 800
+  },
+  "nabonid_ust": {
+   "commons": "File:British Museum Stela of Nabonidus, top.jpg",
+   "min_width": 800
+  },
+  "nabonid_detay": {
+   "commons": "File:Detail, stele of Nabonidus. Nabonidus wears the traditional dress of a Babylonian king, holding objects symbolizing justice and power.jpg",
+   "min_width": 800
+  },
+  "nabonid_silindir": {
+   "commons": "File:Cylinder Nabonidus BM WA91128.jpg",
+   "min_width": 800
+  },
+  "nabonid_silindir2": {
+   "commons": "File:Cylinder of Nabonidus from the temple of God Sin at UR, Mesopotamia. ..JPG",
+   "min_width": 800
+  },
+  "nabonid_kronik": {
+   "commons": "File:Nabonidus's faults and absences were recorded alongside events of his reign. By the autumn of 539 BCE, Babylon had surrendered to the army of king Cyrus to become part of the growing Achaemenid Empire. From Babylon, Iraq, 530-400 BCE.jpg",
+   "min_width": 800
+  },
+  "harran_camii": {
+   "commons": "File:Harran Great Mosque 210.jpg",
+   "min_width": 800
+  },
+  "harran_camii2": {
+   "commons": "File:Harran Great Mosque 208.jpg",
+   "min_width": 800
+  },
+  "rembrandt": {
+   "commons": "File:Rembrandt - Das gastmal des Belsazar.jpeg",
+   "min_width": 800
+  },
+  "kiros": {
+   "commons": "File:Cyrus Cylinder - British Museum - Joy of Museums.jpg",
+   "min_width": 800
+  },
+  "kiros2": {
+   "commons": "File:Cyrus Cylinder, Babylon, Iraq, mid 500s BC, cuneiform on clay - British Museum - DSC01316.jpg",
+   "min_width": 800
+  },
+  "iskender": {
+   "commons": "File:Bust of Alexander the Great.jpg",
+   "min_width": 800
+  },
+  "iskender_bas": {
+   "commons": "File:Alejandro Magno, Alexander The Great Bust Alexander BM 1857 (cropped).jpg",
+   "min_width": 800
+  },
+  "iskender_sikke": {
+   "commons": "File:Silver tetradrachm reverse Alexander the Great CdM Paris FG955.jpg",
+   "min_width": 800
+  },
+  "istanbul_ejderha": {
+   "commons": "File:Glazed Brick Relief of Mushkhushshu Dragon from Ishtar Gate Babylon Istanbul Archaeology Museums.jpg",
+   "min_width": 800
+  },
+  "etemenanki_model": {
+   "commons": "File:Model of the Etemenanki (Ziggurat of Babylon), Pergamon Museum, Berlin (2006).jpg",
+   "min_width": 800
+  },
+  "etemenanki_stel": {
+   "commons": "File:Etemenanki Babylon (3).png",
+   "min_width": 800
+  },
+  "etemenanki_cizim": {
+   "commons": "File:Babylon. De Etemenanki Reconstructietekening, GD006450.jpg",
+   "min_width": 800
+  },
+  "esagila_tablet": {
+   "commons": "File:Clay tablet. Dimensions of the Temples of Esagila and Ezida at Babylon. From Babylon, Iraq. 8th-7th century BCE. Vorderasiatisches Museum, Berlin.jpg",
+   "min_width": 800
+  },
+  "esagila_tablet2": {
+   "commons": "File:Tablette Esagil AO 6555.jpg",
+   "min_width": 800
+  },
+  "koldewey_portre": {
+   "commons": "File:Robert Koldewey in Front of the Magazine in Babylon.jpg",
+   "min_width": 800
+  },
+  "mari_mektup": {
+   "commons": "File:Tablette de Zimrî-Lîm, roi de Mari - Louvre - AO20161.JPG",
+   "min_width": 800
+  },
+  "mari_saray": {
+   "commons": "File:Mari-Zimri Lim Palace.jpg",
+   "min_width": 800
+  },
+  "mari_saray2": {
+   "commons": "File:Mari Palazzo di Zimri-Lim - GAR - 7-01.jpg",
+   "min_width": 800
+  },
+  "harran_kovan": {
+   "commons": "File:Harran Beehive houses 195.jpg",
+   "min_width": 800
+  },
+  "harran_kovan2": {
+   "commons": "File:Harran Beehive houses 192b.jpg",
+   "min_width": 800
+  },
+  "teyma": {
+   "commons": "File:Old town of Tayma 2020.jpg",
+   "min_width": 800
+  },
+  "pers_muhafiz": {
+   "commons": "File:Glazed brick depicting part of a Persian guard. From Babylon, Iraq. Achaemenid period, 6th-5th century BCE. Pergamon Museum.jpg",
+   "min_width": 800
+  },
+  "ejderha_detroit": {
+   "commons": "File:Babilonesi, drago mushhushshu, simbolo del dio marduk, 604-562 ac ca.jpg",
+   "min_width": 800
+  },
+  "istar_boga3": {
+   "commons": "File:Two aurochs of the the Ishtar Gate of Babylon, colored glazed and molded bricks, 6th century BCE. Pergamon Museum.jpg",
+   "min_width": 800
+  },
+  "ejderha_boga": {
+   "commons": "File:Dragon and aurochs of the the Ishtar Gate of Babylon, Iraq, colored glazed and molded bricks, 6th century BCE. Pergamon Museum.jpg",
+   "min_width": 800
+  }
+ },
+ "thumbnails": [
+  {
+   "sablon": "v2",
+   "arka_plan": "bruegel",
+   "arka_plan_kadraj": "50% 40%",
+   "hale": "transparent",
+   "line1": "Babil Kulesi",
+   "line2": "gerçek miydi?",
+   "vurgu": "#FFC83D"
+  },
+  {
+   "sablon": "v2",
+   "arka_plan": "istanbul_aslan2",
+   "arka_plan_kadraj": "50% 50%",
+   "hale": "transparent",
+   "line1": "İstanbul'daki",
+   "line2": "Babil aslanları",
+   "vurgu": "#FFC83D"
+  },
+  {
+   "sablon": "v2",
+   "arka_plan": "hammurabi_ust",
+   "arka_plan_kadraj": "50% 35%",
+   "hale": "transparent",
+   "line1": "Göze göz",
+   "line2": "ama herkese değil",
+   "vurgu": "#FF5A3C"
+  }
+ ],
  "stock": {
   "yildizli_gece": {
    "q": "starry night sky timelapse",
@@ -105,13 +522,16 @@
    "id": 30546581
   },
   "hurma_nehir": {
-   "q": "date palm trees river"
+   "q": "date palm trees river",
+   "id": 14158721
   },
   "kerpic_harabe": {
-   "q": "ancient ruins aerial desert"
+   "q": "ancient ruins aerial desert",
+   "id": 30546580
   },
   "yildiz_donus": {
-   "q": "star trails night sky timelapse"
+   "q": "star trails night sky timelapse",
+   "id": 29628756
   }
  },
  "films": {},
@@ -2925,7 +3345,28 @@
      "text": "[sakin] İstanbul'da, Gülhane Parkı'nın hemen yanındaki bir müzede, mavi bir duvarın üzerinde bir aslan yürür. Ağzı açık, yelesi kabarık, renkleri iki bin altı yüz yıl sonra bile canlı. [duraksama 0.6] Bu aslan, bir zamanlar dünyanın en ünlü şehrinin ana caddesini süslüyordu. O şehrin adı Babil'di.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "istanbul_aslan2",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.45
+       ],
+       "label": {
+        "title": "İSTANBUL ARKEOLOJİ MÜZELERİ",
+        "subtitle": "GÜLHANE, İSTANBUL"
+       }
+      },
+      {
+       "image": "istanbul_aslan",
+       "move": "left"
+      },
+      {
+       "image": "istanbul_aslan3",
+       "move": "out",
+       "focus": [
+        0.45,
+        0.5
+       ]
       }
      ]
     },
@@ -2933,7 +3374,24 @@
      "text": "[hayret] Babil, adı efsaneye dönüşmüş bir şehirdir. Göğe uzanmak isteyen bir kule, havada asılı bahçeler, duvarda beliren gizemli bir yazı. Bu hikâyelerin bir kısmı gerçek, bir kısmı abartı, bir kısmı ise tamamen efsane. Ama Babil'in kendisi çok gerçekti. Ve gerçek hikâyesi, efsanelerden daha şaşırtıcıdır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bruegel",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "asma_gravur",
+       "move": "right"
+      },
+      {
+       "image": "rembrandt",
+       "move": "out",
+       "focus": [
+        0.6,
+        0.4
+       ]
       }
      ]
     },
@@ -2941,7 +3399,20 @@
      "text": "Bu, Babil'in hikâyesi. Dünyanın en ünlü yasalarından birini taşa kazıyan, göğü yüzyıllar boyunca her gece gözleyip kaydeden, ama adı kibirle, kargaşayla ve çöküşle anılır hâle gelen bir şehrin hikâyesi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "hammurabi_ust",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "image": "gunluk",
+       "move": "left"
+      },
+      {
+       "stock": "harabe_gunbatimi",
+       "start": 0.0
       }
      ]
     },
@@ -2949,7 +3420,24 @@
      "text": "Bu yolculukta Hammurabi'nin \"göze göz\" yasasının aslında ne dediğini okuyacağız. Babil Kulesi'nin gerçekte neye benzediğini bulacağız. Büyük İskender'in son günlerine tanıklık edeceğiz. [duraksama 0.6] Ama önce, Fırat'ın kıyısında, kimsenin adını bilmediği küçük bir kasabaya gidelim.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "hammurabi_yazi",
+       "move": "out"
+      },
+      {
+       "image": "etemenanki_model",
+       "move": "in"
+      },
+      {
+       "image": "gunluk_iskender",
+       "move": "right"
+      },
+      {
+       "image": "istar_kapisi",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.45
+       ]
       }
      ]
     }
@@ -2963,7 +3451,16 @@
      "text": "[sakin] Sümerler bölümünde, Ur'un son hanedanının çöküşünü anlatmıştık. Milattan önce iki binli yıllarda Mezopotamya, birbirleriyle yarışan küçük krallıklara bölündü. Bu krallıkların çoğunu, batıdan gelen ve Amurrular denen halkın liderleri yönetiyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "nehir_kamis",
+       "start": 0.0
+      },
+      {
+       "image": "tablet_eski",
+       "move": "in"
+      },
+      {
+       "image": "muhur",
+       "move": "right"
       }
      ]
     },
@@ -2971,7 +3468,20 @@
      "text": "Bu yeni krallıklardan biri, Fırat Nehri'nin kıyısında, o güne kadar pek önemsenmeyen bir kasabada kuruldu. Kasabanın adı Akadca'da \"Bab-ili\" idi. Yani \"tanrının kapısı\". [duraksama 0.6] Yunanlılar bu adı Babylon diye, biz ise Babil diye söyleyecektik.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_dogus",
+       "transition": "dissolve"
+      },
+      {
+       "image": "babil_harabe",
+       "move": "out",
+       "label": {
+        "title": "BABİL",
+        "subtitle": "HİLLE, IRAK"
+       }
+      },
+      {
+       "stock": "hurma_nehir",
+       "start": 0.0
       }
      ]
     },
@@ -2979,14 +3489,24 @@
      "text": "İlk yüz yılında Babil, komşularından daha güçlü değildi. Güneyde Larsa, doğuda Eşnunna, kuzeyde Mari ve Aşşur vardı. Krallar birbirine elçi gönderiyor, ittifak kuruyor, sonra bu ittifakları bozuyordu. [ağır] Bu karmaşık oyunu kazanacak olan kişi, Babil'in altıncı kralı olacaktı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "mari_mektup",
+       "move": "in"
+      },
+      {
+       "image": "tablet_vitrin",
+       "move": "left"
+      },
+      {
+       "image": "muhur2",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM I",
-    "date": "MÖ 2000–1800 · Babil'in Doğuşu"
+    "date": "MÖ 2000–1800 · Babil'in Doğuşu",
+    "image": "babil_harabe"
    },
    "music": "derin"
   },
@@ -2997,7 +3517,20 @@
      "text": "[sakin] Hammurabi, milattan önce yaklaşık bin yedi yüz doksan iki yılında tahta çıktı. Saltanatının ilk yıllarında birkaç küçük sefer dışında, enerjisini daha çok kendi ülkesine harcadı. Kanallar kazdırdı, tapınaklar onarttı, şehirlerinin surlarını güçlendirdi. Ve komşularını dikkatle izledi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "hammurabi_tam",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "image": "tablet_zarf",
+       "move": "right"
+      },
+      {
+       "stock": "nehir_gunbatimi",
+       "start": 0.0
       }
      ]
     },
@@ -3005,7 +3538,24 @@
      "text": "Bu döneme ait çok değerli bir kaynak, Suriye'deki Mari şehrinin sarayında bulunan binlerce mektuptur. Bir mektupta bir elçi şöyle yazar: Tek başına güçlü olan kral yoktur. On, on beş kral Babil'li Hammurabi'nin peşinden gider. [duraksama 0.6] Hammurabi, o dönemin büyük güçlerinden biriydi. Ama henüz en büyüğü değildi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "mari_saray",
+       "move": "in",
+       "label": {
+        "title": "MARİ SARAYI",
+        "subtitle": "TELL HARİRİ, SURİYE"
+       }
+      },
+      {
+       "image": "mari_mektup",
+       "move": "out",
+       "focus": [
+        0.4,
+        0.5
+       ]
+      },
+      {
+       "image": "mari_saray2",
+       "move": "left"
       }
      ]
     },
@@ -3013,7 +3563,16 @@
      "text": "Saltanatının son on yılında Hammurabi harekete geçti. Önce güneydeki güçlü Larsa krallığını yendi. Sonra Eşnunna'yı, ardından eski müttefiki Mari'yi aldı. [hayret] Birkaç yıl içinde, Sümer ve Akad'ın bütün toprakları tek bir kralın, Babil kralının elindeydi. Küçük kasaba, Mezopotamya'nın başkenti olmuştu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_hammurabi",
+       "transition": "dissolve"
+      },
+      {
+       "image": "hammurabi_salon",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
       }
      ]
     },
@@ -3021,7 +3580,28 @@
      "text": "Hammurabi'yi bugün asıl ünlü yapan şey, bir taştır. İki metreyi aşan, siyah bir taş blok. Üst kısmında Hammurabi, adalet tanrısı Şamaş'ın karşısında ayakta durur. Altında ise, yaklaşık iki yüz seksen madde hâlinde, çivi yazısıyla yasalar sıralanır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "hammurabi_salon",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.55
+       ]
+      },
+      {
+       "image": "hammurabi_ust2",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.35
+       ]
+      },
+      {
+       "image": "hammurabi_ust",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.3
+       ]
       }
      ]
     },
@@ -3029,7 +3609,36 @@
      "text": "[hayret] En çok bilinen maddesi \"göze göz\"dür. Ama yasanın tamamı okunduğunda tablo değişir. Bir hür adam başka bir hür adamın gözünü çıkarırsa, onun gözü de çıkarılır. Ama aynı şeyi sıradan bir halk mensubuna yaparsa, yalnızca gümüş öder. Bir köleye yaparsa, kölenin değerinin yarısını sahibine öder. [duraksama 0.8] Yani \"göze göz\" herkes için geçerli değildi. Cezalar, kişinin toplumdaki yerine göre değişiyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "hammurabi_yazi",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "hammurabi_tam",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.7
+       ]
+      },
+      {
+       "image": "tablet_zarf",
+       "move": "left",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "hammurabi_yazi",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.7
+       ]
       }
      ]
     },
@@ -3037,14 +3646,32 @@
      "text": "Yasaların sonunda Hammurabi, bu taşı neden diktirdiğini de anlatır: Güçlü zayıfı ezmesin, yetime ve dula hakkı verilsin diye. [duraksama 0.6] Ama tarihçiler bu yasaların mahkemelerde gerçekten ne kadar uygulandığını hâlâ tartışıyor. Dönemin mahkeme kayıtlarında, yasaya doğrudan atıf neredeyse hiç görülmez. Bu taş, belki de bir yasa kitabından çok, bir kralın \"ben adil bir kralım\" deme biçimiydi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "hammurabi_ust2",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "tablet_vitrin",
+       "move": "in"
+      },
+      {
+       "image": "tablet_eski",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.4
+       ]
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM II",
-    "date": "MÖ 1792–1750 · Eski Babil Dönemi"
+    "date": "MÖ 1792–1750 · Eski Babil Dönemi",
+    "image": "hammurabi_ust"
    },
    "music": "tapinak"
   },
@@ -3055,7 +3682,16 @@
      "text": "[sakin] Hammurabi'nin ölümünden sonra krallığı yavaş yavaş küçüldü. Ve milattan önce bin beş yüz doksan beş yılında, kimsenin beklemediği bir yerden bir darbe geldi. [hayret] Hititler bölümünde anlattığımız Hitit kralı I. Murşili, Anadolu'dan yüzlerce kilometre yürüyüp Babil'e ulaştı ve şehri yağmaladı. Hammurabi'nin hanedanı böylece sona erdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_mursili",
+       "transition": "dissolve"
+      },
+      {
+       "image": "babil_harabe2",
+       "move": "in"
+      },
+      {
+       "stock": "col_ruzgar",
+       "start": 3.0
       }
      ]
     },
@@ -3063,7 +3699,24 @@
      "text": "Murşili Babil'de kalmadı. Boşluğu, doğudaki dağlardan gelen Kassitler doldurdu. Kassitler yaklaşık dört yüz yıl Babil'i yönetti. Bu, Babil tarihinin en uzun hanedanıdır. Bu dönemden kalan en ilginç eserler, \"kudurru\" denen sınır taşlarıdır. Kralın bir toprağı birine bağışladığını kaydeden bu taşların üzerinde tanrıların sembolleri ve bu bağışa dokunanlara yönelik lanetler yazılıdır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kudurru",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "kudurru_bm",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "image": "kudurru_detay",
+       "move": "right"
       }
      ]
     },
@@ -3071,7 +3724,28 @@
      "text": "[hayret] Bu dönemde Babil'in dili, dünyanın diplomasi dili hâline geldi. Mısır firavunu bile Anadolu'daki, Suriye'deki krallarla Babil diliyle yazışıyordu. Mısır bölümünde anlattığımız Amarna mektupları arasında bir Babil kralının şikâyeti de var. Firavunun gönderdiği altını fırına koyduğunda, altının eksik çıktığını yazıyor ve daha fazlasını istiyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "amarna_babil",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.35
+       ]
+      },
+      {
+       "image": "amarna_babil",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.7
+       ]
+      },
+      {
+       "image": "tablet_eski",
+       "move": "left",
+       "focus": [
+        0.5,
+        0.6
+       ]
       }
      ]
     },
@@ -3079,7 +3753,24 @@
      "text": "Babil'in en önemli tanrısı Marduk'tu. Babilliler, Marduk'un heykelinin şehirde olmasını, tanrının şehri koruduğunun işareti sayıyordu. Milattan önce on ikinci yüzyılda doğudaki Elam ordusu Babil'i yağmaladı ve Marduk'un heykelini götürdü. [duraksama 0.6] Hammurabi Steli de bu yağmada Elam'ın başkenti Susa'ya taşındı. Üç bin yıl sonra Fransız arkeologlar onu Babil'de değil, İran'da, Susa'da bulacaktı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "marduk",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "ejderha_detroit",
+       "move": "right"
+      },
+      {
+       "image": "hammurabi_salon",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.3
+       ]
       }
      ]
     },
@@ -3087,14 +3778,36 @@
      "text": "Kaynaklara göre birkaç on yıl sonra I. Nebukadnezar adlı bir Babil kralı Elam'a sefer düzenledi ve Marduk'un heykelini geri getirdi. Babil'in yaratılış destanı Enuma Eliş'in, Marduk'u tanrıların kralı yapan son hâlini bu dönemde aldığını düşünen araştırmacılar var. Destana göre Marduk, kaos tanrıçasını yenip dünyayı onun bedeninden yaratmıştı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kudurru_neb1",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "image": "enuma_elis",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "enuma_elis",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.7
+       ]
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM III",
-    "date": "MÖ 1595–1100 · Kassit Babil'i"
+    "date": "MÖ 1595–1100 · Kassit Babil'i",
+    "image": "kudurru_bm"
    },
    "music": "karanlik"
   },
@@ -3105,7 +3818,16 @@
      "text": "[sakin] Sonraki yüzyıllarda Babil, kuzeydeki güçlü komşusunun, Asur'un gölgesinde kaldı. Asurlular bölümünde anlattığımız gibi, Asur kralları Babil'i bazen kendi oğullarına yönettirdi, bazen de isyan ettiği için cezalandırdı. Milattan önce altı yüz seksen dokuz yılında Sanherib Babil'i yerle bir etti. Oğlu Esarhaddon ise şehri yeniden kurdurdu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_asur_golge",
+       "transition": "dissolve"
+      },
+      {
+       "image": "babil_harabe3",
+       "move": "in"
+      },
+      {
+       "stock": "harabe_gunbatimi",
+       "start": 6.0
       }
      ]
     },
@@ -3113,7 +3835,20 @@
      "text": "Babilliler bu yüzyılların intikamını almayı unutmadı. Milattan önce altı yüz yirmi altı yılında Nabopolassar adında bir lider Babil'in bağımsızlığını ilan etti. Medlerle birleşti ve altı yüz on iki yılında Ninova düştü. [duraksama 0.6] Ama Nabopolassar'ın asıl mirası, savaş alanında yetiştirdiği oğluydu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "nabopolassar",
+       "move": "in"
+      },
+      {
+       "image": "nabopolassar",
+       "move": "left",
+       "focus": [
+        0.3,
+        0.5
+       ]
+      },
+      {
+       "stock": "kerpic_harabe",
+       "start": 0.0
       }
      ]
     },
@@ -3121,14 +3856,28 @@
      "text": "Milattan önce altı yüz beş yılında veliaht prens, bugünkü Gaziantep sınırındaki Kargamış'ta Mısır ordusunu yendi. Aynı yaz babası öldü ve prens tahta çıktı. Adı, Elam'dan Marduk'u geri getiren eski kralın adıydı. [ağır] Tarih onu II. Nebukadnezar olarak tanıyacaktı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_kargamis",
+       "transition": "dissolve"
+      },
+      {
+       "image": "kargamis",
+       "move": "in",
+       "label": {
+        "title": "KARGAMIŞ",
+        "subtitle": "GAZİANTEP"
+       }
+      },
+      {
+       "image": "neb_tugla",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM IV",
-    "date": "MÖ 900–605 · Yeni Babil'in Doğuşu"
+    "date": "MÖ 900–605 · Yeni Babil'in Doğuşu",
+    "image": "nabopolassar"
    },
    "music": "agir"
   },
@@ -3139,7 +3888,16 @@
      "text": "[sakin] Nebukadnezar kırk üç yıl hüküm sürdü. Seferleri onu Suriye'ye, Fenike kıyılarına, Kudüs'e kadar götürdü. Ama kendi yazıtlarında savaşlardan çok, yaptırdığı binalardan söz eder. Babil'de bugün bulunan tuğlaların çok büyük bir kısmının üzerinde aynı damga vardır: Babil kralı Nebukadnezar.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "neb_silindir",
+       "move": "in"
+      },
+      {
+       "image": "neb_tugla2",
+       "move": "right"
+      },
+      {
+       "image": "neb_silindir2",
+       "move": "out"
       }
      ]
     },
@@ -3147,7 +3905,20 @@
      "text": "Nebukadnezar'ın Babil'i, Fırat'ın iki yakasına yayılmış, çifte surlarla çevrili dev bir şehirdi. Döneminin en büyük şehirlerinden biriydi. Şehre kuzeyden giren geniş bir tören yolu vardı. Yeni yıl bayramında tanrı heykelleri bu yoldan geçirilir, halk yolun iki yanında toplanırdı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "esagila_cizim",
+       "move": "in"
+      },
+      {
+       "image": "babil_sokak",
+       "move": "left"
+      },
+      {
+       "image": "istar_kapisi",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.5
+       ]
       }
      ]
     },
@@ -3155,7 +3926,24 @@
      "text": "[hayret] Tören yolunun girişinde İştar Kapısı yükseliyordu. Kapı, mavi sırlı tuğlalarla kaplıydı. Üzerinde sıra sıra boğa figürleri ve \"muşhuşşu\" denen, Marduk'un ejderhası yürüyordu. Ejderhanın yılan başı, akrep kuyruğu, aslan ön ayakları ve kartal arka ayakları vardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "istar_salon",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.45
+       ],
+       "label": {
+        "title": "İŞTAR KAPISI",
+        "subtitle": "PERGAMON MÜZESİ, BERLİN"
+       }
+      },
+      {
+       "image": "istar_boga2",
+       "move": "out"
+      },
+      {
+       "image": "istar_ejderha",
+       "move": "in"
       }
      ]
     },
@@ -3163,7 +3951,24 @@
      "text": "Kapıya uzanan yolun duvarlarında ise aslanlar yürüyordu. Aşk ve savaş tanrıçası İştar'ın sembolü olan aslanlardan, kaynaklara göre yüzü aşkın vardı. [duraksama 0.6] Yirminci yüzyılın başında kazılarda çıkan bu tuğlaların bir kısmı Osmanlı Devleti'ne verildi. Girişte gördüğümüz aslan, işte o aslanlardan biri. Bugün İstanbul Arkeoloji Müzeleri'nde.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "toren_duvar",
+       "move": "right"
+      },
+      {
+       "image": "toren_aslan",
+       "move": "in"
+      },
+      {
+       "image": "aslan_louvre",
+       "move": "left"
+      },
+      {
+       "image": "istanbul_aslan4",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.5
+       ]
       }
      ]
     },
@@ -3171,7 +3976,24 @@
      "text": "Nebukadnezar'ın seferlerinden biri, güneydeki Yahuda Krallığı'naydı. Milattan önce beş yüz doksan yedi yılında Kudüs'ü aldı, Yahuda kralını ve ailesini Babil'e götürdü. Birkaç yıl sonra çıkan bir isyanın ardından, beş yüz seksen altı civarında Kudüs ve tapınağı yıkıldı. Halkın önemli bir kısmı Babil'e sürgün edildi. [ağır] Bu sürgün, Tevrat'ta ve Yahudi tarihinde \"Babil Sürgünü\" olarak derin bir iz bıraktı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_kudus",
+       "transition": "dissolve"
+      },
+      {
+       "image": "kudus_kronik",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "kudus_kronik",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.6
+       ]
       }
      ]
     },
@@ -3179,14 +4001,28 @@
      "text": "[hayret] Bu sürgünün çok somut bir kanıtı da var. Babil sarayında bulunan kil tabletlerde, saraydan erzak alanların listesi yazılıdır. Listede bir isim dikkat çeker: Yahuda kralı Yehoyakin. Tabletler, kralın ve oğullarının aldığı yağ miktarını kaydeder. Tevrat'ta anlatılan sürgündeki bir kral, Babil'in kendi muhasebe kayıtlarında da karşımıza çıkar.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yehoyakin",
+       "move": "in"
+      },
+      {
+       "image": "yehoyakin",
+       "move": "right",
+       "focus": [
+        0.6,
+        0.5
+       ]
+      },
+      {
+       "image": "tablet_vitrin",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM V",
-    "date": "MÖ 605–562 · Yeni Babil İmparatorluğu"
+    "date": "MÖ 605–562 · Yeni Babil İmparatorluğu",
+    "image": "istar_kapisi"
    },
    "music": "tapinak"
   },
@@ -3197,7 +4033,24 @@
      "text": "[sakin] Babil denince çoğumuzun aklına önce bir kule gelir. Tevrat'taki anlatıya göre insanlar göğe ulaşacak bir kule yapmak ister. Tanrı da onların dilini karıştırır, birbirlerini anlayamaz hâle gelen insanlar dünyaya dağılır. [duraksama 0.6] Avrupalı ressamlar bu kuleyi yüzyıllar boyunca bulutların arasına yükselen spiral bir dev olarak çizdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bruegel2",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "bruegel",
+       "move": "out"
+      },
+      {
+       "image": "bruegel2",
+       "move": "left",
+       "focus": [
+        0.5,
+        0.6
+       ]
       }
      ]
     },
@@ -3205,7 +4058,16 @@
      "text": "Ama gerçek kule, çok farklı görünüyordu. Mezopotamya şehirlerinde, tapınakların yanında basamaklı, devasa kerpiç kuleler yapılırdı. Bunlara ziggurat denir. Sümerler bölümünde Ur'daki zigguratı görmüştük. Babil'in zigguratı ise hepsinden büyüktü. Adı Etemenanki'ydi. Yani \"göğün ve yerin temel evi\".",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "ur_ziggurat",
+       "move": "in"
+      },
+      {
+       "image": "etemenanki_cizim",
+       "move": "out"
+      },
+      {
+       "image": "etemenanki_model",
+       "move": "right"
       }
      ]
     },
@@ -3213,7 +4075,28 @@
      "text": "[hayret] Bir kil tablet, bu kulenin ölçülerini verir. Bu tablete göre kulenin tabanı her kenarda yaklaşık doksan metreydi. Yüksekliğinin de yaklaşık bu kadar olduğu düşünülüyor. Yani bugünkü otuz katlı bir bina kadar. Kule çok daha eski temellerin üzerine kurulmuştu. Nabopolassar onu yeniden yaptırmaya başladı, Nebukadnezar tamamladı. Nebukadnezar yazıtında, kulenin tepesini göğe yarıştırdığını söyler.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "esagila_tablet",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "esagila_tablet2",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "image": "etemenanki_model",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.35
+       ]
       }
      ]
     },
@@ -3221,7 +4104,28 @@
      "text": "Kuleyi gören Babilliler için o, kibrin değil, şehrin tanrısı Marduk'un evinin merdiveniydi. Ama Kudüs'ten sürgün edilen ve onu yabancı bir ülkede gören biri için başka bir şey anlatıyor olabilirdi. [duraksama 0.6] Pek çok araştırmacı, Tevrat'taki Babil Kulesi anlatısının bu gerçek kuleden etkilendiğini düşünür. Şehirde onlarca farklı dilin konuşulması da \"dillerin karıştırılması\" hikâyesini anlamlı kılar.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "etemenanki_stel",
+       "move": "in",
+       "focus": [
+        0.4,
+        0.6
+       ]
+      },
+      {
+       "image": "etemenanki_stel",
+       "move": "out",
+       "focus": [
+        0.7,
+        0.4
+       ]
+      },
+      {
+       "image": "bruegel",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.3
+       ]
       }
      ]
     },
@@ -3229,14 +4133,28 @@
      "text": "Peki kule bugün nerede? [ağır] Kaynaklara göre Büyük İskender, harap hâldeki kuleyi yeniden yaptırmak için önce yıkıntıların temizlenmesini emretti. Ama İskender ölünce iş yarım kaldı. Kerpiçler yüzyıllar boyunca köylüler tarafından söküldü. Bugün Babil Kulesi'nden geriye, yalnızca tabanının izini gösteren, yağmurda suyla dolan bir çukur kaldı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "iskender_bas",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "babil_harabe4",
+       "move": "out"
+      },
+      {
+       "stock": "kerpic_harabe",
+       "start": 5.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VI",
-    "date": "Etemenanki"
+    "date": "Etemenanki",
+    "image": "etemenanki_model"
    },
    "music": "gizem"
   },
@@ -3247,7 +4165,20 @@
      "text": "[sakin] Babil'in en ünlü efsanelerinden biri de Asma Bahçeler'dir. Antik dünyanın yedi harikasından biri sayılır. Anlatıya göre Nebukadnezar, dağlık bir ülkeden gelen ve memleketinin yeşilliklerini özleyen eşi için, teras teras yükselen, ağaçlarla dolu bahçeler yaptırmıştı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "asma_gravur2",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.45
+       ]
+      },
+      {
+       "image": "asma_gravur",
+       "move": "out"
+      },
+      {
+       "stock": "hurma_nehir",
+       "start": 4.0
       }
      ]
     },
@@ -3255,7 +4186,24 @@
      "text": "[hayret] Ama burada bir sorun var. Nebukadnezar'ın kendi yazıtları, yaptırdığı her surdan, her kapıdan, her saraydan uzun uzun söz eder. Asma Bahçeler'den ise bir kez bile bahsetmez. Babil'de bulunan binlerce tablette de bu bahçelerden söz eden bir kayıt yoktur. Bahçeleri anlatanların hepsi, çok sonra yaşamış Yunan ve Romalı yazarlardır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "neb_silindir2",
+       "move": "right"
+      },
+      {
+       "image": "neb_silindir",
+       "move": "in",
+       "focus": [
+        0.4,
+        0.5
+       ]
+      },
+      {
+       "image": "asma_gravur",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
       }
      ]
     },
@@ -3263,7 +4211,24 @@
      "text": "Babil'i kazan Alman arkeolog Robert Koldewey, sarayın içindeki kemerli bir yapının bahçelerin temeli olduğunu düşündü. Bugün çoğu araştırmacı bu yapının bir depo ya da yönetim binası olduğu görüşünde. [duraksama 0.6] İlginç olan şu ki, Yahuda kralı Yehoyakin'in adını taşıyan erzak tabletleri de bu yapının çevresinde bulundu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "koldewey_portre",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "image": "babil_harabe2",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "babil_harabe3",
+       "move": "left"
       }
      ]
     },
@@ -3271,14 +4236,32 @@
      "text": "Asurlular bölümünde, bazı araştırmacıların bu bahçelerin aslında Babil'de değil, Ninova'da, Sanherib'in sarayında olduğunu ileri sürdüğünü söylemiştik. Bir başka görüşe göre ise bahçeler hiç var olmadı ve Babil'in efsanevi zenginliğini anlatan bir hikâyeden ibaretti. [ağır] Asma Bahçeler, yedi harika içinde yeri bile kesin olarak bilinmeyen tek harikadır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bahce_ziyafeti",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "bahce_ziyafeti",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.6
+       ]
+      },
+      {
+       "stock": "nehir_gunbatimi",
+       "start": 5.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VII",
-    "date": "Bir Harika mı, Bir Efsane mi?"
+    "date": "Bir Harika mı, Bir Efsane mi?",
+    "image": "asma_gravur2"
    },
    "music": "gizem"
   },
@@ -3289,7 +4272,16 @@
      "text": "[sakin] Babil'in efsanelerden daha şaşırtıcı bir mirası daha var. Babilli kâtipler, geceleri tapınakların damlarından gökyüzünü gözlediler ve gördüklerini kil tabletlere kaydettiler. Ay'ın, gezegenlerin konumunu, tutulmaları, kuyruklu yıldızları, hatta o gün Fırat'ın su seviyesini ve pazardaki arpa fiyatını.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "yildizli_gece",
+       "start": 0.0
+      },
+      {
+       "image": "gunluk",
+       "move": "in"
+      },
+      {
+       "stock": "yildiz_donus",
+       "start": 0.0
       }
      ]
     },
@@ -3297,7 +4289,20 @@
      "text": "[hayret] Bu günlükler, milattan önce yedinci yüzyılın ortasından milattan önce birinci yüzyıla kadar, yaklaşık altı yüz yıl boyunca tutuldu. Bu, insanlık tarihinin bilinen en uzun soluklu bilimsel gözlem kaydıdır. Babilli astronomlar bu kayıtlar sayesinde Ay tutulmalarının belli bir döngüyle tekrarlandığını fark etti ve tutulmaları önceden hesaplamaya başladı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "gunluk",
+       "move": "out",
+       "focus": [
+        0.4,
+        0.5
+       ]
+      },
+      {
+       "image": "gunluk_iskender",
+       "move": "in"
+      },
+      {
+       "stock": "yildiz_donus",
+       "start": 6.0
       }
      ]
     },
@@ -3305,7 +4310,24 @@
      "text": "Babil matematiği de çok ileriydi. Plimpton 322 adı verilen bir kil tablet, dik üçgenlerin kenarlarıyla ilgili sayı dizilerini listeler. Bu sayılar, bugün okulda Pisagor teoremi diye öğrendiğimiz ilişkiye uyar. [duraksama 0.6] Ve tablet, Pisagor'dan bin yıldan uzun süre önce yazılmıştır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "plimpton",
+       "move": "in"
+      },
+      {
+       "image": "plimpton",
+       "move": "right",
+       "focus": [
+        0.3,
+        0.5
+       ]
+      },
+      {
+       "image": "tablet_eski",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.3
+       ]
       }
      ]
     },
@@ -3313,7 +4335,24 @@
      "text": "Bir başka küçük, yuvarlak tablette ise bir öğrencinin çizdiği bir kare ve köşegeni vardır. Köşegenin üzerine yazılan sayı, ikinin karekökünü virgülden sonra beş basamağa kadar doğru verir. Altmışlık sayı sistemiyle yazılmış bu hesap, dört bin yıla yakın bir zaman önce yapılmıştır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "ybc",
+       "move": "in"
+      },
+      {
+       "image": "ybc",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "tablet_zarf",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.3
+       ]
       }
      ]
     },
@@ -3321,14 +4360,24 @@
      "text": "[hayret] British Museum'da, bilinen en eski dünya haritalarından biri sayılan küçük bir tablet de var. Haritada dünya, bir okyanusla çevrili düz bir daire olarak çizilmiştir. Fırat ortadan akar. Ve tam ortada, dünyanın merkezinde, Babil durur.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "dunya_haritasi",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "image": "dunya_haritasi2",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VIII",
-    "date": "Babil Bilimi"
+    "date": "Babil Bilimi",
+    "image": "gunluk"
    },
    "music": "derin"
   },
@@ -3339,7 +4388,16 @@
      "text": "[sakin] Nebukadnezar'ın ölümünden sonra birkaç yıl içinde üç kral değişti. Milattan önce beş yüz elli altı yılında tahta, kraliyet ailesinden olmayan yaşlı bir adam çıktı. Adı Nabonid'di. Ve Babil'in son kralı olacaktı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "nabonid_stel",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "image": "nabonid_ust",
+       "move": "out"
       }
      ]
     },
@@ -3347,7 +4405,20 @@
      "text": "Nabonid'in annesi, bugün Şanlıurfa sınırları içindeki Harran'dandı. Harran'da bulunan bir yazıta göre yüz yaşını aşmış ve Harran'ın Ay tanrısı Sin'e ömrü boyunca bağlı kalmıştı. [hayret] Nabonid de Ay tanrısına, Babil'in kendi tanrısı Marduk'tan daha fazla önem verdi. Babil'in güçlü rahipleri bunu affetmedi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "harran_camii",
+       "move": "in",
+       "label": {
+        "title": "HARRAN",
+        "subtitle": "ŞANLIURFA"
+       }
+      },
+      {
+       "image": "harran_kovan",
+       "move": "right"
+      },
+      {
+       "image": "harran_camii2",
+       "move": "out"
       }
      ]
     },
@@ -3355,7 +4426,24 @@
      "text": "Sonra çok tuhaf bir şey yaptı. Saltanatının yaklaşık on yılını Babil'den uzakta, Arabistan çölündeki Teyma vahasında geçirdi. Babil'i oğlu Belşazar'a bıraktı. Kral şehirde olmadığı için yeni yıl bayramı yıllarca yapılamadı. [duraksama 0.6] Babilliler için bu, şehrin tanrılarla bağının koptuğu anlamına geliyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_nabonid",
+       "transition": "dissolve"
+      },
+      {
+       "image": "teyma",
+       "move": "in",
+       "label": {
+        "title": "TEYMA",
+        "subtitle": "SUUDİ ARABİSTAN"
+       }
+      },
+      {
+       "image": "nabonid_kronik",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.4
+       ]
       }
      ]
     },
@@ -3363,7 +4451,20 @@
      "text": "Nabonid'in tarihe bıraktığı başka bir şey daha var. Eski tapınakları onarırken temellerini kazdırdı, yüzyıllar önceki kralların gömdüğü yazıtları buldurdu ve okuttu. [hayret] Bazı tarihçiler ona bu yüzden, yarı şaka yarı ciddi, \"tarihin ilk arkeoloğu\" der. Geçmişi kazan kral, kendi krallığının sonunun geldiğini göremedi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "nabonid_silindir2",
+       "move": "in"
+      },
+      {
+       "image": "nabonid_silindir",
+       "move": "left"
+      },
+      {
+       "image": "nabonid_detay",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.3
+       ]
       }
      ]
     },
@@ -3371,14 +4472,32 @@
      "text": "Tevrat'taki Daniel kitabına göre Babil'in son gecesinde Belşazar büyük bir ziyafet verir. Bir el belirip duvara anlaşılmaz bir yazı yazar. Yazının anlamı, krallığın sona erdiğidir. [duraksama 0.6] Bu hikâye bugün de \"duvardaki yazı\" deyimiyle yaşıyor. Ama bu bir tarih kaydı değil, bir anlatıdır. Gerçek son, çok daha sessiz oldu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "rembrandt",
+       "move": "in",
+       "focus": [
+        0.55,
+        0.4
+       ]
+      },
+      {
+       "image": "rembrandt",
+       "move": "out",
+       "focus": [
+        0.8,
+        0.35
+       ]
+      },
+      {
+       "image": "babil_harabe4",
+       "move": "right"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM IX",
-    "date": "MÖ 556–539 · Nabonid"
+    "date": "MÖ 556–539 · Nabonid",
+    "image": "nabonid_stel"
    },
    "music": "huzun"
   },
@@ -3389,7 +4508,12 @@
      "text": "[sakin] Doğuda, bugünkü İran'da, yeni bir güç doğmuştu: Pers kralı Kiros. Kiros, Medleri ve Anadolu'daki Lidya krallığını çoktan yenmişti. Milattan önce beş yüz otuz dokuz yılının sonbaharında Babil'e yöneldi. Dicle kıyısındaki Opis'te Babil ordusunu yendi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_kiros",
+       "transition": "dissolve"
+      },
+      {
+       "image": "pers_muhafiz",
+       "move": "in"
       }
      ]
     },
@@ -3397,7 +4521,20 @@
      "text": "[hayret] Babil'in kendi kroniği, sonrasını tek bir cümleyle anlatır: Kiros'un ordusu Babil'e savaşmadan girdi. Bir Yunan tarihçi, Perslerin Fırat'ın yönünü değiştirip nehir yatağından şehre sızdığını anlatır. Ama bu, büyük ihtimalle sonradan ortaya çıkmış bir hikâyedir. [duraksama 0.6] Dünyanın en büyük surlarından birine sahip şehir, kapılarını açtı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "nabonid_kronik",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.6
+       ]
+      },
+      {
+       "stock": "nehir_gunbatimi",
+       "start": 8.0
+      },
+      {
+       "image": "istar_replika",
+       "move": "out"
       }
      ]
     },
@@ -3405,7 +4542,24 @@
      "text": "Kiros, Babil'e girdikten sonra bir kil silindir yazdırdı. Silindirde Nabonid'i tanrıları ihmal eden bir kral olarak anlatır. Kendisini ise Marduk'un seçtiği, halkı kurtaran bir kral olarak. Sürgün edilen halkların ve tanrı heykellerinin yurtlarına dönmesine izin verildiğini de yazar. [duraksama 0.6] Bu silindiri de, Asurlular bölümünde tanıştığımız Musullu arkeolog Hürmüz Rassam bulmuştu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kiros",
+       "move": "in"
+      },
+      {
+       "image": "kiros2",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "kiros",
+       "move": "out",
+       "focus": [
+        0.3,
+        0.5
+       ]
       }
      ]
     },
@@ -3413,14 +4567,32 @@
      "text": "Kiros Silindiri'ni bugün bazıları \"dünyanın ilk insan hakları bildirgesi\" olarak anar. Tarihçilerin çoğu bunu abartılı bulur. Silindir, Mezopotamya'da yeni kralların yazdırdığı geleneksel bir yazıttır ve yeni yönetimi meşru göstermeyi amaçlar. [ağır] Ama şurası kesin: Babil'in kendi krallarının dönemi, o gün sona ermişti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kiros2",
+       "move": "in",
+       "focus": [
+        0.7,
+        0.5
+       ]
+      },
+      {
+       "image": "pers_muhafiz",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "neb_silindir2",
+       "move": "left"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM X",
-    "date": "MÖ 539 · Pers Kralı Kiros"
+    "date": "MÖ 539 · Pers Kralı Kiros",
+    "image": "kiros"
    },
    "music": "agir"
   },
@@ -3431,7 +4603,16 @@
      "text": "[sakin] Babil, Pers yönetiminde de büyük ve zengin bir şehir olarak kaldı. İki yüz yıl sonra, milattan önce üç yüz otuz bir yılında, Makedon kralı İskender, bugünkü Erbil yakınlarında Pers ordusunu yendi. Ardından güneye yürüdü ve Babil, kapılarını ona da savaşmadan açtı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_iskender",
+       "transition": "dissolve"
+      },
+      {
+       "image": "iskender",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.3
+       ]
       }
      ]
     },
@@ -3439,7 +4620,20 @@
      "text": "İskender, Babil'i imparatorluğunun başkentlerinden biri yapmak istiyordu. Hindistan seferinden döndükten sonra yeni seferler planlayarak burada kaldı. [ağır] Ama milattan önce üç yüz yirmi üç yılının Haziran ayında, Babil'deki sarayda, otuz iki yaşındayken hastalandı ve öldü. Ölümünün sebebi bugün de tartışılır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "iskender_sikke",
+       "move": "in"
+      },
+      {
+       "image": "babil_sokak",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "stock": "col_ruzgar",
+       "start": 8.0
       }
      ]
     },
@@ -3447,7 +4641,24 @@
      "text": "[hayret] Babilli astronomlar o günü de kaydetti. Gökyüzü gözlemlerini yazdıkları günlükteki o günün notunda kısa bir cümle vardır: Kral öldü. [duraksama 0.8] Dünyanın en ünlü fatihlerinden birinin ölümü, bir hava durumu ve yıldız gözlemi kaydının arasında, birkaç çivi yazısı işaretiyle geçer.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "yildizli_gece",
+       "start": 10.0
+      },
+      {
+       "image": "gunluk_iskender",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.45
+       ]
+      },
+      {
+       "image": "gunluk_iskender",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.55
+       ]
       }
      ]
     },
@@ -3455,14 +4666,32 @@
      "text": "İskender'in ölümünden sonra komutanlarından biri, Dicle kıyısında yeni bir başkent kurdu. Babil'in nüfusu yavaş yavaş oraya kaydı. Tapınaklar birer birer boşaldı. [ağır] Çivi yazısıyla yazılmış bilinen son tabletler, milattan sonra birinci yüzyıla tarihlenir. Ve bunlar, yine Babilli astronomların gökyüzü hesaplarıdır. Babil'in son sözü, göğe dairdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "kerpic_harabe",
+       "start": 3.0
+      },
+      {
+       "image": "babil_harabe",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "tablet_eski",
+       "move": "left",
+       "focus": [
+        0.5,
+        0.5
+       ]
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM XI",
-    "date": "MÖ 331–323 · Bir Şehrin Sessizliği"
+    "date": "MÖ 331–323 · Bir Şehrin Sessizliği",
+    "image": "iskender"
    },
    "music": "huzun"
   },
@@ -3473,7 +4702,20 @@
      "text": "[sakin] Bin sekiz yüz doksan dokuz yılında, Alman arkeolog Robert Koldewey Babil'de kazıya başladı. Kazılar, Birinci Dünya Savaşı'na kadar on sekiz yıl, neredeyse hiç ara vermeden sürdü. Koldewey'in ekibi, toprağın altından İştar Kapısı'nın temellerini ve on binlerce sırlı tuğla parçasını çıkardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "koldewey_portre",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "istar_kazi",
+       "move": "in"
+      },
+      {
+       "image": "boga_kazi",
+       "move": "right"
       }
      ]
     },
@@ -3481,7 +4723,32 @@
      "text": "Tuğla parçaları sandıklarla Berlin'e taşındı. Uzmanlar yıllar süren bir çalışmayla bu parçaları birleştirdi ve İştar Kapısı'nın ön cephesi Berlin'de, bir müzenin içinde yeniden kuruldu. [hayret] Buluntuların bir bölümü ise Osmanlı Devleti ile yapılan paylaşım sonucunda İstanbul'a geldi. Böylece Babil'in aslanları, boğaları ve ejderhaları bugün İstanbul'da da sergileniyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "ejderha_kazi",
+       "move": "in"
+      },
+      {
+       "image": "istar_yazit",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.3
+       ]
+      },
+      {
+       "image": "istar_salon",
+       "move": "left",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "istanbul_boga",
+       "move": "in",
+       "label": {
+        "title": "İSTANBUL ARKEOLOJİ MÜZELERİ",
+        "subtitle": "BABİL ESERLERİ"
+       }
       }
      ]
     },
@@ -3489,7 +4756,16 @@
      "text": "Babil'in hikâyesi yakın tarihte de bitmedi. Bin dokuz yüz seksenli yıllarda Irak'ın lideri Saddam Hüseyin, Nebukadnezar'ın sarayının bir bölümünü antik kalıntıların üzerine yeniden yaptırdı. [hayret] Nebukadnezar'ın tuğlalarını taklit ederek, yeni tuğlaların bir kısmına kendi adını damgalattı. Arkeologlar bu yapımın, gerçek kalıntılara zarar verdiğini söylüyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "saray_yeni_duvar",
+       "move": "in"
+      },
+      {
+       "image": "saddam_tugla",
+       "move": "out"
+      },
+      {
+       "image": "saddam_tugla2",
+       "move": "right"
       }
      ]
     },
@@ -3497,14 +4773,32 @@
      "text": "İki bin üç yılındaki savaştan sonra ören yerinde bir süre askerî üs kuruldu. Ağır araçlar ve kazılan siperler, antik tuğlalara ve kaplamalara zarar verdi. [duraksama 0.6] Uzun bir çabanın ardından, iki bin on dokuz yılında Babil, UNESCO Dünya Mirası Listesi'ne alındı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "babil_harabe2",
+       "move": "in",
+       "focus": [
+        0.4,
+        0.5
+       ]
+      },
+      {
+       "image": "istar_replika",
+       "move": "left",
+       "focus": [
+        0.5,
+        0.45
+       ]
+      },
+      {
+       "stock": "harabe_gunbatimi",
+       "start": 12.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM XII",
-    "date": "1899'dan Bugüne"
+    "date": "1899'dan Bugüne",
+    "image": "istar_kazi"
    },
    "music": "derin"
   },
@@ -3515,7 +4809,24 @@
      "text": "[sakin] Babil, binlerce yıl boyunca bir efsane olarak yaşadı. Kibirle, kargaşayla, yıkılışla anıldı. Ama toprağın altından çıkan gerçek Babil, bize başka bir şey anlatıyor. Yasalarını taşa yazan, göğü altı yüz yıl boyunca kaydeden, ikinin karekökünü hesaplayan bir şehir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "istar_boga3",
+       "move": "in"
+      },
+      {
+       "image": "ejderha_boga",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.4
+       ]
+      },
+      {
+       "image": "istar_kapisi",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.4
+       ]
       }
      ]
     },
@@ -3523,7 +4834,24 @@
      "text": "Kulesi yıkıldı, bahçeleri belki hiç olmadı. Ama aslanları hâlâ yürüyor. Berlin'de, Paris'te, New York'ta. [duraksama 1.0] Ve İstanbul'da, Gülhane'nin yanındaki o mavi duvarın üzerinde.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "toren_aslan",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "image": "istanbul_ejderha",
+       "move": "in"
+      },
+      {
+       "image": "istanbul_aslan2",
+       "move": "out",
+       "focus": [
+        0.5,
+        0.5
+       ]
       }
      ]
     },
@@ -3531,7 +4859,12 @@
      "text": "Tarih Dosyaları'nın bir sonraki bölümünde görüşmek üzere. Kanalımıza abone olmayı unutmayın.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "istanbul_aslan3",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.45
+       ]
       }
      ]
     }
