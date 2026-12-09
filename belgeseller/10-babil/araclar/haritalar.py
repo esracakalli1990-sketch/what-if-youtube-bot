@@ -83,7 +83,7 @@ M["m_hammurabi"] = {"taban": "dunya", "bounds": fit_bounds((43.5, 33.0), 10), "d
     "years": [{"t": 0.5, "text": "MÖ 1763"}, {"t": 7.0, "text": "MÖ ~1761"}], "note": "Yaklaşık sınırlar",
     "camera": [{"t": 0, "center": [43.5, 33.0], "zoom": 1.0}]}
 
-M["m_mursili"] = {"taban": "dunya", "bounds": fit_bounds((39.5, 36.2), 18), "durationSec": 14,
+M["m_mursili"] = {"taban": "dunya", "bounds": fit_bounds((39.5, 36.6), 20), "durationSec": 14,
     "title": "Hitit Seferi", "subtitle": "I. Murşili, MÖ 1595",
     "rivers": nehirler(0.3),
     "routes": [{"points": [C["Hattuşa"], [35.6, 38.6], [36.6, 37.0], C["Halep"], [38.6, 36.0], [40.1, 35.3],
@@ -94,7 +94,7 @@ M["m_mursili"] = {"taban": "dunya", "bounds": fit_bounds((39.5, 36.2), 18), "dur
     "labels": [{"at": [33.5, 39.2], "text": "Anadolu", "start": 0.4, "kind": "land"},
                {"at": [33.5, 34.4], "text": "Akdeniz", "start": 0.4, "kind": "sea"}],
     "years": [{"t": 0.5, "text": "MÖ 1595"}], "note": "Güzergâh yaklaşıktır",
-    "camera": [{"t": 0, "center": [37.0, 38.0], "zoom": 1.7}, {"t": 5.0, "center": [39.8, 36.0], "zoom": 1.0}]}
+    "camera": [{"t": 0, "center": [37.0, 38.0], "zoom": 1.9}, {"t": 5.0, "center": [39.5, 36.6], "zoom": 1.0}]}
 
 M["m_asur_golge"] = {"taban": "dunya", "bounds": fit_bounds((40.0, 33.8), 18), "durationSec": 13,
     "title": "Asur'un Gölgesinde", "subtitle": "MÖ 9.–7. yüzyıl",
@@ -136,7 +136,7 @@ M["m_kudus"] = {"taban": "dunya", "bounds": fit_bounds((39.8, 33.6), 13), "durat
     "years": [{"t": 0.5, "text": "MÖ 597"}, {"t": 6.0, "text": "MÖ ~586"}], "note": "Yaklaşık sınırlar ve güzergâh",
     "camera": [{"t": 0, "center": [39.8, 33.6], "zoom": 1.0}]}
 
-M["m_nabonid"] = {"taban": "dunya", "bounds": fit_bounds((40.8, 32.0), 20), "durationSec": 15,
+M["m_nabonid"] = {"taban": "dunya", "bounds": fit_bounds((40.6, 32.3), 22), "durationSec": 15,
     "title": "Nabonid'in Yolları", "subtitle": "Harran ve Teyma, MÖ 556–543",
     "rivers": nehirler(0.3),
     "regions": [{"name": "Yeni Babil", "color": BABIL, "poly": BABIL_YENI, "start": 0.8, "label": [41.0, 33.6]}],
@@ -148,7 +148,7 @@ M["m_nabonid"] = {"taban": "dunya", "bounds": fit_bounds((40.8, 32.0), 20), "dur
                city("Teyma", 6.8, True, "left", "Teyma vahası")],
     "labels": [{"at": [39.8, 29.8], "text": "Arabistan Çölü", "start": 6.5, "kind": "land"}],
     "years": [{"t": 0.5, "text": "MÖ 556"}, {"t": 7.0, "text": "MÖ ~552"}], "note": "Güzergâh yaklaşıktır",
-    "camera": [{"t": 0, "center": [41.0, 34.6], "zoom": 1.55}, {"t": 6.5, "center": [40.8, 32.0], "zoom": 1.0}]}
+    "camera": [{"t": 0, "center": [41.0, 34.4], "zoom": 1.7}, {"t": 6.5, "center": [40.6, 32.3], "zoom": 1.0}]}
 
 M["m_kiros"] = {"taban": "dunya", "bounds": fit_bounds((44.0, 34.0), 22), "durationSec": 15,
     "title": "Pers Kralı Kiros", "subtitle": "Babil'in düşüşü, MÖ 539",
