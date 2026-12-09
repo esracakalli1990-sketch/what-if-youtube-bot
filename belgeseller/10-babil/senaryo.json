@@ -3567,6 +3567,14 @@
        "transition": "dissolve"
       },
       {
+       "image": "babil_harabe3",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.5
+       ]
+      },
+      {
        "image": "hammurabi_salon",
        "move": "in",
        "focus": [
@@ -3664,6 +3672,14 @@
         0.5,
         0.4
        ]
+      },
+      {
+       "image": "hammurabi_tam",
+       "move": "in",
+       "focus": [
+        0.5,
+        0.25
+       ]
       }
      ]
     }
@@ -3717,6 +3733,10 @@
       {
        "image": "kudurru_detay",
        "move": "right"
+      },
+      {
+       "stock": "kerpic_harabe",
+       "start": 9.0
       }
      ]
     },
@@ -3770,6 +3790,14 @@
        "focus": [
         0.5,
         0.3
+       ]
+      },
+      {
+       "image": "istar_ejderha",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.5
        ]
       }
      ]
@@ -3994,6 +4022,10 @@
         0.5,
         0.6
        ]
+      },
+      {
+       "stock": "col_ruzgar",
+       "start": 12.0
       }
      ]
     },
@@ -4097,6 +4129,14 @@
         0.5,
         0.35
        ]
+      },
+      {
+       "image": "etemenanki_cizim",
+       "move": "right",
+       "focus": [
+        0.5,
+        0.4
+       ]
       }
      ]
     },
@@ -4126,6 +4166,10 @@
         0.5,
         0.3
        ]
+      },
+      {
+       "stock": "nehir_kamis",
+       "start": 6.0
       }
      ]
     },
@@ -4514,6 +4558,10 @@
       {
        "image": "pers_muhafiz",
        "move": "in"
+      },
+      {
+       "stock": "nehir_gunbatimi",
+       "start": 14.0
       }
      ]
     },
@@ -4558,6 +4606,14 @@
        "move": "out",
        "focus": [
         0.3,
+        0.5
+       ]
+      },
+      {
+       "image": "marduk",
+       "move": "right",
+       "focus": [
+        0.5,
         0.5
        ]
       }
@@ -4613,6 +4669,10 @@
         0.5,
         0.3
        ]
+      },
+      {
+       "image": "istar_boga",
+       "move": "out"
       }
      ]
     },
@@ -4684,6 +4744,10 @@
         0.5,
         0.5
        ]
+      },
+      {
+       "image": "istar_kazi2",
+       "move": "in"
       }
      ]
     }

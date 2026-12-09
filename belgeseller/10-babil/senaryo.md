@@ -1,6 +1,6 @@
 # Babil: Hammurabi'den Nebukadnezar'a — Senaryo (taslak v1)
 
-**Durum:** Onay bekliyor · **Hedef süre:** ~23 dk (≈18 bin konuşma karakteri ≈ 7,8 bin kredi) · **Seslendirme:** ElevenLabs, ana hesap, Seyfullah Kartal
+**Durum:** Onaylandı (9 Aralık) · **Hedef süre:** ~23 dk (≈18 bin konuşma karakteri ≈ 7,8 bin kredi) · **Seslendirme:** ElevenLabs, ana hesap, Seyfullah Kartal
 **Görsel kavramı:** Sümer ve Asurlular gibi **gerçek müze eserleri, gerçek kazı/mekân fotoğrafları ve videoları, hareketli haritalar.** Yapay zekâ klibi yok.
 **Başlık önerisi:** Babil'in Tam Hikâyesi | Hammurabi'den Nebukadnezar'a, Babil Kulesi'nin Gerçeği
 **Kapak taslakları:** "BABİL KULESİ / GERÇEK MİYDİ?" (Etemenanki çizimi ya da Babil kalıntıları) · "İSTANBUL'DAKİ / BABİL ASLANLARI" (sırlı tuğla aslan panosu) · "GÖZE GÖZ / AMA HERKESE DEĞİL" (Hammurabi Steli)

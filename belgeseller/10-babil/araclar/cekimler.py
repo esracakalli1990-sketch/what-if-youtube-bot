@@ -1,4 +1,4 @@
-"""Babil — çekim listesi (tahmini sürelerle; ses gelince gerçek sürelere göre güncellenecek).
+"""Babil — çekim listesi (gerçek ses süreleriyle, 9 Aralık).
 Anahtar "bölüm.paragraf". Gerçek müze eserleri (i), Pexels mekân videoları (s), hareketli haritalar (m).
 Kullanılmayanlar: mum_isigi, kurak_toprak; Ur merdiveni gösteren "Reconstructed Babylon" fotoğrafları."""
 
@@ -45,16 +45,16 @@ SHOTS = {
     "2.0": [i("hammurabi_tam", "in", (0.5, 0.3)), i("tablet_zarf", "right"), s("nehir_gunbatimi", 0)],
     "2.1": [i("mari_saray", "in", label=("MARİ SARAYI", "TELL HARİRİ, SURİYE")), i("mari_mektup", "out", (0.4, 0.5)),
             i("mari_saray2", "left")],
-    "2.2": [m("m_hammurabi"), i("hammurabi_salon", "in", (0.5, 0.4))],
+    "2.2": [m("m_hammurabi"), i("babil_harabe3", "in", (0.5, 0.5)), i("hammurabi_salon", "in", (0.5, 0.4))],
     "2.3": [i("hammurabi_salon", "out", (0.5, 0.55)), i("hammurabi_ust2", "in", (0.5, 0.35)), i("hammurabi_ust", "right", (0.5, 0.3))],
     "2.4": [i("hammurabi_yazi", "in", (0.5, 0.4)), i("hammurabi_tam", "out", (0.5, 0.7)), i("tablet_zarf", "left", (0.5, 0.5)),
             i("hammurabi_yazi", "right", (0.5, 0.7))],
-    "2.5": [i("hammurabi_ust2", "out", (0.5, 0.5)), i("tablet_vitrin", "in"), i("tablet_eski", "right", (0.5, 0.4))],
+    "2.5": [i("hammurabi_ust2", "out", (0.5, 0.5)), i("tablet_vitrin", "in"), i("tablet_eski", "right", (0.5, 0.4)), i("hammurabi_tam", "in", (0.5, 0.25))],
     # ── III · Yağmalar ve Tanrılar ──
     "3.0": [m("m_mursili"), i("babil_harabe2", "in"), s("col_ruzgar", 3)],
-    "3.1": [i("kudurru", "in", (0.5, 0.4)), i("kudurru_bm", "out", (0.5, 0.3)), i("kudurru_detay", "right")],
+    "3.1": [i("kudurru", "in", (0.5, 0.4)), i("kudurru_bm", "out", (0.5, 0.3)), i("kudurru_detay", "right"), s("kerpic_harabe", 9)],
     "3.2": [i("amarna_babil", "in", (0.5, 0.35)), i("amarna_babil", "out", (0.5, 0.7)), i("tablet_eski", "left", (0.5, 0.6))],
-    "3.3": [i("marduk", "in", (0.5, 0.4)), i("ejderha_detroit", "right"), i("hammurabi_salon", "out", (0.5, 0.3))],
+    "3.3": [i("marduk", "in", (0.5, 0.4)), i("ejderha_detroit", "right"), i("hammurabi_salon", "out", (0.5, 0.3)), i("istar_ejderha", "right", (0.5, 0.5))],
     "3.4": [i("kudurru_neb1", "in", (0.5, 0.3)), i("enuma_elis", "out", (0.5, 0.4)), i("enuma_elis", "right", (0.5, 0.7))],
     # ── IV · Asur'un Gölgesinden Çıkış ──
     "4.0": [m("m_asur_golge"), i("babil_harabe3", "in"), s("harabe_gunbatimi", 6)],
@@ -67,13 +67,13 @@ SHOTS = {
             i("istar_boga2", "out"), i("istar_ejderha", "in")],
     "5.3": [i("toren_duvar", "right"), i("toren_aslan", "in"), i("aslan_louvre", "left"),
             i("istanbul_aslan4", "out", (0.5, 0.5))],
-    "5.4": [m("m_kudus"), i("kudus_kronik", "in", (0.5, 0.4)), i("kudus_kronik", "out", (0.5, 0.6))],
+    "5.4": [m("m_kudus"), i("kudus_kronik", "in", (0.5, 0.4)), i("kudus_kronik", "out", (0.5, 0.6)), s("col_ruzgar", 12)],
     "5.5": [i("yehoyakin", "in"), i("yehoyakin", "right", (0.6, 0.5)), i("tablet_vitrin", "out")],
     # ── VI · Babil Kulesi'nin Gerçeği ──
     "6.0": [i("bruegel2", "in", (0.5, 0.4)), i("bruegel", "out"), i("bruegel2", "left", (0.5, 0.6))],
     "6.1": [i("ur_ziggurat", "in"), i("etemenanki_cizim", "out"), i("etemenanki_model", "right")],
-    "6.2": [i("esagila_tablet", "in", (0.5, 0.4)), i("esagila_tablet2", "out", (0.5, 0.3)), i("etemenanki_model", "in", (0.5, 0.35))],
-    "6.3": [i("etemenanki_stel", "in", (0.4, 0.6)), i("etemenanki_stel", "out", (0.7, 0.4)), i("bruegel", "in", (0.5, 0.3))],
+    "6.2": [i("esagila_tablet", "in", (0.5, 0.4)), i("esagila_tablet2", "out", (0.5, 0.3)), i("etemenanki_model", "in", (0.5, 0.35)), i("etemenanki_cizim", "right", (0.5, 0.4))],
+    "6.3": [i("etemenanki_stel", "in", (0.4, 0.6)), i("etemenanki_stel", "out", (0.7, 0.4)), i("bruegel", "in", (0.5, 0.3)), s("nehir_kamis", 6)],
     "6.4": [i("iskender_bas", "in", (0.5, 0.4)), i("babil_harabe4", "out"), s("kerpic_harabe", 5)],
     # ── VII · Asma Bahçeler ──
     "7.0": [i("asma_gravur2", "in", (0.5, 0.45)), i("asma_gravur", "out"), s("hurma_nehir", 4)],
@@ -93,15 +93,15 @@ SHOTS = {
     "9.3": [i("nabonid_silindir2", "in"), i("nabonid_silindir", "left"), i("nabonid_detay", "out", (0.5, 0.3))],
     "9.4": [i("rembrandt", "in", (0.55, 0.4)), i("rembrandt", "out", (0.8, 0.35)), i("babil_harabe4", "right")],
     # ── X · Babil Düşüyor ──
-    "10.0": [m("m_kiros"), i("pers_muhafiz", "in")],
+    "10.0": [m("m_kiros"), i("pers_muhafiz", "in"), s("nehir_gunbatimi", 14)],
     "10.1": [i("nabonid_kronik", "in", (0.5, 0.6)), s("nehir_gunbatimi", 8), i("istar_replika", "out")],
-    "10.2": [i("kiros", "in"), i("kiros2", "right", (0.5, 0.5)), i("kiros", "out", (0.3, 0.5))],
+    "10.2": [i("kiros", "in"), i("kiros2", "right", (0.5, 0.5)), i("kiros", "out", (0.3, 0.5)), i("marduk", "right", (0.5, 0.5))],
     "10.3": [i("kiros2", "in", (0.7, 0.5)), i("pers_muhafiz", "out", (0.5, 0.4)), i("neb_silindir2", "left")],
     # ── XI · İskender'in Son Günleri ──
-    "11.0": [m("m_iskender"), i("iskender", "in", (0.5, 0.3))],
+    "11.0": [m("m_iskender"), i("iskender", "in", (0.5, 0.3)), i("istar_boga", "out")],
     "11.1": [i("iskender_sikke", "in"), i("babil_sokak", "out", (0.5, 0.5)), s("col_ruzgar", 8)],
     "11.2": [s("yildizli_gece", 10), i("gunluk_iskender", "in", (0.5, 0.45)), i("gunluk_iskender", "out", (0.5, 0.55))],
-    "11.3": [s("kerpic_harabe", 3), i("babil_harabe", "in", (0.5, 0.5)), i("tablet_eski", "left", (0.5, 0.5))],
+    "11.3": [s("kerpic_harabe", 3), i("babil_harabe", "in", (0.5, 0.5)), i("tablet_eski", "left", (0.5, 0.5)), i("istar_kazi2", "in")],
     # ── XII · Yeniden Keşif ──
     "12.0": [i("koldewey_portre", "out", (0.5, 0.4)), i("istar_kazi", "in"), i("boga_kazi", "right")],
     "12.1": [i("ejderha_kazi", "in"), i("istar_yazit", "out", (0.5, 0.3)), i("istar_salon", "left", (0.5, 0.5)),
