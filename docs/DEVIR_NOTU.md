@@ -61,6 +61,7 @@ Dosya haritası (önemli işlevler):
 7. Telegram'da dosya olarak gönderilen görsel sessizce düşüyordu → düzeltildi.
 8. Çift yayın: eşzamanlı run'lar → `_remote_production_taken`.
 9. GitHub push `fatal error in commit_refs` → push yeniden deneme.
+10. **Müzik telifi (Cem Sultan):** Cem Sultan belgeselinde bir fon müziğine telif talebi geldi, itiraz edildi (Aralık 2026 öncesi). Studio'daki "Potansiyel kazanç sınırlaması" uyarısı bu itirazdan; sonuç beklenir. Hangi parça olduğu henüz bilinmiyor; Kevin MacLeod parçaları serinin çoğunda ortak (Babil'de 8 parçanın 7'si aynı). Her yeni belgeseli yayına planlamadan önce Studio → İçerik → "Kısıtlamalar" sütununa baktır; talep varsa o parçayı değiştirip yeniden üret. Parça adı öğrenilince buraya yaz ve `music_sources`'tan çıkar.
 
 ## 7. Durdurma / yeniden açma
 - Durduruldu: workflow `schedule:` blokları yorum satırı. Yeniden açmak için yalnızca kullanıcı isterse yorumları kaldır.
