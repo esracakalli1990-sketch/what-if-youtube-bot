@@ -240,7 +240,7 @@ Daha yeni araştırmalar ise başka bir ihtimal gösteriyor. Tepenin yamacından
 
 [EKRAN: Commons: Urfa Adamı, tam boy · Commons: Şanlıurfa Arkeoloji Müzesi]
 
-[duraksama 0.6] Ve daha önce gördüğümüz o heykel: Şanlıurfa'da, Balıklıgöl yakınında bir inşaat sırasında bulunan Urfa Adamı. Kaynaklara göre bilinen en eski gerçek boyutlu insan heykellerinden biri. Bugün Şanlıurfa Arkeoloji Müzesi'nde. [hayret] Görünen o ki, Göbeklitepe tek başına bir mucize değildi. Bütün bir bölgenin, bütün bir dünyanın parçasıydı.
+[duraksama 0.6] Ve daha önce gördüğümüz o heykel: Şanlıurfa'da, Balıklıgöl yakınında bir inşaat sırasında bulunan Urfa Adamı. Kaynaklara göre bilinen en eski gerçek boyutlu insan heykellerinden biri. Bugün Şanlıurfa Arkeoloji Müzesi'nde. Görünen o ki, Göbeklitepe tek başına bir mucize değildi. Bütün bir bölgenin, bütün bir dünyanın parçasıydı.
 
 ## BÖLÜM XII — EFSANELER VE GERÇEKLER
 *Kart: BÖLÜM XII · Efsaneler ve Gerçekler · İddialar ve Bulgular*
