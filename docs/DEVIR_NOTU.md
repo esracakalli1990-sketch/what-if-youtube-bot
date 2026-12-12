@@ -73,6 +73,20 @@ Dosya haritası (önemli işlevler):
 - Kanal: çok düşük izlenme; Shorts dağıtımı soğuk; uzun video sayısı çok az.
 - Analitik raporları ve kanal teşhisi önceki oturumda sohbette sunuldu; gerekirse `/analytics` benzeri komutla veya `scripts/analytics.py` ile yeniden alınır (OAuth token gerekir).
 
+### 8.1 12 Aralık analizi (Studio dışa aktarımı, 13 Eyl – 12 Ara)
+- 90 günde 31.969 görüntüleme, 1.032 saat (Shorts ~102 saat sayılmaz → YPP'ye sayılan ~928 saat, %23), +61 abone.
+- Günlük aktif izlenme düşüşte: Kasım ortası 1.700–2.200/gün (Cem Sultan Shorts'u), 10–11 Aralık 60–90/gün.
+- Uzun videolar (görüntüleme · saat · ort. izleme % · gösterim · TO%):
+  Mısır 3321 · 463 · 49,6 · 22,3K · 4,36 | Asur 2167 · 99 · 38,3 · 24,6K · 1,81 | Hitit 1172 · 128 · 37,5 · 8,1K · 3,41 |
+  Kanuni 1001 · 56 · 39,4 · 16,5K · 1,51 | Yavuz 888 · 41 · 42,2 · 7,3K · 3,02 | Kösem (uyku) 694 · 44 · 28,7 · 21,7K · 1,06 |
+  Cem (uyku) 633 · 48 · 34,7 · 21,4K · 1,04 | Sümer 471 · 31 · 42 · 6,8K · 1,58 | İstanbul'un Fethi 93 · 18 · 65,8 · 956 · 2,51.
+- Sonuçlar: (1) Antik uygarlıklar izlenme saatini taşıyor (Mısır tek başına %50). (2) Asıl darboğaz tıklanma oranı (ort. %2,1);
+  Asur ve Kanuni çok gösterilip az tıklanıyor → kapak/başlık testi. (3) Uyku belgeseli formatı zayıf (TO ~%1) — bırakıldı, doğru.
+  (4) Fetih videosu en yüksek izleme oranında (%66) ama neredeyse hiç gösterilmiyor → yeni başlık + kapak testi.
+  (5) Shorts: soru kalıplı başlıklar ("nasıl…?", "neden…?") en iyisi; son Sümer Shorts'ları 400–1.000'de kaldı.
+- Aksiyonlar (12 Ara): Asur, Kanuni, Fetih için 3'er yeni kapak + Fetih için 3 başlık (Studio "Test ve karşılaştır");
+  kullanıcı eski İngilizce "WHAT IF" videolarını gizli yaptı.
+
 ## 9. Güncel yön
 ### 9.1 OpenMontage deneyi (sonuç)
 - Lisans AGPL-3.0: kod kopyalanmaz, fikirler yeniden yazılır.
