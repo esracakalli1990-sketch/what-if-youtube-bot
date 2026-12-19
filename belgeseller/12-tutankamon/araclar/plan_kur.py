@@ -135,7 +135,7 @@ def main():
         "voice_id": SEYFULLAH_KARTAL,
         "voice_settings": yavuz["voice_settings"],
         "kesme_birlestir": True,   # "Tevrat'taki" → "Tevrattaki" (yalnızca seslendirme; 9 Aralık kararı)
-        "pronunciations": {"Carnarvon": "Karnarvın", "Carter": "Kartır", "Howard": "Havırd", "KV": "Ka Ve"},
+        "pronunciations": {"Carnarvon": "Karnarvın", "Carter": "Kartır", "Howard": "Havırd", "KV": "Ka-Ve"},
         "ilk_yorum": ("Sizce Tutankamon nasıl öldü: bir kaza mı, hastalık mı, yoksa başka bir şey mi? "
                       "Hititlere mektubu yazan kraliçe sizce kimdi? Yorumlarda konuşalım.\n\n"
                       "🔔 Antik Mısır'ın tam hikâyesi kanalımızda; serinin sıradaki bölümü için abone olun."),

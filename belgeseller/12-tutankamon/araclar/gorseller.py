@@ -2,7 +2,9 @@
 IMAGES: inceleme turundan (commons_adaylar.json) seçilecek.
 Not: mum_isigi ve kurak_toprak kullanılmaz (kullanıcı kararı, AJAN_DERSLERI §9)."""
 
-IMAGES = {}
+IMAGES = {
+    "dunya": {"commons": "File:Whole world - land and oceans 12000.jpg", "original": True},
+}
 
 STOCK = {
     "col_kum": {"q": "desert sand dunes wind"},
