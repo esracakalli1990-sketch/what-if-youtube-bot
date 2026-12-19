@@ -84,7 +84,44 @@
  },
  "images": {},
  "thumbnails": [],
- "stock": {},
+ "stock": {
+  "col_kum": {
+   "q": "desert sand dunes wind"
+  },
+  "nil_gunbatimi": {
+   "q": "nile river sunset boat"
+  },
+  "luksor": {
+   "q": "luxor temple egypt"
+  },
+  "vadi": {
+   "q": "valley of the kings egypt"
+  },
+  "piramit": {
+   "q": "pyramids giza aerial"
+  },
+  "altin": {
+   "q": "gold treasure close up dark"
+  },
+  "kazi": {
+   "q": "archaeology excavation brush"
+  },
+  "toz_isik": {
+   "q": "dust particles light beam dark"
+  },
+  "yildiz": {
+   "q": "night sky stars desert"
+  },
+  "hiyeroglif": {
+   "q": "egyptian hieroglyphs wall"
+  },
+  "tunel": {
+   "q": "dark stone tunnel torch"
+  },
+  "eski_kagit": {
+   "q": "old paper writing vintage"
+  }
+ },
  "films": {},
  "maps": {},
  "chapters": [
