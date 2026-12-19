@@ -1,6 +1,6 @@
 # Tutankamon: Unutulan Firavun — Senaryo (v1, taslak)
 
-**Durum:** Taslak (19 Aralık) — kullanıcı onayı bekliyor · **Hedef süre:** ~20 dk (≈15 bin konuşma karakteri) · **Seslendirme:** ElevenLabs, ana hesap · `kesme_birlestir` açık
+**Durum:** Onaylandı, uzatıldı (19 Aralık) · **Hedef süre:** ~18 dk (≈14,6 bin konuşma karakteri) · **Seslendirme:** ElevenLabs, ana hesap · `kesme_birlestir` açık
 **Görsel kavramı:** Göbeklitepe gibi **gerçek fotoğraflar** (Mısır Müzesi / Büyük Mısır Müzesi eserleri, Krallar Vadisi, Harry Burton'ın 1922–1932 kazı fotoğrafları — kamu malı), **gerçek mekân videoları** ve **hareketli haritalar**. Gerçek fotoğrafın olmadığı **4 kilit anda** kısa yapay zekâ klibi önerisi (`YZ:` ile işaretli; ekranda "temsili canlandırma" yazısı). Gerçek kişilerin yüzü hiçbir klipte görünmez; onay senin.
 **Başlık önerisi:** Tutankamon'un Tam Hikâyesi | Çocuk Firavun, Kayıp Mezar ve Lanetin Gerçeği
 **Kapak taslakları:** "3000 YIL / SAKLI KALDI" (altın maske) · "LANET / GERÇEK MİYDİ?" (Burton fotoğrafı, mezar kapısı) · "GÖKTAŞINDAN / HANÇER" (demir hançer)
@@ -162,12 +162,20 @@ Tutankamon'un ölümünden yaklaşık iki yüz yıl sonra, hemen üst tarafta Al
 
 [ağır] Adı unutulmuş, mezarının girişi molozla örtülmüştü. Diğer firavunların mezarları yüzyıllar içinde birer birer soyuldu. [duraksama 0.6] Ama kimsenin hatırlamadığı küçük bir kralın mezarını, kimse aramadı.
 
+[EKRAN: Commons: Deir el-Bahari saklı mezarından çıkan tabutlar (1881 fotoğrafı)]
+
+[sakin] Antik Mısır bölümünde anlattığımız gibi, büyük firavunların mezarları daha antik çağda soyulmuştu. Rahipler kurtarabildikleri mumyaları gizli bir mağaraya taşıdı; Büyük Ramses de onların arasındaydı. Ama mezar eşyalarının neredeyse tamamı kaybolmuştu. Krallar Vadisi'nde soyulmamış bir firavun mezarı bulmak, arkeologlar için bir hayaldi.
+
 ## BÖLÜM VIII — CARTER VE CARNARVON
 *Kart: BÖLÜM VIII · Carter ve Carnarvon · 1907–1922 · Arayış*
 
 [EKRAN: Commons: Howard Carter portresi (fotoğraf, kamu malı) · Commons: Lord Carnarvon fotoğrafı]
 
 [sakin] Yirminci yüzyılın başında, birçok arkeolog Krallar Vadisi'nde bulunacak bir şey kalmadığını düşünüyordu. Ama Howard Carter adında bir İngiliz, adı az bilinen Tutankamon'un mezarının henüz bulunmadığına inanıyordu.
+
+[EKRAN: Commons: Carter'ın 1890'larda çizdiği Mısır duvar resmi kopyaları (Deir el-Bahari)]
+
+Carter, Mısır'a on yedi yaşında, bin sekiz yüz doksan bir yılında, mezar duvarlarındaki resimleri kopyalayan bir ressam olarak gelmişti. Üniversite eğitimi yoktu. Kazı yaparak, yıllar içinde arkeolojiyi sahada öğrendi. [duraksama 0.6] Vadide bulunan küçük eşyalarda Tutankamon'un adını görmüştü ve mezarın hâlâ bir yerde olduğuna inanıyordu.
 
 [EKRAN: Commons: Carter ve Carnarvon birlikte (Burton fotoğrafı)]
 
@@ -196,6 +204,14 @@ Carter kapıyı açmadı. Basamakları yeniden toprakla örttü ve İngiltere'de
 
 Mezarda dört oda vardı: ön oda, yan oda, gömü odası ve hazine odası. İçinden beş binden fazla eser çıktı. Altın kaplı savaş arabaları, tahtlar, yataklar, silahlar, giysiler, yiyecek kapları ve yüzlerce küçük heykel.
 
+[EKRAN: Commons: altın taht, önden · Commons: altın taht, sırttaki sahne yakın]
+
+[hayret] Bu eserlerin en güzellerinden biri altın kaplı tahttır. Sırtında genç kraliçe Ankhesenamun, tahtta oturan kocasının omzuna yağ sürerken görülür. Üstlerinde Aton'un ışınları vardır. Yani bu taht, kral adını değiştirmeden önce, Amarna günlerinde yapılmıştı.
+
+[EKRAN: Commons: Anubis heykeli, hazine odasının girişinde (Burton fotoğrafı) · Commons: kanopik sandık, dört tanrıça]
+
+Hazine odasının kapısında, sırtında örtüsüyle yatan siyah bir çakal heykeli bekliyordu: ölüler tanrısı Anubis. Arkasında, kralın iç organlarının saklandığı altın kaplı bir sandık duruyordu. Sandığın dört yanında, kollarını açmış dört tanrıça onu koruyordu. Mezarda şarap kavanozları bile vardı; üstlerinde bağın adı ve hasat yılı yazılıydı.
+
 [EKRAN: Commons: Burton fotoğrafı, eserler numaralanmış]
 
 [duraksama 0.6] Carter acele etmedi. Her eşya fotoğraflandı, çizildi, numaralandı ve tek tek korumaya alındı. Bütün eserlerin mezardan çıkarılıp kaydedilmesi, tam on yıl sürdü.
@@ -219,6 +235,14 @@ Ekim bin dokuz yüz yirmi beş'te, son tabutun kapağı açıldığında, genç 
 
 [duraksama 0.6] Bu maske bugün Mısır'ın, belki de bütün antik dünyanın en tanınan eseri. Ama onu takan genç kral, öldüğü gün bu kadar ünlü olacağını hayal bile edemezdi.
 
+[EKRAN: Commons: Burton fotoğrafı, mumyanın incelenmesi, 1925]
+
+[ağır] Mumyanın kendisi ise iyi korunamamıştı. Mumyalama sırasında dökülen reçineler kurumuş, mumyayı tabuta ve maskeye yapıştırmıştı. Carter'ın ekibi maskeyi ve mücevherleri çıkarabilmek için mumyayı parçalara ayırmak zorunda kaldı. Bugün bu yöntem, büyük bir hata olarak görülüyor.
+
+[EKRAN: Commons: altın maske, sakal ve çene detayı]
+
+Maskenin başı da yüz yıl sonra bir kaza yaşadı. İki bin on dört yılında, müzede bir temizlik sırasında maskenin örgülü sakalı yerinden çıktı ve aceleyle yapıştırıcıyla geri takıldı. Bir yıl sonra uzmanlar yapıştırıcıyı dikkatle temizledi ve sakalı, eski Mısırlıların kullandığı gibi arı mumuyla yeniden yerine yerleştirdi.
+
 ## BÖLÜM XI — LANETİN GERÇEĞİ
 *Kart: BÖLÜM XI · Lanetin Gerçeği · 1923 · Efsane ve Gerçek*
 
@@ -233,6 +257,10 @@ Ekim bin dokuz yüz yirmi beş'te, son tabutun kapağı açıldığında, genç 
 [EKRAN: Commons: Howard Carter, mezarın önünde (Burton fotoğrafı)]
 
 Peki mezara girenlere ne oldu? Mezarı bulan ve on yıl boyunca içinde çalışan Howard Carter, keşiften on yedi yıl sonra, bin dokuz yüz otuz dokuz yılında, altmış dört yaşında öldü. Lanet onu hiç bulmamıştı.
+
+[EKRAN: Commons: Kahire Mısır Müzesi, Tutankamon galerisi (eski hâli)]
+
+Keşfin bir de siyasi tarafı vardı. O yıllarda kazı yapanlara bulunan eserlerin bir kısmı verilebiliyordu. Ama Mısır hükümeti, bu mezarın bütün eserlerinin Mısır'da kalacağına karar verdi. Bugün Tutankamon'un hazinesi, büyük ölçüde bütün hâlinde Mısır'da duruyorsa, bunun nedeni bu karardır.
 
 [EKRAN: Commons: kazı ekibi, Burton fotoğrafı]
 
@@ -335,6 +363,15 @@ Sizce Tutankamon nasıl öldü: bir kaza mı, hastalık mı, yoksa başka bir ş
 | 50 | Tuşratta, III. Amenhotep'e demir bıçaklı hançer hediye etti (Amarna mektubu EA 22) | 🟡 | |
 | 51 | Mumya KV62'de cam vitrinde | 🟡 | 2007'den beri |
 | 52 | Eserler Büyük Mısır Müzesi'nde; ilk kez neredeyse tamamı bir arada | 🟡 | Müze resmi açılışı Kasım 2025 |
+| 53 | Deir el-Bahari saklı mezarı (1881), Büyük Ramses mumyası | 🟡 | DB320 |
+| 54 | Carter 1891'de 17 yaşında ressam olarak geldi; üniversite eğitimi yok | 🟡 | |
+| 55 | Vadide Tutankamon adlı küçük buluntular (Davis'in KV54 çukuru, fayans kap) | 🟡 | |
+| 56 | Altın taht: Ankhesenamun krala yağ sürüyor, Aton ışınları; Amarna dönemi yapımı | 🟡 | Carter no. 91; kartuşlarda iki ad biçimi |
+| 57 | Anubis tapınağı hazine odası girişinde; kanopik sandık ve dört tanrıça | 🟡 | İsis, Neftis, Neith, Serket |
+| 58 | Şarap kavanozlarında bağ ve hasat yılı yazıları | 🟡 | |
+| 59 | Reçine mumyayı yapıştırdı; mumya parçalara ayrıldı (1925) | 🟡 | Derry'nin incelemesi |
+| 60 | 2014 sakal epoksiyle yapıştırıldı; 2015 arı mumuyla yeniden takıldı | 🟡 | Alman–Mısır restorasyon ekibi |
+| 61 | Eserlerin tamamı Mısır'da kaldı (paylaşım yapılmadı) | 🟡 | Carnarvon mirasçıları 1930'da haklarından vazgeçti |
 
 ## Kaynaklar
 - Howard Carter & A. C. Mace, *The Tomb of Tut.ankh.Amen*, 3 cilt (1923–1933); Griffith Institute, Oxford — Carter'ın günlükleri ve Harry Burton fotoğrafları
