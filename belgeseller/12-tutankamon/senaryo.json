@@ -86,45 +86,357 @@
   "dunya": {
    "commons": "File:Whole world - land and oceans 12000.jpg",
    "original": true
-  }
- },
- "thumbnails": [],
- "stock": {
-  "col_kum": {
-   "q": "desert sand dunes wind"
   },
-  "nil_gunbatimi": {
-   "q": "nile river sunset boat"
+  "maske_on": {
+   "commons": "File:The famous Tutankhamun Mask front.jpg",
+   "min_width": 800
   },
-  "luksor": {
-   "q": "luxor temple egypt"
+  "maske_yan": {
+   "commons": "File:Mask of Tutankhamun in 2025.jpg",
+   "min_width": 800
+  },
+  "maske_3": {
+   "commons": "File:Golden Mask of Tutankhamu00 (5).jpg",
+   "min_width": 800
+  },
+  "maske_4": {
+   "commons": "File:Golden Mask of Tutankhamu00 (32).jpg",
+   "min_width": 800
+  },
+  "highclere": {
+   "commons": "File:Highclere Castle (April 2011).jpg",
+   "min_width": 800
+  },
+  "highclere2": {
+   "commons": "File:Highclere - Highclere Castle - 20200726144123.jpg",
+   "min_width": 800
+  },
+  "vadi_pan": {
+   "commons": "File:Valley of the Kings panorama (450021688).jpg",
+   "min_width": 800
+  },
+  "vadi_eski": {
+   "commons": "File:Theban region, Valley of the Kings, 19th century pictures, F. Bonfils, photo 1 of 8 - Archivio fotografico Museo Egizio, Turin INV05 003.jpg",
+   "min_width": 800
   },
   "vadi": {
-   "q": "valley of the kings egypt"
+   "commons": "File:Thebes, Luxor, Egypt, Panoramic view of the Valley of the Kings.jpg",
+   "min_width": 800
+  },
+  "vadi_kv2": {
+   "commons": "File:Entrance of Ramses IV tomb in the Valley of the Kings (KV2).jpg",
+   "min_width": 800
+  },
+  "kv62_alay": {
+   "commons": "File:Tutankhamun KV62 burial chamber procession.jpg",
+   "min_width": 800
+  },
+  "kv62_lahit": {
+   "commons": "File:Tutankhamun KV62 burial chamber and sarcophagus.jpg",
+   "min_width": 800
+  },
+  "kv62_duvar": {
+   "commons": "File:Replikat der Südwand der Grabkammer Tutanchamuns (KV62).jpg",
+   "min_width": 800
+  },
+  "ay_agiz": {
+   "commons": "File:Ay detail in KV62 - Opening of the Mouth for Tutankhamun.jpeg",
+   "min_width": 800
+  },
+  "taht_arka": {
+   "commons": "File:Respaldo del trono de oro de Tutankamón.jpg",
+   "min_width": 800
+  },
+  "taht_cift": {
+   "commons": "File:Tutankhamun and his wife B. C. 1330.jpg",
+   "min_width": 800
+  },
+  "taht": {
+   "commons": "File:Golden throne (22674627783).jpg",
+   "min_width": 800
+  },
+  "hancer": {
+   "commons": "File:Kairo Museum Eisendolch Tutanchamun 01.jpg",
+   "min_width": 800
+  },
+  "hancer_altin": {
+   "commons": "File:Ancient Gold Sword from Tutankhamon Tomb, Displayed in Cairo Museum.jpg",
+   "min_width": 800
+  },
+  "hancer_sergi": {
+   "commons": "File:2024-12-20 15-29-43 CZ PRG Tutankhamun exhib JHe N9.jpg",
+   "min_width": 800
+  },
+  "tabut_loc": {
+   "commons": "File:Egypt. Cairo. Museum. Tutankhamun's 3rd innermost coffin ; canopic shrine LOC matpc.03836.tif",
+   "min_width": 800
+  },
+  "tabut_altin": {
+   "commons": "File:ETH-BIB-Cairo Tit Ank Amen's Treasures, 2. The innermost coffin of thick gold-Dia 247-F-00820.tif",
+   "min_width": 800
+  },
+  "kanopik": {
+   "commons": "File:Canopic shrine of Tutankhamun, 1333-1323 BCE; Egyptian Museum, Cairo (1).jpg",
+   "min_width": 800
+  },
+  "kanopik2": {
+   "commons": "File:Canopic shrine of Tutankhamun, 1333-1323 BCE; Egyptian Museum, Cairo (2).jpg",
+   "min_width": 800
+  },
+  "anubis_yerinde": {
+   "commons": "File:Vallei der Koningen. Tombe van Toetanchamon Schatkamer Anubis op schrijn, GDE002079.jpg",
+   "min_width": 800
+  },
+  "anubis": {
+   "commons": "File:Anubis on portable shrine.JPG",
+   "min_width": 800
+  },
+  "esya1": {
+   "commons": "File:By ovedc - Egyptian Museum (Cairo) - 212.jpg",
+   "min_width": 800
+  },
+  "esya2": {
+   "commons": "File:By ovedc - Egyptian Museum (Cairo) - 229.jpg",
+   "min_width": 800
+  },
+  "esya3": {
+   "commons": "File:By ovedc - Egyptian Museum (Cairo) - 211.jpg",
+   "min_width": 800
+  },
+  "nefertiti": {
+   "commons": "File:2026-06-20 Germany, Berlin, Neues Museum DSC 1497 DxO.jpg",
+   "min_width": 800
+  },
+  "akhenaton_dev": {
+   "commons": "File:Colossal Statue of Amenhotep IV from Karnak, 1356-1350 BCE (3).jpg",
+   "min_width": 800
+  },
+  "akhenaton": {
+   "commons": "File:Statue of Akhenaten, Egyptian Museum, al-Qāhirah, CG, EGY (46992844015).jpg",
+   "min_width": 800
+  },
+  "aton_pencere": {
+   "commons": "File:Window of Appearances relief at Ay’s Amarna tomb.jpg",
+   "min_width": 800
+  },
+  "aton_aile": {
+   "commons": "File:Relief of the royal family, Akhenaten, Nefertiti and the three daughters, 1352–1336 BC, painted limestone, 25 × 20 cm, Egyptian Museum of Berlin.jpg",
+   "min_width": 800
+  },
+  "talatat": {
+   "commons": "File:Egypt, Karnak, New Kingdom, Dynasty 18, reign of Amenhotep IV, 1353-1337 BC - Talatat- Nefertiti Offers to the Aten - 1959.186 - Cleveland Museum of Art.tif",
+   "min_width": 800
+  },
+  "amarna_plan": {
+   "commons": "File:Plan of the ruins of Tell el-Amarna from Histoire de l'art égyptien (1878) by Émile Prisse d'Avennes. Original from The New York Public Library. Digitally enhanced by rawpixel. (50623605491).jpg",
+   "min_width": 800
+  },
+  "amarna_tahrip": {
+   "commons": "File:Defaced relief of Akhenaten and Nefertiti from Akhenaten’s Royal Tomb.jpg",
+   "min_width": 800
+  },
+  "ankhesenamun": {
+   "commons": "File:Double scene of Ankhesenamun and Tutankhamun.jpg",
+   "min_width": 800
+  },
+  "yag_mabet": {
+   "commons": "File:Ankhesenamun-Tutankhamun-ointment-shrine.jpg",
+   "min_width": 800
+  },
+  "pektoral": {
+   "commons": "File:Golden Nut Pectoral Carter no. 261p1.jpg",
+   "min_width": 800
+  },
+  "karnak_hipostil": {
+   "commons": "File:Luxor, Egypt, Karnak, Great Hypostyle Hall, Columns.jpg",
+   "min_width": 800
+  },
+  "karnak": {
+   "commons": "File:Theban region, Temple Complex of Amon in Karnak, Temple of Amun, photo 10 of 46 - Archivio fotografico Museo Egizio, Turin C01125.jpg",
+   "min_width": 800
+  },
+  "deir_kayalik": {
+   "commons": "File:Cliffs at Deir el Bahri, Egypt MET DT212014.jpg",
+   "min_width": 800
+  },
+  "deir_tapinak": {
+   "commons": "File:Thebes, Luxor, Egypt, Temple of Hatshepsut, Deir el-Bahari.jpg",
+   "min_width": 800
+  },
+  "abydos": {
+   "commons": "File:King List of the Seti I Temple at Abydos (I).jpg",
+   "min_width": 800
+  },
+  "abydos2": {
+   "commons": "File:Abydos King List.jpg",
+   "min_width": 800
+  },
+  "nil_bati": {
+   "commons": "File:Luxor, Egypt, West bank of Nile River.jpg",
+   "min_width": 800
+  },
+  "yelpaze": {
+   "commons": "File:Tutankhamun’s Fan.jpg",
+   "min_width": 800
+  },
+  "sandik_kapak": {
+   "commons": "File:Tapa de un cofre encontrado en la tumba de Tutankhamón.jpg",
+   "min_width": 800
+  },
+  "carnarvon": {
+   "commons": "File:George Herbert, 5th Earl of Carnarvon, reading.jpg",
+   "min_width": 800
+  },
+  "carter_kapi": {
+   "commons": "File:Howard Carter and Arthur Callender in Tutankhamun's tomb.jpg",
+   "min_width": 800
+  },
+  "carter_mabet": {
+   "commons": "File:The Moment Carter Opens the Shrine.jpg",
+   "min_width": 800
+  },
+  "turist_1923": {
+   "commons": "File:Tourists outside Tutankhamun's tomb, February 1923.jpg",
+   "min_width": 800
+  },
+  "kv62_giris": {
+   "commons": "File:KV62, Egypt 01.jpg",
+   "min_width": 800
+  },
+  "kv62_giris2": {
+   "commons": "File:KV62, Egypt 17.jpg",
+   "min_width": 800
+  },
+  "kv62_ic": {
+   "commons": "File:KV62, Egypt 06.jpg",
+   "min_width": 800
+  },
+  "araba": {
+   "commons": "File:Tutankhamun KV62 Chariot (1999).jpg",
+   "min_width": 800
+  },
+  "araba_sandik": {
+   "commons": "File:The Pharaoh Tutankhamun destroying his enemies.jpg",
+   "min_width": 800
+  },
+  "bekci": {
+   "commons": "File:Tutankhamun - Treasures of the Golden Pharaoh (49583475958).jpg",
+   "min_width": 800
+  },
+  "bekci2": {
+   "commons": "File:Tutankhamun - Treasures of the Golden Pharaoh (49584207112).jpg",
+   "min_width": 800
+  },
+  "lahit_altin": {
+   "commons": "File:Tutankhamun's Golden Sarcophagus 03.jpg",
+   "min_width": 800
+  },
+  "lahit_tas": {
+   "commons": "File:Sarcophagus Container of Tutankhamun, Egyptian Museum, al-Qāhirah, CG, EGY (46992821595).jpg",
+   "min_width": 800
+  },
+  "mektup_asur": {
+   "commons": "File:Amarna letter- Royal Letter from Ashur-uballit, the king of Assyria, to the king of Egypt MET DP-211-142.jpg",
+   "min_width": 800
+  },
+  "mektup": {
+   "commons": "File:Amarna letter. Letter from Yapahu (ruler of Gezer) to the Egyptian pharaoh Amenhotep III or son Akhenaten.jpg",
+   "min_width": 800
+  },
+  "hattusa": {
+   "commons": "File:Lion Gate, Hattusa 01.jpg",
+   "min_width": 800
+  },
+  "horemheb": {
+   "commons": "File:Statue of king Horemheb with the god Amun, limestone - Museo Egizio Turin C 768 p01.jpg",
+   "min_width": 800
+  },
+  "ay_altin": {
+   "commons": "File:Ay receiving the Gold of Honor.jpg",
+   "min_width": 800
+  },
+  "ay_kartus": {
+   "commons": "File:Limestone fragment showing 2 cartouches bearing the throne-name (left) and birth-name and the epithet \"god's father Ay the god the ruler of Thebes\" (right) of Ay. From Egypt. 18th Dynasty. Petrie Museum of Egyptian Archaeology.jpg",
+   "min_width": 800
+  }
+ },
+ "thumbnails": [
+  {
+   "sablon": "v2",
+   "arka_plan": "maske_on",
+   "arka_plan_kadraj": "50% 35%",
+   "hale": "transparent",
+   "line1": "Çocuk firavun",
+   "line2": "nasıl öldü?",
+   "vurgu": "#FFC83D"
+  },
+  {
+   "sablon": "v2",
+   "arka_plan": "anubis_yerinde",
+   "arka_plan_kadraj": "50% 45%",
+   "hale": "transparent",
+   "line1": "Firavunun laneti",
+   "line2": "gerçek mi?",
+   "vurgu": "#FF5A3C"
+  },
+  {
+   "sablon": "v2",
+   "arka_plan": "maske_yan",
+   "arka_plan_kadraj": "50% 40%",
+   "hale": "transparent",
+   "line1": "3.000 yıl",
+   "line2": "kimse görmedi",
+   "vurgu": "#FFC83D"
+  }
+ ],
+ "stock": {
+  "col_kum": {
+   "q": "desert sand dunes wind",
+   "id": 8865223
+  },
+  "nil_gunbatimi": {
+   "q": "nile river sunset boat",
+   "id": 36631925
+  },
+  "deir_tapinak": {
+   "q": "luxor temple egypt",
+   "id": 11276525
   },
   "piramit": {
-   "q": "pyramids giza aerial"
-  },
-  "altin": {
-   "q": "gold treasure close up dark"
+   "q": "pyramids giza aerial",
+   "id": 10719349
   },
   "kazi": {
-   "q": "archaeology excavation brush"
+   "q": "archaeology excavation brush",
+   "id": 11169163
   },
   "toz_isik": {
-   "q": "dust particles light beam dark"
+   "q": "dust particles light beam dark",
+   "id": 36637658
   },
   "yildiz": {
-   "q": "night sky stars desert"
+   "q": "night sky stars desert",
+   "id": 12126122
   },
   "hiyeroglif": {
-   "q": "egyptian hieroglyphs wall"
+   "q": "egyptian hieroglyphs wall",
+   "id": 32537461
   },
-  "tunel": {
-   "q": "dark stone tunnel torch"
+  "tavan": {
+   "q": "egyptian hieroglyphs wall",
+   "id": 32537495
   },
-  "eski_kagit": {
-   "q": "old paper writing vintage"
+  "kabartma": {
+   "q": "luxor temple egypt",
+   "id": 32537450
+  },
+  "fener_magara": {
+   "q": "dark stone tunnel torch",
+   "id": 5416362
+  },
+  "daktilo": {
+   "q": "old paper writing vintage",
+   "id": 2752423
   }
  },
  "films": {},
@@ -137,7 +449,7 @@
     "south": 24.9875,
     "north": 30.6125
    },
-   "durationSec": 14,
+   "durationSec": 11.8,
    "title": "Nil Vadisi",
    "subtitle": "Akhenaton'un yeni başkenti, MÖ ~1346",
    "rivers": [
@@ -217,7 +529,7 @@
       ]
      ],
      "name": "Nil",
-     "start": 0.3,
+     "start": 0.25,
      "labelAt": [
       31.45,
       28.6
@@ -242,7 +554,7 @@
        31.45
       ]
      ],
-     "start": 0.6
+     "start": 0.51
     }
    ],
    "cities": [
@@ -252,7 +564,7 @@
       29.85
      ],
      "label": "Memfis",
-     "start": 1.0,
+     "start": 0.84,
      "side": "left"
     },
     {
@@ -261,7 +573,7 @@
       25.7
      ],
      "label": "Teb (Luksor)",
-     "start": 1.8,
+     "start": 1.52,
      "side": "right"
     },
     {
@@ -270,7 +582,7 @@
       27.65
      ],
      "label": "Amarna (Ahetaton)",
-     "start": 4.0,
+     "start": 3.37,
      "major": true,
      "side": "left"
     }
@@ -282,20 +594,20 @@
       27.0
      ],
      "text": "Kızıldeniz",
-     "start": 0.6,
+     "start": 0.51,
      "kind": "sea"
     }
    ],
    "years": [
     {
-     "t": 0.5,
+     "t": 0.42,
      "text": "MÖ ~1346"
     }
    ],
    "note": "Konumlar yaklaşıktır",
    "camera": [
     {
-     "t": 0,
+     "t": 0.0,
      "center": [
       31.8,
       27.8
@@ -303,7 +615,7 @@
      "zoom": 1.0
     },
     {
-     "t": 5.0,
+     "t": 4.21,
      "center": [
       31.4,
       27.9
@@ -320,7 +632,7 @@
     "south": 24.9875,
     "north": 30.6125
    },
-   "durationSec": 14,
+   "durationSec": 9.8,
    "title": "Eski Tanrılara Dönüş",
    "subtitle": "Saray Amarna'yı terk ediyor",
    "rivers": [
@@ -400,7 +712,7 @@
       ]
      ],
      "name": "Nil",
-     "start": 0.3,
+     "start": 0.21,
      "labelAt": [
       31.45,
       28.6
@@ -425,7 +737,7 @@
        31.45
       ]
      ],
-     "start": 0.6
+     "start": 0.42
     }
    ],
    "cities": [
@@ -435,7 +747,7 @@
       27.65
      ],
      "label": "Amarna",
-     "start": 0.8,
+     "start": 0.56,
      "major": true,
      "side": "left"
     },
@@ -445,7 +757,7 @@
       29.85
      ],
      "label": "Memfis",
-     "start": 3.0,
+     "start": 2.11,
      "major": true,
      "side": "left"
     },
@@ -455,7 +767,7 @@
       25.7
      ],
      "label": "Teb (Luksor)",
-     "start": 5.5,
+     "start": 3.86,
      "major": true,
      "side": "right"
     }
@@ -477,8 +789,8 @@
       ]
      ],
      "color": "#d9b44a",
-     "start": 2.0,
-     "duration": 2.5
+     "start": 1.4,
+     "duration": 1.76
     },
     {
      "points": [
@@ -500,21 +812,21 @@
       ]
      ],
      "color": "#d9b44a",
-     "start": 4.5,
-     "duration": 2.5,
+     "start": 3.16,
+     "duration": 1.76,
      "dashed": true
     }
    ],
    "years": [
     {
-     "t": 0.5,
+     "t": 0.35,
      "text": "MÖ ~1332"
     }
    ],
    "note": "Konumlar yaklaşıktır",
    "camera": [
     {
-     "t": 0,
+     "t": 0.0,
      "center": [
       31.8,
       27.8
@@ -531,7 +843,7 @@
     "south": 29.0938,
     "north": 40.9062
    },
-   "durationSec": 15,
+   "durationSec": 11.0,
    "title": "Mısır ve Hitit",
    "subtitle": "Kraliçenin mektubu, MÖ ~1323",
    "regions": [
@@ -580,7 +892,7 @@
        29.6
       ]
      ],
-     "start": 0.4,
+     "start": 0.29,
      "label": [
       30.2,
       30.0
@@ -623,7 +935,7 @@
        38.4
       ]
      ],
-     "start": 1.2,
+     "start": 0.88,
      "label": [
       33.6,
       39.2
@@ -706,7 +1018,7 @@
        31.45
       ]
      ],
-     "start": 0.3
+     "start": 0.22
     },
     {
      "points": [
@@ -727,7 +1039,7 @@
        31.45
       ]
      ],
-     "start": 0.3
+     "start": 0.22
     }
    ],
    "cities": [
@@ -737,7 +1049,7 @@
       29.85
      ],
      "label": "Memfis",
-     "start": 1.8,
+     "start": 1.32,
      "side": "left"
     },
     {
@@ -746,7 +1058,7 @@
       40.02
      ],
      "label": "Hattuşa",
-     "start": 2.4,
+     "start": 1.77,
      "major": true,
      "side": "right"
     },
@@ -756,7 +1068,7 @@
       36.83
      ],
      "label": "Kargamış",
-     "start": 3.0,
+     "start": 2.21,
      "side": "right"
     }
    ],
@@ -785,8 +1097,8 @@
       ]
      ],
      "color": "#d9b44a",
-     "start": 4.0,
-     "duration": 4.0,
+     "start": 2.94,
+     "duration": 2.94,
      "dashed": true
     }
    ],
@@ -797,20 +1109,20 @@
       33.4
      ],
      "text": "Akdeniz",
-     "start": 0.4,
+     "start": 0.29,
      "kind": "sea"
     }
    ],
    "years": [
     {
-     "t": 0.5,
+     "t": 0.37,
      "text": "MÖ ~1323"
     }
    ],
    "note": "Konumlar ve sınırlar yaklaşıktır",
    "camera": [
     {
-     "t": 0,
+     "t": 0.0,
      "center": [
       34.0,
       35.0
@@ -827,7 +1139,7 @@
     "south": 24.4937,
     "north": 27.3062
    },
-   "durationSec": 14,
+   "durationSec": 14.8,
    "title": "Krallar Vadisi",
    "subtitle": "Teb'in karşısında, Nil'in batı yakası",
    "rivers": [
@@ -907,7 +1219,7 @@
       ]
      ],
      "name": "Nil",
-     "start": 0.3,
+     "start": 0.32,
      "labelAt": [
       32.95,
       25.3
@@ -921,7 +1233,7 @@
       25.7
      ],
      "label": "Teb (Luksor)",
-     "start": 0.8,
+     "start": 0.85,
      "side": "right"
     },
     {
@@ -930,21 +1242,21 @@
       25.74
      ],
      "label": "Krallar Vadisi",
-     "start": 2.5,
+     "start": 2.65,
      "major": true,
      "side": "left"
     }
    ],
    "years": [
     {
-     "t": 0.5,
+     "t": 0.53,
      "text": "KV62"
     }
    ],
    "note": "Konumlar yaklaşıktır",
    "camera": [
     {
-     "t": 0,
+     "t": 0.0,
      "center": [
       32.6,
       25.9
@@ -952,7 +1264,7 @@
      "zoom": 1.0
     },
     {
-     "t": 4.0,
+     "t": 4.24,
      "center": [
       32.6,
       25.75
@@ -969,7 +1281,7 @@
     "south": 26.85,
     "north": 40.35
    },
-   "durationSec": 15,
+   "durationSec": 8.0,
    "title": "Krallar Arası Hediyeler",
    "subtitle": "Hançer nerede dövüldü?",
    "regions": [
@@ -1010,7 +1322,7 @@
        38.4
       ]
      ],
-     "start": 0.6,
+     "start": 0.32,
      "label": [
       33.6,
       39.2
@@ -1041,7 +1353,7 @@
        36.2
       ]
      ],
-     "start": 1.2,
+     "start": 0.64,
      "label": [
       40.4,
       36.4
@@ -1092,7 +1404,7 @@
        29.6
       ]
      ],
-     "start": 1.8,
+     "start": 0.96,
      "label": [
       30.2,
       30.0
@@ -1175,7 +1487,7 @@
        31.45
       ]
      ],
-     "start": 0.3
+     "start": 0.16
     },
     {
      "points": [
@@ -1196,7 +1508,7 @@
        31.45
       ]
      ],
-     "start": 0.3
+     "start": 0.16
     }
    ],
    "cities": [
@@ -1206,7 +1518,7 @@
       36.83
      ],
      "label": "Vaşukanni",
-     "start": 2.4,
+     "start": 1.28,
      "side": "right"
     },
     {
@@ -1215,7 +1527,7 @@
       27.65
      ],
      "label": "Amarna",
-     "start": 3.0,
+     "start": 1.6,
      "major": true,
      "side": "left"
     }
@@ -1249,8 +1561,8 @@
       ]
      ],
      "color": "#d9b44a",
-     "start": 4.0,
-     "duration": 4.0,
+     "start": 2.13,
+     "duration": 2.13,
      "dashed": true
     }
    ],
@@ -1261,20 +1573,20 @@
       33.4
      ],
      "text": "Akdeniz",
-     "start": 0.4,
+     "start": 0.21,
      "kind": "sea"
     }
    ],
    "years": [
     {
-     "t": 0.5,
+     "t": 0.27,
      "text": "MÖ 14. yüzyıl"
     }
    ],
    "note": "Konumlar ve sınırlar yaklaşıktır",
    "camera": [
     {
-     "t": 0,
+     "t": 0.0,
      "center": [
       35.5,
       33.6
@@ -1292,7 +1604,24 @@
      "text": "[sakin] Mısır, bin dokuz yüz yirmi iki yılının Kasım ayı. Krallar Vadisi'nde, büyük firavunların mezarlarının arasında, bir İngiliz arkeolog kumların altından çıkan taş bir basamağa bakıyor. Yıllardır aradığı şey bu olabilir mi, henüz bilmiyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "col_kum",
+       "start": 0.0
+      },
+      {
+       "image": "vadi_pan",
+       "move": "left",
+       "label": {
+        "title": "KRALLAR VADİSİ",
+        "subtitle": "LUKSOR · KASIM 1922"
+       }
+      },
+      {
+       "image": "vadi",
+       "move": "in"
+      },
+      {
+       "clip": "klipler/klip1.mp4",
+       "move": "still"
       }
      ]
     },
@@ -1300,7 +1629,16 @@
      "text": "[hayret] Birkaç hafta sonra o basamakların sonundaki kapı açıldığında, karşısına üç bin yıldır kimsenin görmediği bir oda çıkacaktı. Altın kaplı yataklar, savaş arabaları, heykeller, sandıklar. Ve bütün bunların sahibi, tarihin neredeyse hiç tanımadığı genç bir firavundu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kv62_ic",
+       "move": "in"
+      },
+      {
+       "image": "taht",
+       "move": "in"
+      },
+      {
+       "image": "maske_3",
+       "move": "in"
       }
      ]
     },
@@ -1308,7 +1646,16 @@
      "text": "Adı Tutankamon'du. Dokuz yaşlarında tahta çıktı, on dokuz yaşlarında öldü. Ölümünden sonra adı kral listelerinden silindi. [duraksama 0.6] Bugün ise bütün firavunların en ünlüsü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "maske_on",
+       "move": "in",
+       "label": {
+        "title": "TUTANKAMON",
+        "subtitle": "MÖ ~1332–1323"
+       }
+      },
+      {
+       "image": "maske_yan",
+       "move": "out"
       }
      ]
     },
@@ -1316,7 +1663,16 @@
      "text": "Bu yolculukta çocuk kralın kim olduğunu, nasıl öldüğünü, mezarının üç bin yıl boyunca nasıl saklı kaldığını göreceğiz. Göktaşından yapılmış bir hançeri, Hititlere yazılmış gizemli bir mektubu konuşacağız. [duraksama 0.6] Ve o meşhur lanetin arkasındaki gerçeği arayacağız.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "hancer",
+       "move": "left"
+      },
+      {
+       "image": "anubis_yerinde",
+       "move": "in"
+      },
+      {
+       "image": "maske_3",
+       "move": "out"
       }
      ]
     }
@@ -1330,7 +1686,20 @@
      "text": "[sakin] Tutankamon'un hikâyesi, babası olduğu düşünülen bir firavunla başlar. Mısır'ı on yedi yıl yöneten Akhenaton, kendinden önceki bütün firavunların yapmadığı bir şey yaptı. Mısır'ın yüzlerce tanrısını bir kenara bıraktı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "akhenaton_dev",
+       "move": "up",
+       "label": {
+        "title": "AKHENATON",
+        "subtitle": "KARNAK'TAN DEV HEYKEL · KAHİRE · MISIR MÜZESİ"
+       }
+      },
+      {
+       "image": "akhenaton",
+       "move": "in"
+      },
+      {
+       "image": "aton_aile",
+       "move": "in"
       }
      ]
     },
@@ -1338,7 +1707,12 @@
      "text": "[hayret] Akhenaton yalnızca tek bir tanrıya, güneş kursu Aton'a tapılmasını istedi. Teb'deki büyük tanrı Amon'un tapınakları kapandı, rahipleri gücünü kaybetti. Firavun Nil kıyısında, çölün ortasında, sıfırdan yeni bir başkent kurdurdu: bugün Amarna dediğimiz şehir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_nil",
+       "transition": "dissolve"
+      },
+      {
+       "stock": "tavan",
+       "start": 0.0
       }
      ]
     },
@@ -1346,7 +1720,20 @@
      "text": "Bu dönemin sanatı da bambaşkaydı. Firavun, eski kalıpların aksine uzun yüzlü, ince kollu, karnı çıkık biçimde gösterildi. Kraliçe Nefertiti ve kızlarıyla birlikte, günlük hayatın içinde resmedildi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "aton_pencere",
+       "move": "left"
+      },
+      {
+       "image": "nefertiti",
+       "move": "in",
+       "label": {
+        "title": "NEFERTİTİ",
+        "subtitle": "BERLİN · NEUES MUSEUM"
+       }
+      },
+      {
+       "image": "talatat",
+       "move": "in"
       }
      ]
     },
@@ -1354,14 +1741,24 @@
      "text": "[duraksama 0.6] Tutankamon, tahminen milattan önce bin üç yüz kırk iki yıllarında, işte bu şehirde doğdu. Doğduğunda adı Tutankamon değildi. Adı Tutankaton'du; yani \"Aton'un yaşayan sureti\".",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip3.mp4",
+       "move": "still"
+      },
+      {
+       "image": "amarna_plan",
+       "move": "in",
+       "label": {
+        "title": "AMARNA",
+        "subtitle": "ANTİK AHETATON"
+       }
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM I",
-    "date": "MÖ ~1350 · Amarna Dönemi"
+    "date": "MÖ ~1350 · Amarna Dönemi",
+    "image": "aton_aile"
    },
    "music": "tapinak"
   },
@@ -1372,7 +1769,12 @@
      "text": "[sakin] Annesinin kim olduğu uzun süre bilinmedi. İki bin on yılında yayımlanan bir DNA araştırması, babasının büyük olasılıkla Akhenaton, annesinin ise Akhenaton'un kız kardeşi olduğunu gösterdi. Ama annenin adı hâlâ bilinmiyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "aton_aile",
+       "move": "out"
+      },
+      {
+       "stock": "tavan",
+       "start": 0.0
       }
      ]
     },
@@ -1380,7 +1782,12 @@
      "text": "Akhenaton öldükten sonra Mısır'da kısa ve karışık bir dönem yaşandı. Sonunda tahta dokuz yaşlarında bir çocuk çıktı. [hayret] Tutankaton, tahta çıktıktan kısa süre sonra adını değiştirdi. Artık Aton'un değil, eski tanrı Amon'un adını taşıyordu: Tutankamon.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_donus",
+       "transition": "dissolve"
+      },
+      {
+       "stock": "toz_isik",
+       "start": 0.0
       }
      ]
     },
@@ -1388,7 +1795,16 @@
      "text": "Karnak'ta dikilen bir taş yazıt, bu dönüşü anlatır. Yazıta göre tapınaklar yıkılmış, tanrılar Mısır'a sırtını dönmüştü. Genç kral tapınakları yeniden açtı, rahiplere eski haklarını geri verdi. Amarna terk edildi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "karnak_hipostil",
+       "move": "up",
+       "label": {
+        "title": "KARNAK",
+        "subtitle": "LUKSOR · AMON TAPINAĞI"
+       }
+      },
+      {
+       "image": "karnak",
+       "move": "in"
       }
      ]
     },
@@ -1396,14 +1812,28 @@
      "text": "Bu kararları gerçekte bir çocuk vermiyordu elbette. Yanında iki güçlü adam vardı: yaşlı vezir Ay ve ordunun komutanı Horemheb. Tutankamon, Akhenaton'un kızı, yani üvey kız kardeşi Ankhesenamun ile evlendi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "ay_kartus",
+       "move": "in"
+      },
+      {
+       "image": "horemheb",
+       "move": "up",
+       "label": {
+        "title": "HOREMHEB",
+        "subtitle": "TORİNO · MISIR MÜZESİ"
+       }
+      },
+      {
+       "image": "ankhesenamun",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM II",
-    "date": "MÖ ~1332 · Tahta Çıkış"
+    "date": "MÖ ~1332 · Tahta Çıkış",
+    "image": "taht_cift"
    },
    "music": "derin"
   },
@@ -1414,7 +1844,12 @@
      "text": "[sakin] Tutankamon yaklaşık on yıl hüküm sürdü. Bu sürede büyük savaşlar ya da büyük fetihler yaşanmadı. Teb ve Memfis'te tapınaklar onarıldı, Amon'un eski düzeni geri geldi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "karnak",
+       "move": "out"
+      },
+      {
+       "stock": "kabartma",
+       "start": 0.0
       }
      ]
     },
@@ -1422,7 +1857,16 @@
      "text": "Mezarından çıkan boyalı bir sandıkta genç kral, savaş arabasının üstünde düşmanlarını ezerken görülür. Ama bu sahnelerin gerçek bir savaşı mı, yoksa her firavuna yakışan bir zafer resmini mi gösterdiği tartışmalıdır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "araba_sandik",
+       "move": "left",
+       "label": {
+        "title": "BOYALI SANDIK",
+        "subtitle": "KAHİRE · MISIR MÜZESİ"
+       }
+      },
+      {
+       "image": "araba",
+       "move": "in"
       }
      ]
     },
@@ -1430,7 +1874,12 @@
      "text": "[duraksama 0.6] Tutankamon ile Ankhesenamun'un yaşayan bir çocuğu olmadı. Mezarında, küçük tabutlar içinde iki kız bebek mumyası bulundu. Biri yaklaşık beş, diğeri yaklaşık yedi aylıktı; ikisi de doğumdan önce ya da doğumda ölmüştü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yag_mabet",
+       "move": "in"
+      },
+      {
+       "image": "taht_arka",
+       "move": "in"
       }
      ]
     },
@@ -1438,14 +1887,20 @@
      "text": "[ağır] Ve milattan önce bin üç yüz yirmi üç yıllarında, on dokuz yaşlarındaki firavun öldü. Ardında bir varis bırakmamıştı. Mısır'ın en köklü hanedanlarından biri, sonuna yaklaşıyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "nil_gunbatimi",
+       "start": 0.0
+      },
+      {
+       "image": "maske_yan",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM III",
-    "date": "MÖ ~1332–1323 · On Yıl"
+    "date": "MÖ ~1332–1323 · On Yıl",
+    "image": "araba_sandik"
    },
    "music": "huzun"
   },
@@ -1456,7 +1911,12 @@
      "text": "[sakin] Tutankamon nasıl öldü? Bu soru yüz yıldır tartışılıyor. Bin dokuz yüz altmış sekiz yılında çekilen röntgenlerde, kafatasının içinde kemik parçaları görüldü. Bir süre, genç kralın başına darbe alarak öldürüldüğü düşünüldü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "maske_4",
+       "move": "in"
+      },
+      {
+       "stock": "toz_isik",
+       "start": 0.0
       }
      ]
     },
@@ -1464,7 +1924,16 @@
      "text": "[hayret] Ama iki bin beş yılında yapılan bilgisayarlı tomografi, bu parçaların büyük olasılıkla ölümden sonra, mumyalama sırasında ya da Carter'ın ekibi mumyayı çıkarırken kırıldığını gösterdi. Cinayet teorisi zayıfladı. Bunun yerine sol bacakta, ölümünden kısa süre önce olmuş olabilecek bir kırık dikkat çekti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kv62_lahit",
+       "move": "in"
+      },
+      {
+       "image": "carter_kapi",
+       "move": "in"
+      },
+      {
+       "image": "tabut_altin",
+       "move": "in"
       }
      ]
     },
@@ -1472,7 +1941,16 @@
      "text": "İki bin on yılındaki DNA çalışması başka ipuçları da buldu. Mumyada sıtma parazitinin izleri vardı. Sol ayağında doğuştan bir bozukluk ve kemik dokusunda hasar görüldü. Mezarından yüz otuz kadar baston çıkması, bazı araştırmacılara göre bununla ilgili olabilir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bekci",
+       "move": "up"
+      },
+      {
+       "image": "esya1",
+       "move": "in"
+      },
+      {
+       "image": "esya2",
+       "move": "left"
       }
      ]
     },
@@ -1480,14 +1958,20 @@
      "text": "[duraksama 0.6] Bacak kırığı, sıtma ve zayıf bir beden. Kimi araştırmacılar bir araba kazası düşünüyor, kimileri hastalık. Bugün kesin olan tek şey şu: Tutankamon'un neden öldüğünü hâlâ tam olarak bilmiyoruz.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "araba",
+       "move": "out"
+      },
+      {
+       "image": "maske_on",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM IV",
-    "date": "1968–2010 · Mumya İncelemeleri"
+    "date": "1968–2010 · Mumya İncelemeleri",
+    "image": "maske_4"
    },
    "music": "karanlik"
   },
@@ -1498,7 +1982,16 @@
      "text": "[sakin] Tutankamon'un ölümünden sonra, Hitit arşivlerinde çok tuhaf bir olay anlatılır. Mısır'dan, Hitit kralı Şuppiluliuma'ya bir mektup gelir. Mektubu yazan, Hititlerin \"Dahamunzu\" dediği, yani \"kralın karısı\" olan bir Mısır kraliçesidir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_hitit",
+       "transition": "dissolve"
+      },
+      {
+       "image": "hattusa",
+       "move": "in",
+       "label": {
+        "title": "HATTUŞA",
+        "subtitle": "HİTİT BAŞKENTİ · ÇORUM"
+       }
       }
      ]
     },
@@ -1506,7 +1999,20 @@
      "text": "[hayret] Kraliçe şöyle yazar: \"Kocam öldü. Bir oğlum yok. Senin çok oğlun olduğunu söylüyorlar. Bana oğullarından birini ver, kocam olsun. Kendi hizmetkârlarımdan biriyle asla evlenmem.\" Bir Mısır kraliçesinin yabancı bir prense evlilik teklif etmesi, duyulmamış bir şeydi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "mektup_asur",
+       "move": "in",
+       "label": {
+        "title": "AMARNA MEKTUBU",
+        "subtitle": "KRALLAR ARASI YAZIŞMA · MÖ 14. YY"
+       }
+      },
+      {
+       "image": "mektup",
+       "move": "out"
+      },
+      {
+       "image": "yag_mabet",
+       "move": "in"
       }
      ]
     },
@@ -1514,7 +2020,16 @@
      "text": "Şuppiluliuma önce inanmadı, Mısır'a bir elçi gönderip doğruluğunu araştırttı. Sonra oğlu Zannanza'yı yola çıkardı. Ama Hitit prensi Mısır'a hiç varamadı; yolda öldürüldü. Kimin öldürttüğü bilinmiyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip8.mp4",
+       "move": "still"
+      },
+      {
+       "image": "hattusa",
+       "move": "out"
+      },
+      {
+       "image": "mektup",
+       "move": "in"
       }
      ]
     },
@@ -1522,14 +2037,24 @@
      "text": "[duraksama 0.6] Mektubu yazan kraliçe kimdi? Birçok tarihçiye göre bu, Tutankamon'un dul eşi Ankhesenamun'du. Ama bazı araştırmacılar mektubu Akhenaton'un eşi Nefertiti'ye ya da kızı Meritaton'a bağlıyor. Hititler bölümünde anlattığımız bu olay, bugün de tartışmalı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "ankhesenamun",
+       "move": "in"
+      },
+      {
+       "image": "nefertiti",
+       "move": "out"
+      },
+      {
+       "image": "aton_pencere",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM V",
-    "date": "MÖ ~1323 · Dahamunzu"
+    "date": "MÖ ~1323 · Dahamunzu",
+    "image": "hattusa"
    },
    "music": "agir"
   },
@@ -1540,7 +2065,8 @@
      "text": "[sakin] Tutankamon'un mezarı, Krallar Vadisi'nde KV altmış iki diye bilinir. Bir firavun için şaşırtıcı derecede küçüktür. Dört küçük odadan oluşur ve yalnızca gömü odasının duvarları resimlidir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_vadi",
+       "transition": "dissolve"
       }
      ]
     },
@@ -1548,7 +2074,28 @@
      "text": "[hayret] Birçok araştırmacıya göre bu mezar aslında bir firavun için değil, soylu biri için kazılmıştı. Genç kral beklenmedik biçimde ölünce, hazır olan en uygun mezara gömüldü. Duvar resimlerinde ise yaşlı vezir Ay, Tutankamon'un mumyası için \"ağız açma\" törenini yaparken görülür. Bu tören, tahtın varisinin göreviydi. Ay, Tutankamon'dan sonra firavun oldu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kv62_giris",
+       "move": "in",
+       "label": {
+        "title": "KV62",
+        "subtitle": "KRALLAR VADİSİ · LUKSOR"
+       }
+      },
+      {
+       "image": "kv62_ic",
+       "move": "in"
+      },
+      {
+       "image": "kv62_alay",
+       "move": "left"
+      },
+      {
+       "image": "ay_agiz",
+       "move": "in"
+      },
+      {
+       "image": "vadi_kv2",
+       "move": "in"
       }
      ]
     },
@@ -1556,7 +2103,16 @@
      "text": "Gömü odasının duvarlarında küçük kahverengi lekeler vardır. Araştırmacılar bunların, boya tam kurumadan mezar kapatıldığı için oluşan mikrop izleri olduğunu düşünüyor. Yani mezar aceleyle kapatıldı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip5.mp4",
+       "move": "still"
+      },
+      {
+       "image": "kv62_duvar",
+       "move": "in"
+      },
+      {
+       "image": "kv62_alay",
+       "move": "right"
       }
      ]
     },
@@ -1564,14 +2120,28 @@
      "text": "[duraksama 0.6] Ama mezar ilk soygununu çok geçmeden yaşadı. Gömüden kısa süre sonra, en az iki kez hırsızlar içeri girdi. Mezar görevlileri dağınıklığı toparladı ve kapıyı yeniden mühürledi. Bu mühür izleri, bin dokuz yüz yirmi iki yılında hâlâ yerindeydi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip6.mp4",
+       "move": "still"
+      },
+      {
+       "image": "esya3",
+       "move": "in"
+      },
+      {
+       "stock": "fener_magara",
+       "start": 10.0
+      },
+      {
+       "image": "kv62_lahit",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VI",
-    "date": "KV62 · Krallar Vadisi"
+    "date": "KV62 · Krallar Vadisi",
+    "image": "kv62_alay"
    },
    "music": "karanlik"
   },
@@ -1582,7 +2152,12 @@
      "text": "[sakin] Ay yalnızca dört yıl kadar hüküm sürdü. Ondan sonra tahta, Tutankamon'un ordu komutanı Horemheb geçti. Horemheb, Amarna döneminin bütün izlerini silmeye karar verdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "ay_altin",
+       "move": "in"
+      },
+      {
+       "image": "horemheb",
+       "move": "in"
       }
      ]
     },
@@ -1590,7 +2165,24 @@
      "text": "[hayret] Akhenaton'un adı yazıtlardan kazındı, Amarna'daki yapılar sökülüp taşları başka binalarda kullanıldı. Tutankamon'un yaptırdığı yazıtların bir kısmına da Horemheb kendi adını yazdırdı. Sonraki firavunların yaptırdığı kral listelerinde, Akhenaton'dan Ay'a kadar bütün krallar atlandı. Sanki hiç yaşamamışlardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "amarna_tahrip",
+       "move": "in"
+      },
+      {
+       "image": "talatat",
+       "move": "left"
+      },
+      {
+       "image": "abydos2",
+       "move": "in",
+       "label": {
+        "title": "ABİDOS KRAL LİSTESİ",
+        "subtitle": "I. SETİ TAPINAĞI"
+       }
+      },
+      {
+       "image": "akhenaton",
+       "move": "out"
       }
      ]
     },
@@ -1598,7 +2190,12 @@
      "text": "Tutankamon'un ölümünden yaklaşık iki yüz yıl sonra, hemen üst tarafta Altıncı Ramses için yeni bir mezar kazıldı. İşçilerin attığı taş ve molozlar, işçi kulübeleriyle birlikte, Tutankamon'un mezarının girişini tamamen örttü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "vadi",
+       "move": "left"
+      },
+      {
+       "image": "vadi_kv2",
+       "move": "in"
       }
      ]
     },
@@ -1606,7 +2203,12 @@
      "text": "[ağır] Adı unutulmuş, mezarının girişi molozla örtülmüştü. Diğer firavunların mezarları yüzyıllar içinde birer birer soyuldu. [duraksama 0.6] Ama kimsenin hatırlamadığı küçük bir kralın mezarını, kimse aramadı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "col_kum",
+       "start": 6.0
+      },
+      {
+       "image": "vadi_eski",
+       "move": "in"
       }
      ]
     },
@@ -1614,14 +2216,32 @@
      "text": "[sakin] Antik Mısır bölümünde anlattığımız gibi, büyük firavunların mezarları daha antik çağda soyulmuştu. Rahipler kurtarabildikleri mumyaları gizli bir mağaraya taşıdı; Büyük Ramses de onların arasındaydı. Ama mezar eşyalarının neredeyse tamamı kaybolmuştu. Krallar Vadisi'nde soyulmamış bir firavun mezarı bulmak, arkeologlar için bir hayaldi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "deir_kayalik",
+       "move": "left",
+       "label": {
+        "title": "DEYR EL-BAHRİ",
+        "subtitle": "LUKSOR · 1881"
+       }
+      },
+      {
+       "stock": "col_kum",
+       "start": 0.0
+      },
+      {
+       "image": "deir_tapinak",
+       "move": "in"
+      },
+      {
+       "image": "vadi_eski",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VII",
-    "date": "MÖ ~1300 · Unutuluş"
+    "date": "MÖ ~1300 · Unutuluş",
+    "image": "amarna_tahrip"
    },
    "music": "huzun"
   },
@@ -1632,7 +2252,12 @@
      "text": "[sakin] Yirminci yüzyılın başında, birçok arkeolog Krallar Vadisi'nde bulunacak bir şey kalmadığını düşünüyordu. Ama Howard Carter adında bir İngiliz, adı az bilinen Tutankamon'un mezarının henüz bulunmadığına inanıyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip7.mp4",
+       "move": "still"
+      },
+      {
+       "image": "vadi_eski",
+       "move": "out"
       }
      ]
     },
@@ -1640,7 +2265,20 @@
      "text": "Carter, Mısır'a on yedi yaşında, bin sekiz yüz doksan bir yılında, mezar duvarlarındaki resimleri kopyalayan bir ressam olarak gelmişti. Üniversite eğitimi yoktu. Kazı yaparak, yıllar içinde arkeolojiyi sahada öğrendi. [duraksama 0.6] Vadide bulunan küçük eşyalarda Tutankamon'un adını görmüştü ve mezarın hâlâ bir yerde olduğuna inanıyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "abydos",
+       "move": "in"
+      },
+      {
+       "image": "kv62_duvar",
+       "move": "left"
+      },
+      {
+       "stock": "hiyeroglif",
+       "start": 0.0
+      },
+      {
+       "image": "vadi_eski",
+       "move": "in"
       }
      ]
     },
@@ -1648,7 +2286,24 @@
      "text": "Carter'ın arkasında zengin bir İngiliz soylu vardı: Lord Carnarvon. Carnarvon kazıları yıllarca finanse etti. Ancak yıllar geçtikçe sonuç çıkmadı ve masraflar arttı. [duraksama 0.6] Bin dokuz yüz yirmi iki yılında Carnarvon, bunun son kazı sezonu olacağını söyledi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "carnarvon",
+       "move": "in",
+       "label": {
+        "title": "LORD CARNARVON",
+        "subtitle": "1866–1923"
+       }
+      },
+      {
+       "image": "highclere",
+       "move": "left",
+       "label": {
+        "title": "HIGHCLERE ŞATOSU",
+        "subtitle": "İNGİLTERE"
+       }
+      },
+      {
+       "image": "highclere2",
+       "move": "in"
       }
      ]
     },
@@ -1656,7 +2311,20 @@
      "text": "[hayret] Dört Kasım bin dokuz yüz yirmi iki. Kazının daha ilk günlerinde, Altıncı Ramses'in mezarının hemen altında, kayaya oyulmuş bir basamak bulundu. Ekip kazmaya devam etti; on altı basamak indiler ve mühürlü bir kapıyla karşılaştılar.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "kazi",
+       "start": 0.0
+      },
+      {
+       "image": "kv62_giris2",
+       "move": "in",
+       "label": {
+        "title": "4 KASIM 1922",
+        "subtitle": "KRALLAR VADİSİ"
+       }
+      },
+      {
+       "image": "vadi",
+       "move": "right"
       }
      ]
     },
@@ -1664,14 +2332,24 @@
      "text": "Carter kapıyı açmadı. Basamakları yeniden toprakla örttü ve İngiltere'deki Carnarvon'a bir telgraf çekti: \"Vadide sonunda harika bir keşif yaptık. Mühürleri sağlam muhteşem bir mezar. Gelişinize kadar kapattım.\" Carnarvon hemen yola çıktı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "daktilo",
+       "start": 0.0
+      },
+      {
+       "image": "carnarvon",
+       "move": "out"
+      },
+      {
+       "image": "turist_1923",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VIII",
-    "date": "1907–1922 · Arayış"
+    "date": "1907–1922 · Arayış",
+    "image": "vadi_eski"
    },
    "music": "gizem"
   },
@@ -1682,7 +2360,16 @@
      "text": "[sakin] Yirmi altı Kasım'da ekip ikinci kapıya ulaştı. Carter, kapının üst köşesinde küçük bir delik açtı ve elindeki mumu içeri uzattı. İçeriden gelen sıcak hava, mumun alevini titretti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip2.mp4",
+       "move": "still"
+      },
+      {
+       "image": "carter_kapi",
+       "move": "in",
+       "label": {
+        "title": "HOWARD CARTER",
+        "subtitle": "KV62 · 1923"
+       }
       }
      ]
     },
@@ -1690,7 +2377,16 @@
      "text": "[hayret] Gözleri karanlığa alıştıkça, Carter odada altının parıltısını görmeye başladı. Arkasındaki Carnarvon sabırsızca sordu: \"Bir şey görebiliyor musun?\" Carter'ın cevabı tarihe geçti: \"Evet. Harika şeyler.\" Kaynaklara göre tam kelimeler biraz farklıydı, ama anlam aynıydı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "esya1",
+       "move": "left"
+      },
+      {
+       "image": "bekci2",
+       "move": "in"
+      },
+      {
+       "image": "carter_mabet",
+       "move": "in"
       }
      ]
     },
@@ -1698,7 +2394,16 @@
      "text": "Mezarda dört oda vardı: ön oda, yan oda, gömü odası ve hazine odası. İçinden beş binden fazla eser çıktı. Altın kaplı savaş arabaları, tahtlar, yataklar, silahlar, giysiler, yiyecek kapları ve yüzlerce küçük heykel.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "esya2",
+       "move": "in"
+      },
+      {
+       "image": "araba",
+       "move": "left"
+      },
+      {
+       "image": "yelpaze",
+       "move": "in"
       }
      ]
     },
@@ -1706,7 +2411,20 @@
      "text": "[hayret] Bu eserlerin en güzellerinden biri altın kaplı tahttır. Sırtında genç kraliçe Ankhesenamun, tahtta oturan kocasının omzuna yağ sürerken görülür. Üstlerinde Aton'un ışınları vardır. Yani bu taht, kral adını değiştirmeden önce, Amarna günlerinde yapılmıştı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "taht_arka",
+       "move": "in",
+       "label": {
+        "title": "ALTIN TAHT",
+        "subtitle": "KAHİRE · MISIR MÜZESİ"
+       }
+      },
+      {
+       "image": "taht_cift",
+       "move": "in"
+      },
+      {
+       "image": "taht",
+       "move": "out"
       }
      ]
     },
@@ -1714,7 +2432,24 @@
      "text": "Hazine odasının kapısında, sırtında örtüsüyle yatan siyah bir çakal heykeli bekliyordu: ölüler tanrısı Anubis. Arkasında, kralın iç organlarının saklandığı altın kaplı bir sandık duruyordu. Sandığın dört yanında, kollarını açmış dört tanrıça onu koruyordu. Mezarda şarap kavanozları bile vardı; üstlerinde bağın adı ve hasat yılı yazılıydı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "anubis_yerinde",
+       "move": "in",
+       "label": {
+        "title": "ANUBİS",
+        "subtitle": "HAZİNE ODASI · 1926"
+       }
+      },
+      {
+       "image": "anubis",
+       "move": "up"
+      },
+      {
+       "image": "kanopik",
+       "move": "in"
+      },
+      {
+       "image": "kanopik2",
+       "move": "in"
       }
      ]
     },
@@ -1722,14 +2457,20 @@
      "text": "[duraksama 0.6] Carter acele etmedi. Her eşya fotoğraflandı, çizildi, numaralandı ve tek tek korumaya alındı. Bütün eserlerin mezardan çıkarılıp kaydedilmesi, tam on yıl sürdü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "turist_1923",
+       "move": "out"
+      },
+      {
+       "stock": "hiyeroglif",
+       "start": 0.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM IX",
-    "date": "26 Kasım 1922 · Ön Oda"
+    "date": "26 Kasım 1922 · Ön Oda",
+    "image": "esya1"
    },
    "music": "derin"
   },
@@ -1740,7 +2481,20 @@
      "text": "[sakin] Gömü odası Şubat bin dokuz yüz yirmi üç'te açıldı. Odayı neredeyse tamamen dolduran, altın kaplı dev bir tapınak kutusuydu. İçinde, birbirinin içine yerleştirilmiş dört tapınak kutusu vardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "carter_mabet",
+       "move": "in",
+       "label": {
+        "title": "GÖMÜ ODASI",
+        "subtitle": "ŞUBAT 1923"
+       }
+      },
+      {
+       "image": "kv62_lahit",
+       "move": "in"
+      },
+      {
+       "stock": "toz_isik",
+       "start": 2.0
       }
      ]
     },
@@ -1748,7 +2502,16 @@
      "text": "[hayret] En içteki kutunun içinde taş bir lahit, lahdin içinde ise birbirinin içine geçmiş üç tabut vardı. Dıştaki iki tabut altın kaplı ahşaptı. En içteki tabut ise tamamen altından yapılmıştı ve yaklaşık yüz on kilo ağırlığındaydı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "lahit_tas",
+       "move": "up"
+      },
+      {
+       "image": "tabut_loc",
+       "move": "in"
+      },
+      {
+       "stock": "tavan",
+       "start": 8.0
       }
      ]
     },
@@ -1756,7 +2519,16 @@
      "text": "Ekim bin dokuz yüz yirmi beş'te, son tabutun kapağı açıldığında, genç kralın yüzünü örten maske ortaya çıktı. Yaklaşık on kilo altından yapılmış maskenin gözlerinde kuvars ve obsidyen, kaşlarında lacivert taş vardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tabut_altin",
+       "move": "in"
+      },
+      {
+       "image": "maske_on",
+       "move": "in",
+       "label": {
+        "title": "ALTIN MASKE",
+        "subtitle": "~10 KG ALTIN · KAHİRE · MISIR MÜZESİ"
+       }
       }
      ]
     },
@@ -1764,7 +2536,12 @@
      "text": "[duraksama 0.6] Bu maske bugün Mısır'ın, belki de bütün antik dünyanın en tanınan eseri. Ama onu takan genç kral, öldüğü gün bu kadar ünlü olacağını hayal bile edemezdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "maske_3",
+       "move": "out"
+      },
+      {
+       "image": "maske_yan",
+       "move": "in"
       }
      ]
     },
@@ -1772,7 +2549,16 @@
      "text": "[ağır] Mumyanın kendisi ise iyi korunamamıştı. Mumyalama sırasında dökülen reçineler kurumuş, mumyayı tabuta ve maskeye yapıştırmıştı. Carter'ın ekibi maskeyi ve mücevherleri çıkarabilmek için mumyayı parçalara ayırmak zorunda kaldı. Bugün bu yöntem, büyük bir hata olarak görülüyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "toz_isik",
+       "start": 0.0
+      },
+      {
+       "image": "kv62_lahit",
+       "move": "out"
+      },
+      {
+       "image": "lahit_altin",
+       "move": "in"
       }
      ]
     },
@@ -1780,14 +2566,32 @@
      "text": "Maskenin başı da yüz yıl sonra bir kaza yaşadı. İki bin on dört yılında, müzede bir temizlik sırasında maskenin örgülü sakalı yerinden çıktı ve aceleyle yapıştırıcıyla geri takıldı. Bir yıl sonra uzmanlar yapıştırıcıyı dikkatle temizledi ve sakalı, eski Mısırlıların kullandığı gibi arı mumuyla yeniden yerine yerleştirdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "maske_4",
+       "move": "up"
+      },
+      {
+       "image": "maske_on",
+       "move": "out"
+      },
+      {
+       "image": "maske_3",
+       "move": "in"
+      },
+      {
+       "stock": "tavan",
+       "start": 0.0
+      },
+      {
+       "image": "maske_yan",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM X",
-    "date": "1923–1925 · Gömü Odası"
+    "date": "1923–1925 · Gömü Odası",
+    "image": "maske_on"
    },
    "music": "tapinak"
   },
@@ -1798,7 +2602,16 @@
      "text": "[sakin] Gömü odası açıldıktan sadece birkaç hafta sonra, Nisan bin dokuz yüz yirmi üç'te, Lord Carnarvon Kahire'de öldü. Yüzündeki bir sivrisinek ısırığını tıraş olurken kesmiş, yara mikrop kapmıştı. Kan zehirlenmesi ve zatürre onu kısa sürede öldürdü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "carnarvon",
+       "move": "out"
+      },
+      {
+       "stock": "nil_gunbatimi",
+       "start": 0.0
+      },
+      {
+       "image": "highclere",
+       "move": "in"
       }
      ]
     },
@@ -1806,7 +2619,20 @@
      "text": "[hayret] Gazeteler bu ölümü \"firavunun laneti\" diye manşete taşıdı. Mezarın kapısında, içeri girenleri ölümle tehdit eden bir yazı olduğu iddia edildi. Oysa mezarda böyle bir lanet yazısı hiç bulunmadı. Hikâye büyük ölçüde gazetelerin ve popüler yazarların ürünüydü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "fener_magara",
+       "start": 0.0
+      },
+      {
+       "image": "anubis_yerinde",
+       "move": "out"
+      },
+      {
+       "image": "maske_4",
+       "move": "in"
+      },
+      {
+       "stock": "toz_isik",
+       "start": 6.0
       }
      ]
     },
@@ -1814,7 +2640,12 @@
      "text": "Peki mezara girenlere ne oldu? Mezarı bulan ve on yıl boyunca içinde çalışan Howard Carter, keşiften on yedi yıl sonra, bin dokuz yüz otuz dokuz yılında, altmış dört yaşında öldü. Lanet onu hiç bulmamıştı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "carter_kapi",
+       "move": "out"
+      },
+      {
+       "image": "carter_mabet",
+       "move": "in"
       }
      ]
     },
@@ -1822,7 +2653,16 @@
      "text": "Keşfin bir de siyasi tarafı vardı. O yıllarda kazı yapanlara bulunan eserlerin bir kısmı verilebiliyordu. Ama Mısır hükümeti, bu mezarın bütün eserlerinin Mısır'da kalacağına karar verdi. Bugün Tutankamon'un hazinesi, büyük ölçüde bütün hâlinde Mısır'da duruyorsa, bunun nedeni bu karardır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "esya3",
+       "move": "in"
+      },
+      {
+       "image": "pektoral",
+       "move": "in"
+      },
+      {
+       "image": "yelpaze",
+       "move": "out"
       }
      ]
     },
@@ -1830,14 +2670,24 @@
      "text": "[duraksama 0.6] İki bin iki yılında yayımlanan bir araştırma, mezar açılırken orada bulunan kişilerin yaşam sürelerini inceledi. Sonuç açıktı: Bu kişiler, aynı dönemde Mısır'da bulunup mezara girmeyen diğer yabancılardan daha kısa yaşamamıştı. Lanet yoktu; ama efsane yaşamaya devam etti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "turist_1923",
+       "move": "in"
+      },
+      {
+       "stock": "tavan",
+       "start": 3.0
+      },
+      {
+       "image": "maske_yan",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM XI",
-    "date": "1923 · Efsane ve Gerçek"
+    "date": "1923 · Efsane ve Gerçek",
+    "image": "anubis_yerinde"
    },
    "music": "karanlik"
   },
@@ -1848,7 +2698,16 @@
      "text": "[sakin] Mezardan çıkan eserlerin en şaşırtıcılarından biri, mumyanın sargıları arasında bulunan bir hançerdir. Kını altındandır, ama bıçağı demirdir. O dönemde Mısır'da demir işlemek neredeyse bilinmiyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "hancer_altin",
+       "move": "up",
+       "label": {
+        "title": "ALTIN KINLI HANÇER",
+        "subtitle": "KAHİRE · MISIR MÜZESİ"
+       }
+      },
+      {
+       "image": "hancer",
+       "move": "left"
       }
      ]
     },
@@ -1856,7 +2715,16 @@
      "text": "[hayret] İki bin on altı yılında yapılan bir analiz, bıçaktaki demirin yüksek oranda nikel içerdiğini gösterdi. Bu, demirin yeryüzünden değil, gökten düşen bir göktaşından geldiği anlamına geliyordu. Tutankamon'un hançeri, kelimenin tam anlamıyla gökten gelen bir metalden yapılmıştı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip4.mp4",
+       "move": "still"
+      },
+      {
+       "stock": "yildiz",
+       "start": 0.0
+      },
+      {
+       "image": "hancer",
+       "move": "in"
       }
      ]
     },
@@ -1864,7 +2732,16 @@
      "text": "İki bin yirmi iki yılındaki başka bir araştırma, hançerin Mısır'da değil, büyük olasılıkla Anadolu'da ya da Mitanni ülkesinde dövüldüğünü öne sürdü. Amarna'da bulunan bir mektupta Mitanni kralı Tuşratta, Tutankamon'un dedesi Üçüncü Amenhotep'e demir bıçaklı bir hançer hediye ettiğini yazar.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_hancer",
+       "transition": "dissolve"
+      },
+      {
+       "image": "mektup_asur",
+       "move": "in"
+      },
+      {
+       "image": "hancer_sergi",
+       "move": "in"
       }
      ]
     },
@@ -1872,14 +2749,20 @@
      "text": "[duraksama 0.6] Yani genç kralın sargıları arasındaki hançer, belki de Anadolu ile Mısır arasındaki krallar diplomasisinin bir hediyesiydi. Üç bin yıl sonra hâlâ paslanmamış bir hediye.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "hattusa",
+       "move": "in"
+      },
+      {
+       "image": "hancer_altin",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM XII",
-    "date": "2016 · Gökten Gelen Demir"
+    "date": "2016 · Gökten Gelen Demir",
+    "image": "hancer_altin"
    },
    "music": "gizem"
   },
@@ -1890,7 +2773,16 @@
      "text": "[sakin] Tutankamon'un mumyası bugün hâlâ Krallar Vadisi'nde, kendi mezarında, cam bir vitrinin içinde yatıyor. Hazineleri ise Gize'deki Büyük Mısır Müzesi'nde. Yüz yıl sonra ilk kez, mezardan çıkan eserlerin neredeyse tamamı bir arada sergileniyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kv62_alay",
+       "move": "in"
+      },
+      {
+       "stock": "piramit",
+       "start": 10.0
+      },
+      {
+       "image": "maske_on",
+       "move": "in"
       }
      ]
     },
@@ -1898,7 +2790,16 @@
      "text": "[ağır] Tutankamon büyük bir fatih değildi. Uzun yaşamadı, büyük tapınaklar dikemedi. Ondan sonra gelenler adını silmeye çalıştı. [duraksama 0.8] Ama belki de onu bu kadar ünlü yapan şey tam olarak buydu. Unutulduğu için mezarı korundu. Korunduğu için bugün onu herkes tanıyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "maske_yan",
+       "move": "in"
+      },
+      {
+       "stock": "nil_gunbatimi",
+       "start": 0.0
+      },
+      {
+       "image": "vadi_pan",
+       "move": "right"
       }
      ]
     },
@@ -1906,7 +2807,12 @@
      "text": "Antik Mısır'ın üç bin yıllık tam hikâyesini merak ediyorsanız, bölümünü kanalımızda bulabilirsiniz. Tarih Dosyaları'nın bir sonraki bölümünde görüşmek üzere. Kanalımıza abone olmayı unutmayın.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "piramit",
+       "start": 40.0
+      },
+      {
+       "image": "maske_3",
+       "move": "out"
       }
      ]
     }
