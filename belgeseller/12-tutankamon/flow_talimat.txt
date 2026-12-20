@@ -1,0 +1,45 @@
+PROJECT: Tutankhamun history documentary - 8 short video clips (b-roll)
+
+GENERAL RULES FOR EVERY CLIP (apply to all 8):
+- Format: horizontal 16:9 landscape, 1080p if possible, 8-10 seconds each.
+- Style: photorealistic historical documentary reconstruction, cinematic lighting, slow smooth camera movement.
+- NO text, NO captions, NO titles, NO dates, NO logos, NO watermarks on screen.
+- NO recognizable faces: people appear only from behind, as silhouettes, as hands, or very far away. Do not depict real historical persons' faces.
+- NO modern objects (no watches, glasses, plastic, concrete, power lines, vehicles, airplanes), NO flags, NO religious symbols.
+- NO blood, NO corpses, NO mummy faces, nothing gruesome.
+- NO dialogue, NO speech, NO narration, NO music. Only natural ambient sound (wind, sand, fire crackle, footsteps).
+- Keep anatomy correct (hands, fingers). Hieroglyphs may be decorative but must not look like readable modern letters.
+- Name the output files exactly: klip1.mp4, klip2.mp4, ... klip8.mp4 (one file per clip).
+- Priority order: clips 1-4 are the most important; make them first.
+
+------------------------------------------------------------
+CLIP 1 (file: klip1.mp4) - The first stone step under the sand - PRIORITY
+Extreme close-up, early morning in a rocky desert valley in Egypt, November 1922: a gloved hand and a soft brush slowly sweep away loose sand and limestone chips, revealing the sharp edge of an ancient stone step cut into the bedrock; dust drifts in warm low sunlight. The camera slowly pulls back to show a second step appearing below, leading down into darkness. Only hands and tools visible, no faces. Shallow depth of field.
+
+------------------------------------------------------------
+CLIP 2 (file: klip2.mp4) - Candlelight reveals gold - PRIORITY
+Point-of-view shot inside a pitch-black ancient Egyptian tomb chamber, 1922: a single candle flame is pushed through a small hole in a plastered stone doorway; the flame flickers in the escaping hot air. As the eyes adjust, golden shapes slowly emerge from the darkness: gilded couches with animal heads, a golden throne, stacked painted chests, statues and alabaster vases, all glinting in the candlelight, fine dust floating in the air. Slow push-in camera. Only the hand holding the candle is visible. Moody, high contrast, warm gold tones.
+
+------------------------------------------------------------
+CLIP 3 (file: klip3.mp4) - Amarna, the city of the sun, at sunrise - PRIORITY
+Slow cinematic aerial drone shot at sunrise over an ancient Egyptian city around 1345 BC, built on a wide desert plain beside the Nile river: whitewashed mud-brick houses, a large open-air temple with rows of stone offering tables and no roof, open to the sun, palm groves and green fields along the river, tall pale cliffs in the background. The rising sun's rays sweep across the temple courtyard. Tiny distant people walking, no close-ups. Golden morning haze.
+
+------------------------------------------------------------
+CLIP 4 (file: klip4.mp4) - A meteor falls from the sky - PRIORITY
+Night sky over an ancient desert full of stars; a bright meteor streaks across the sky leaving a glowing orange trail, breaks into fragments and falls behind distant dunes with a soft flash of light on the horizon. Slow camera tilt down from the sky to the desert. Deep blue night tones. No people.
+
+------------------------------------------------------------
+CLIP 5 (file: klip5.mp4) - The tomb is sealed in a hurry
+Inside a narrow ancient Egyptian rock-cut tomb corridor lit by oil lamps, around 1323 BC: workers seen only from behind and in silhouette hurriedly plaster a stone-blocked doorway with wet white plaster and press round clay seals into it; a freshly painted yellow wall with figures in the background, the paint still glossy. Smoke from oil lamps, dust in the air, urgent movements. Warm low light.
+
+------------------------------------------------------------
+CLIP 6 (file: klip6.mp4) - Tomb robbers by torchlight
+Dark ancient Egyptian tomb chamber at night: two thieves in simple linen clothes, seen only as silhouettes from behind against torchlight, crawl through a small tunnel dug into a plastered wall, quickly searching among gilded furniture and chests, grabbing small golden objects and stuffing them into a cloth bag; torch flames flicker and cast moving shadows on painted walls. Tense atmosphere.
+
+------------------------------------------------------------
+CLIP 7 (file: klip7.mp4) - Excavation in the Valley of the Kings, 1922
+Wide cinematic shot of a dusty rocky desert valley with steep limestone cliffs in Egypt, 1922: dozens of distant workers in white robes carry baskets of sand and rubble on their shoulders in a long line, small mining rail carts, wooden ladders, piles of limestone chips, a few men in 1920s khaki suits and hats seen far away from behind. Heat haze, harsh midday sun, slow panning camera. Slightly warm vintage color grading.
+
+------------------------------------------------------------
+CLIP 8 (file: klip8.mp4) - The Hittite prince's journey
+Wide cinematic shot at dusk: a small Bronze Age caravan of two horse-drawn war chariots and a few riders with spears travels on a dusty road through dry hills toward the south, long shadows, a red sunset sky. The camera stays far away; the travelers are small silhouettes. Slowly the light fades and the road ahead turns dark and empty, an ominous mood.
