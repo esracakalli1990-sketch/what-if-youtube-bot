@@ -1,0 +1,56 @@
+{
+ "tam_video": "https://youtu.be/h8gGwvz7FV4",
+ "etiketler": ["tutankamon", "antik mısır", "firavun", "altın maske", "tarih", "belgesel", "shorts"],
+ "shorts": [
+  {
+   "id": "lanet",
+   "paragraflar": ["11.0", "11.1"],
+   "muzik": "karanlik",
+   "kanca": "FİRAVUNUN LANETİ\nGERÇEK Mİ?",
+   "baslik": "Tutankamon'un laneti gerçek mi? #shorts",
+   "aciklama": "Mezar açıldıktan birkaç hafta sonra Lord Carnarvon Kahire'de öldü ve gazeteler bunu 'firavunun laneti' diye manşete taşıdı. Oysa mezarda böyle bir lanet yazısı hiç bulunmadı.",
+   "yayin": "2026-12-28T15:00:00Z",
+   "sosyal": "2026-12-30T15:00:00Z"
+  },
+  {
+   "id": "hancer",
+   "paragraflar": ["12.0", "12.1"],
+   "muzik": "gizem",
+   "kanca": "GÖKTAŞINDAN\nYAPILAN HANÇER",
+   "baslik": "Tutankamon'un hançeri gökten düşen demirden yapıldı #shorts",
+   "aciklama": "Tutankamon'un mumyasının sargıları arasında demir bıçaklı bir hançer bulundu. 2016'daki analiz, bu demirin bir göktaşından geldiğini gösterdi.",
+   "yayin": "2026-12-29T15:00:00Z",
+   "sosyal": "2026-12-31T15:00:00Z"
+  },
+  {
+   "id": "harika",
+   "paragraflar": ["9.0", "9.1"],
+   "muzik": "tapinak",
+   "kanca": "\"HARİKA\nŞEYLER\"",
+   "baslik": "Carter mezara ilk baktığında ne gördü? #shorts",
+   "aciklama": "26 Kasım 1922: Howard Carter mezarın kapısında küçük bir delik açtı ve mumu içeri uzattı. Carnarvon'un sorusuna cevabı tarihe geçti: 'Evet. Harika şeyler.'",
+   "yayin": "2026-12-30T15:00:00Z",
+   "sosyal": "2027-01-01T15:00:00Z"
+  },
+  {
+   "id": "mektup",
+   "paragraflar": ["5.1", "5.2"],
+   "muzik": "huzun",
+   "kanca": "KRALİÇEDEN\nHİTİT KRALINA MEKTUP",
+   "baslik": "Mısır kraliçesi Hitit kralından neden koca istedi? #shorts",
+   "aciklama": "Tutankamon'un ölümünden sonra bir Mısır kraliçesi Hitit kralı Şuppiluliuma'ya yazdı: 'Bana oğullarından birini ver, kocam olsun.' Hitit prensi Mısır'a hiç varamadı.",
+   "yayin": "2026-12-31T15:00:00Z",
+   "sosyal": "2027-01-02T15:00:00Z"
+  },
+  {
+   "id": "olum",
+   "paragraflar": ["4.0", "4.1"],
+   "muzik": "derin",
+   "kanca": "ÇOCUK FİRAVUN\nNASIL ÖLDÜ?",
+   "baslik": "Tutankamon öldürüldü mü? #shorts",
+   "aciklama": "1968 röntgenlerinde kafatasında kemik parçaları görülünce Tutankamon'un öldürüldüğü düşünüldü. Ama 2005'teki tomografi bu teoriyi zayıflattı.",
+   "yayin": "2027-01-01T15:00:00Z",
+   "sosyal": "2027-01-03T15:00:00Z"
+  }
+ ]
+}
