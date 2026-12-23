@@ -92,55 +92,1470 @@
   "dunya": {
    "commons": "File:Whole world - land and oceans 12000.jpg",
    "original": true
-  }
- },
- "thumbnails": [],
- "stock": {
-  "bozkir": {
-   "q": "mongolia steppe grassland wind"
   },
-  "at_suru": {
-   "q": "horses herd running steppe"
+  "yazit_kt": {
+   "commons": "File:Kultigin Monument of Orkhon Inscriptions.jpeg",
+   "min_width": 800
+  },
+  "yazit_kt_muze": {
+   "commons": "File:Kultegin.jpg",
+   "min_width": 800
+  },
+  "yazit_kt_eski": {
+   "commons": "File:Kultegin monument Mongolia.JPG",
+   "min_width": 800
+  },
+  "yazit_kt2": {
+   "commons": "File:Monument to Kultegin 01.jpg",
+   "min_width": 800
+  },
+  "yazit_kopya": {
+   "commons": "File:Turkic Stele of Koltegin, Replica (34902007803).jpg",
+   "min_width": 800
+  },
+  "yazit_runik": {
+   "commons": "File:Астана, нацмузей, стела.jpg",
+   "min_width": 800
+  },
+  "yazit_bilge": {
+   "commons": "File:Stella of Bilge Kagan 01.jpg",
+   "min_width": 800
+  },
+  "yazit_bilge_eski": {
+   "commons": "File:Bilge Khagan monument Mongolia.JPG",
+   "min_width": 800
+  },
+  "yazit_gazi": {
+   "commons": "File:Gok turk Epigraph Copy in Gazi University Ankara.jpg",
+   "min_width": 800
+  },
+  "yazit_cizim": {
+   "commons": "File:AppelgrenKivalo1931Abb331.png",
+   "min_width": 800
+  },
+  "tonyukuk_alan": {
+   "commons": "File:Bilge Tonyukuk - Orkhon Inscriptions.jpeg",
+   "min_width": 800
+  },
+  "tonyukuk_eski": {
+   "commons": "File:TonyukukStele.jpg",
+   "min_width": 800
+  },
+  "tonyukuk_yakin": {
+   "commons": "File:TonyukukInscriptions (9).jpg",
+   "min_width": 800
+  },
+  "tonyukuk_aksam": {
+   "commons": "File:TonyukukInscriptions (3).jpg",
+   "min_width": 800
+  },
+  "tonyukuk_tek": {
+   "commons": "File:TonyukukInscriptions (12).jpg",
+   "min_width": 800
+  },
+  "tonyukuk_satir": {
+   "commons": "File:Tonyukuk Inscription.png",
+   "min_width": 800
+  },
+  "bugut": {
+   "commons": "File:Bugut.jpg",
+   "min_width": 800
+  },
+  "karabalgasun": {
+   "commons": "File:Karabalgasun inscription - Reconstruction of the stele Heikel 1892 plate III.jpg",
+   "min_width": 800
+  },
+  "bas_kt": {
+   "commons": "File:Kul-tegin head (2023-03-07) 01.jpg",
+   "min_width": 800
+  },
+  "bas_kt2": {
+   "commons": "File:Kul-tegin head (2023-03-07) 02.jpg",
+   "min_width": 800
+  },
+  "bas_kt3": {
+   "commons": "File:Turkic Head of Koltegin Statue (35324303410).jpg",
+   "min_width": 800
+  },
+  "bas_kt4": {
+   "commons": "File:Kultegin Kagan.jpg",
+   "min_width": 800
+  },
+  "tac": {
+   "commons": "File:Crown National History Museum of Mongolia.jpg",
+   "min_width": 800
+  },
+  "geyik": {
+   "commons": "File:Turkic Silver & Gold Deer.jpg",
+   "min_width": 800
+  },
+  "geyik2": {
+   "commons": "File:Turkic Silver & Gold Deer (35672026676).jpg",
+   "min_width": 800
+  },
+  "kemer": {
+   "commons": "File:Turkic Gold Belt Decorations (34869950194).jpg",
+   "min_width": 800
+  },
+  "kemer2": {
+   "commons": "File:Turkic Gold Belt Ornaments (35671983336).jpg",
+   "min_width": 800
+  },
+  "kase": {
+   "commons": "File:Turkic Silver Bowl (34902049243).jpg",
+   "min_width": 800
+  },
+  "testi": {
+   "commons": "File:Turkic Silver Pots (35324353310).jpg",
+   "min_width": 800
+  },
+  "heykel": {
+   "commons": "File:Turkic Stone Statue (34869963064).jpg",
+   "min_width": 800
+  },
+  "heykel2": {
+   "commons": "File:Turkic Stone Statue (34869960614).jpg",
+   "min_width": 800
+  },
+  "heykel_kz": {
+   "commons": "File:Turkic statue, southern Kazakhstan, 6-8th century CE.jpg",
+   "min_width": 800
+  },
+  "balbal": {
+   "commons": "File:Balbal in front of the State History Museum, Bishkek.jpg",
+   "min_width": 800
+  },
+  "burana": {
+   "commons": "File:Burana, Kyrgyzstan (44662000081).jpg",
+   "min_width": 800
+  },
+  "burana2": {
+   "commons": "File:Burana, Kyrgyzstan (29724205397).jpg",
+   "min_width": 800
+  },
+  "tas_adam": {
+   "commons": "File:Turkic stone man.JPG",
+   "min_width": 800
+  },
+  "tas_adam2": {
+   "commons": "File:Uigar man stone - panoramio.jpg",
+   "min_width": 800
+  },
+  "orhon": {
+   "commons": "File:202408 Orkhon Valley 05.jpg",
+   "min_width": 800
+  },
+  "orhon_selale": {
+   "commons": "File:The Ulaan Tsutgalan waterfall (39129347235).jpg",
+   "min_width": 800
+  },
+  "yurt": {
+   "commons": "File:Mongolian yurt in steppe.jpg",
+   "min_width": 800
+  },
+  "yaban_at": {
+   "commons": "File:Khomyn Tal.jpg",
+   "min_width": 800
+  },
+  "bozkir_yol": {
+   "commons": "File:Mongolian Steppes (8367791445).jpg",
+   "min_width": 800
+  },
+  "bozkir_yesil": {
+   "commons": "File:Grasslands-menggu.jpg",
+   "min_width": 800
+  },
+  "hangay": {
+   "commons": "File:Tarvagatai Mountains in Khangai range.jpg",
+   "min_width": 800
+  },
+  "ajbogd": {
+   "commons": "File:Aj Bogd mountain from Altai soum.jpg",
+   "min_width": 800
   },
   "altay": {
-   "q": "altai mountains snow peaks"
+   "commons": "File:Valley of the river Akkol in the Altai Mountains, Russia.jpg",
+   "min_width": 800
+  },
+  "altay2": {
+   "commons": "File:Altai reserve. The object of UNESCO world heritage site Golden mountains of Altai.jpg",
+   "min_width": 800
+  },
+  "altay3": {
+   "commons": "File:Lake Akkul, Altai Republic, Russia.jpg",
+   "min_width": 800
+  },
+  "altay4": {
+   "commons": "File:Aleksandr Kozlovskii 2014-11-11 (Unsplash ZMOJit6rI6M).jpg",
+   "min_width": 800
+  },
+  "beyler": {
+   "commons": "File:Göktürk Giysili Beyler, Pancikent (Panjakent)-Tacikistan.jpg",
+   "min_width": 800
+  },
+  "afr_kuzey": {
+   "commons": "File:Afrasiab. North wall of the Hall of the Ambassadors. 7th century CE.jpg",
+   "min_width": 800
+  },
+  "afr_guney": {
+   "commons": "File:Afrasiab. South wall of the Hall of the Ambassadors. 7th century CE.jpg",
+   "min_width": 800
+  },
+  "afr_bati": {
+   "commons": "File:Afrasiab. West wall of the Hall of the Ambassadors. Mid 7th century CE.jpg",
+   "min_width": 800
+  },
+  "afr_alay": {
+   "commons": "File:Afrasiab - details from The Ambassadors' Painting 3 - great procession.JPG",
+   "min_width": 800
+  },
+  "afr_detay": {
+   "commons": "File:Afrasiab - details from The Ambassadors' Painting 2.JPG",
+   "min_width": 800
+  },
+  "afr_muze": {
+   "commons": "File:Afrasiab murals Afrasiab Museum Samarkand Uzbekistan May 2026 Ph Khusen Rustamov- 03.jpg",
+   "min_width": 800
+  },
+  "sogd_ziyafet": {
+   "commons": "File:S4-2-Banqueters-rhyton-1585x1600.jpg",
+   "min_width": 800
+  },
+  "li_xian": {
+   "commons": "File:Li Xian's tomb, ambassadors.jpg",
+   "min_width": 800
+  },
+  "tang_atli": {
+   "commons": "File:Figure, horse and rider (AM 1941.137-3).jpg",
+   "min_width": 800
+  },
+  "tang_atli2": {
+   "commons": "File:MET 184527.jpg",
+   "min_width": 800
+  },
+  "tang_at": {
+   "commons": "File:Caparisoned horse, Shaanxi or Henan province, China, Tang dynasty, 675-750 AD, earthenware with sancai glaze - Portland Art Museum - Portland, Oregon - DSC08396.jpg",
+   "min_width": 800
+  },
+  "tang_sancai": {
+   "commons": "File:Tang Sancai Horse and Rider 01.jpg",
+   "min_width": 800
+  },
+  "eftalit": {
+   "commons": "File:Une drachme des Huns Hephtalites (32965270281).jpg",
+   "min_width": 800
+  },
+  "eftalit2": {
+   "commons": "File:HephthaliteCoin.jpg",
+   "min_width": 800
+  },
+  "sasani_tabak": {
+   "commons": "File:Gilded silver plate depicting a royal hunting scene, Sasanian period, LACMA AC1999.130.1.jpg",
+   "min_width": 800
+  },
+  "sasani_tabak2": {
+   "commons": "File:Sasanian Gilt Silver Plate, from Northern Wei 504 CE tomb.jpg",
+   "min_width": 800
+  },
+  "thomsen": {
+   "commons": "File:Vilhelm Thomsen, 1912.jpg",
+   "min_width": 800
+  },
+  "thomsen2": {
+   "commons": "File:Vilhelm Thomsen 1912.jpg",
+   "min_width": 800
+  },
+  "radloff": {
+   "commons": "File:Radlof V.V..jpg",
+   "min_width": 800
+  }
+ },
+ "thumbnails": [
+  {
+   "sablon": "v2",
+   "arka_plan": "yazit_kt",
+   "arka_plan_kadraj": "50% 40%",
+   "hale": "transparent",
+   "line1": "Türk adı",
+   "line2": "ilk kez taşta",
+   "vurgu": "#FFC83D"
+  },
+  {
+   "sablon": "v2",
+   "arka_plan": "tac",
+   "arka_plan_kadraj": "50% 45%",
+   "hale": "transparent",
+   "line1": "Demirci köleden",
+   "line2": "imparatorluğa",
+   "vurgu": "#FFC83D"
+  },
+  {
+   "sablon": "v2",
+   "arka_plan": "tonyukuk_aksam",
+   "arka_plan_kadraj": "50% 50%",
+   "hale": "transparent",
+   "line1": "17 kişiyle",
+   "line2": "devlet kurdu",
+   "vurgu": "#FF5A3C"
+  }
+ ],
+ "stock": {
+  "bozkir": {
+   "q": "mongolia steppe grassland wind",
+   "id": 4818803
+  },
+  "bozkir_at": {
+   "q": "mongolia steppe grassland wind",
+   "id": 9949349
+  },
+  "at_suru": {
+   "q": "horses herd running steppe",
+   "id": 27979821
+  },
+  "at_suru2": {
+   "q": "horses herd running steppe",
+   "id": 27979826
+  },
+  "altay": {
+   "q": "altai mountains snow peaks",
+   "id": 8761176
+  },
+  "altay2": {
+   "q": "altai mountains snow peaks",
+   "id": 8761038
   },
   "demirci": {
-   "q": "blacksmith forge sparks hammer"
+   "q": "blacksmith forge sparks hammer",
+   "id": 38103748
   },
   "kervan": {
-   "q": "camel caravan desert"
+   "q": "camel caravan desert",
+   "id": 4797157
   },
   "irmak": {
-   "q": "river valley sunset mongolia"
+   "q": "river valley sunset mongolia",
+   "id": 13694500
   },
   "firtina": {
-   "q": "storm clouds over grassland"
+   "q": "storm clouds over grassland",
+   "id": 11312125
+  },
+  "firtina2": {
+   "q": "storm clouds over grassland",
+   "id": 31032718
   },
   "kar": {
-   "q": "snowstorm steppe"
+   "q": "snowstorm steppe",
+   "id": 20028183
   },
   "kartal": {
-   "q": "eagle flying mountains"
-  },
-  "kurt": {
-   "q": "wolf in fog"
+   "q": "eagle flying mountains",
+   "id": 26077945
   },
   "cadir": {
-   "q": "yurt mongolia"
-  },
-  "atli": {
-   "q": "horse rider silhouette sunset"
+   "q": "yurt mongolia",
+   "id": 4124902
   },
   "tas_oyma": {
-   "q": "stone carving chisel hands"
+   "q": "stone carving chisel hands",
+   "id": 4457895
   },
   "mesale": {
-   "q": "torch fire night"
+   "q": "torch fire night",
+   "id": 30493711
   }
  },
  "films": {},
- "maps": {},
+ "maps": {
+  "m_bozkir": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 81.0,
+    "east": 121.0,
+    "south": 31.25,
+    "north": 53.75
+   },
+   "durationSec": 10.2,
+   "title": "Bozkırda Güç Dengesi",
+   "subtitle": "Türkler Juan-juanlara bağlı",
+   "regions": [
+    {
+     "name": "Juan-juan",
+     "color": "#6d6aa8",
+     "poly": [
+      [
+       88,
+       50
+      ],
+      [
+       100,
+       52
+      ],
+      [
+       115,
+       49.5
+      ],
+      [
+       118,
+       44.5
+      ],
+      [
+       108,
+       41.5
+      ],
+      [
+       96,
+       42
+      ],
+      [
+       88,
+       45
+      ]
+     ],
+     "start": 0.44,
+     "label": [
+      104.0,
+      47.0
+     ]
+    },
+    {
+     "name": "Batı Wei",
+     "color": "#a8483c",
+     "poly": [
+      [
+       100,
+       36
+      ],
+      [
+       104,
+       40.5
+      ],
+      [
+       111,
+       40.5
+      ],
+      [
+       113,
+       36
+      ],
+      [
+       111,
+       31
+      ],
+      [
+       104,
+       30
+      ],
+      [
+       100,
+       32
+      ]
+     ],
+     "start": 1.46,
+     "label": [
+      106.0,
+      37.0
+     ]
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      108.9,
+      34.3
+     ],
+     "label": "Çangan",
+     "start": 1.9,
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      88.5,
+      48.6
+     ],
+     "text": "Altay Dağları",
+     "start": 0.88
+    },
+    {
+     "at": [
+      87.0,
+      47.2
+     ],
+     "text": "Türkler",
+     "start": 2.49
+    }
+   ],
+   "years": [
+    {
+     "t": 0.37,
+     "text": "6. yüzyıl başı"
+    }
+   ],
+   "note": "Konumlar ve sınırlar yaklaşıktır",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      101.0,
+      42.5
+     ],
+     "zoom": 1.0
+    },
+    {
+     "t": 3.66,
+     "center": [
+      96.0,
+      45.0
+     ],
+     "zoom": 1.15
+    }
+   ]
+  },
+  "m_genisleme": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 30.5,
+    "east": 125.5,
+    "south": 13.2812,
+    "north": 66.7188
+   },
+   "durationSec": 8.5,
+   "title": "Doğudan Batıya",
+   "subtitle": "Göktürk Kağanlığı, 6. yüzyılın sonu",
+   "regions": [
+    {
+     "name": "Göktürk Kağanlığı",
+     "color": "#c99a2e",
+     "poly": [
+      [
+       34,
+       47.5
+      ],
+      [
+       45,
+       49.5
+      ],
+      [
+       60,
+       52
+      ],
+      [
+       80,
+       53
+      ],
+      [
+       100,
+       53
+      ],
+      [
+       118,
+       51
+      ],
+      [
+       125,
+       45.5
+      ],
+      [
+       118,
+       42.5
+      ],
+      [
+       106,
+       41.5
+      ],
+      [
+       95,
+       41.5
+      ],
+      [
+       80,
+       40
+      ],
+      [
+       70,
+       37.5
+      ],
+      [
+       62,
+       37.5
+      ],
+      [
+       55,
+       41
+      ],
+      [
+       48,
+       42.5
+      ],
+      [
+       40,
+       44.5
+      ],
+      [
+       34,
+       45.5
+      ]
+     ],
+     "start": 1.42,
+     "label": [
+      78.0,
+      47.5
+     ]
+    },
+    {
+     "name": "Sasani",
+     "color": "#3f7f8c",
+     "poly": [
+      [
+       44,
+       30
+      ],
+      [
+       47,
+       37
+      ],
+      [
+       53,
+       37.5
+      ],
+      [
+       58,
+       38
+      ],
+      [
+       62,
+       36.5
+      ],
+      [
+       61.5,
+       28
+      ],
+      [
+       56,
+       26
+      ],
+      [
+       50,
+       28.5
+      ],
+      [
+       46,
+       29
+      ]
+     ],
+     "start": 0.34,
+     "label": [
+      53.0,
+      32.0
+     ]
+    },
+    {
+     "name": "Akhun",
+     "color": "#7a6a5a",
+     "poly": [
+      [
+       60,
+       36.5
+      ],
+      [
+       64,
+       40
+      ],
+      [
+       70,
+       40.5
+      ],
+      [
+       75,
+       37
+      ],
+      [
+       72,
+       33
+      ],
+      [
+       64,
+       33
+      ]
+     ],
+     "start": 0.57,
+     "end": 1.48,
+     "label": [
+      68.0,
+      36.0
+     ]
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      101.6,
+      47.4
+     ],
+     "label": "Ötüken",
+     "start": 0.8,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      66.96,
+      39.65
+     ],
+     "label": "Semerkant",
+     "start": 1.82,
+     "side": "left"
+    },
+    {
+     "at": [
+      36.47,
+      45.36
+     ],
+     "label": "Kırım",
+     "start": 2.39,
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      35.0,
+      43.0
+     ],
+     "text": "Karadeniz",
+     "start": 0.23,
+     "kind": "sea"
+    },
+    {
+     "at": [
+      50.8,
+      42.0
+     ],
+     "text": "Hazar",
+     "start": 0.23,
+     "kind": "sea"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.28,
+     "text": "552–576"
+    }
+   ],
+   "note": "Konumlar ve sınırlar yaklaşıktır",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      78.0,
+      40.0
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_bizans": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 25.0,
+    "east": 75.0,
+    "south": 26.9375,
+    "north": 55.0625
+   },
+   "durationSec": 8.1,
+   "title": "İpek İçin Bizans'a",
+   "subtitle": "Türk elçiliği Konstantinopolis'te, 568",
+   "regions": [
+    {
+     "name": "Sasani",
+     "color": "#3f7f8c",
+     "poly": [
+      [
+       44,
+       30
+      ],
+      [
+       47,
+       37
+      ],
+      [
+       53,
+       37.5
+      ],
+      [
+       58,
+       38
+      ],
+      [
+       62,
+       36.5
+      ],
+      [
+       61.5,
+       28
+      ],
+      [
+       56,
+       26
+      ],
+      [
+       50,
+       28.5
+      ],
+      [
+       46,
+       29
+      ]
+     ],
+     "start": 0.32,
+     "label": [
+      53.0,
+      32.0
+     ]
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      66.96,
+      39.65
+     ],
+     "label": "Semerkant",
+     "start": 0.65,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      44.58,
+      33.09
+     ],
+     "label": "Ktesifon",
+     "start": 0.86,
+     "side": "left"
+    },
+    {
+     "at": [
+      28.98,
+      41.01
+     ],
+     "label": "Konstantinopolis",
+     "start": 1.19,
+     "major": true,
+     "side": "left"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       66.96,
+       39.65
+      ],
+      [
+       60.0,
+       44.5
+      ],
+      [
+       52.0,
+       47.5
+      ],
+      [
+       44.0,
+       46.0
+      ],
+      [
+       38.0,
+       45.0
+      ],
+      [
+       32.0,
+       43.0
+      ],
+      [
+       28.98,
+       41.01
+      ]
+     ],
+     "color": "#d9b44a",
+     "start": 1.89,
+     "duration": 2.69,
+     "dashed": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      35.0,
+      43.3
+     ],
+     "text": "Karadeniz",
+     "start": 0.22,
+     "kind": "sea"
+    },
+    {
+     "at": [
+      50.8,
+      42.0
+     ],
+     "text": "Hazar",
+     "start": 0.22,
+     "kind": "sea"
+    },
+    {
+     "at": [
+      60.0,
+      45.0
+     ],
+     "text": "Aral",
+     "start": 0.22,
+     "kind": "sea"
+    }
+   ],
+   "years": [
+    {
+     "t": 0.27,
+     "text": "568"
+    }
+   ],
+   "note": "Güzergâh yaklaşıktır",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      50.0,
+      41.0
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_bolunme": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 37.0,
+    "east": 127.0,
+    "south": 16.6875,
+    "north": 67.3125
+   },
+   "durationSec": 11.2,
+   "title": "Bölünme",
+   "subtitle": "Doğu ve Batı Göktürk, 582 civarı",
+   "regions": [
+    {
+     "name": "Batı Göktürk",
+     "color": "#c99a2e",
+     "poly": [
+      [
+       34,
+       47.5
+      ],
+      [
+       45,
+       49.5
+      ],
+      [
+       60,
+       52
+      ],
+      [
+       80,
+       53
+      ],
+      [
+       88,
+       51
+      ],
+      [
+       88,
+       44
+      ],
+      [
+       80,
+       40
+      ],
+      [
+       70,
+       37.5
+      ],
+      [
+       62,
+       37.5
+      ],
+      [
+       55,
+       41
+      ],
+      [
+       48,
+       42.5
+      ],
+      [
+       40,
+       44.5
+      ],
+      [
+       34,
+       45.5
+      ]
+     ],
+     "start": 1.28,
+     "label": [
+      62.0,
+      47.0
+     ]
+    },
+    {
+     "name": "Doğu Göktürk",
+     "color": "#b5822a",
+     "poly": [
+      [
+       88,
+       51
+      ],
+      [
+       100,
+       53
+      ],
+      [
+       118,
+       51
+      ],
+      [
+       125,
+       45.5
+      ],
+      [
+       118,
+       42.5
+      ],
+      [
+       106,
+       41.5
+      ],
+      [
+       95,
+       41.5
+      ],
+      [
+       88,
+       44
+      ]
+     ],
+     "start": 0.8,
+     "label": [
+      104.0,
+      47.5
+     ]
+    },
+    {
+     "name": "Sui",
+     "color": "#a8483c",
+     "poly": [
+      [
+       98,
+       36
+      ],
+      [
+       105,
+       41
+      ],
+      [
+       115,
+       41.5
+      ],
+      [
+       122,
+       40.5
+      ],
+      [
+       121,
+       30
+      ],
+      [
+       113,
+       23
+      ],
+      [
+       104,
+       23
+      ],
+      [
+       100,
+       28
+      ]
+     ],
+     "start": 2.09,
+     "label": [
+      110.0,
+      32.0
+     ]
+    }
+   ],
+   "years": [
+    {
+     "t": 0.4,
+     "text": "582"
+    }
+   ],
+   "note": "Konumlar ve sınırlar yaklaşıktır",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      82.0,
+      42.0
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_otuken": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 90.0,
+    "east": 120.0,
+    "south": 33.5625,
+    "north": 50.4375
+   },
+   "durationSec": 8.9,
+   "title": "Ötüken",
+   "subtitle": "İkinci Göktürk Kağanlığı, 682",
+   "regions": [
+    {
+     "name": "Ötüken",
+     "color": "#c99a2e",
+     "poly": [
+      [
+       98,
+       49
+      ],
+      [
+       104,
+       49
+      ],
+      [
+       105.5,
+       46
+      ],
+      [
+       100,
+       45.5
+      ],
+      [
+       97.5,
+       47
+      ]
+     ],
+     "start": 1.27,
+     "label": [
+      100.5,
+      48.3
+     ]
+    },
+    {
+     "name": "Tang",
+     "color": "#a8483c",
+     "poly": [
+      [
+       98,
+       36
+      ],
+      [
+       105,
+       41
+      ],
+      [
+       115,
+       41.5
+      ],
+      [
+       122,
+       40.5
+      ],
+      [
+       121,
+       30
+      ],
+      [
+       113,
+       23
+      ],
+      [
+       104,
+       23
+      ],
+      [
+       100,
+       28
+      ]
+     ],
+     "start": 0.38,
+     "label": [
+      110.0,
+      36.5
+     ]
+    }
+   ],
+   "cities": [
+    {
+     "at": [
+      102.8,
+      47.6
+     ],
+     "label": "Orhun Vadisi",
+     "start": 1.78,
+     "major": true,
+     "side": "right"
+    },
+    {
+     "at": [
+      108.9,
+      34.3
+     ],
+     "label": "Çangan",
+     "start": 0.76,
+     "side": "right"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       111.0,
+       40.8
+      ],
+      [
+       108.0,
+       43.5
+      ],
+      [
+       104.5,
+       46.0
+      ],
+      [
+       102.8,
+       47.6
+      ]
+     ],
+     "color": "#d9b44a",
+     "start": 2.22,
+     "duration": 2.22,
+     "dashed": true
+    }
+   ],
+   "years": [
+    {
+     "t": 0.32,
+     "text": "682"
+    }
+   ],
+   "note": "Konumlar ve sınırlar yaklaşıktır",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      105.0,
+      42.0
+     ],
+     "zoom": 1.0
+    }
+   ]
+  },
+  "m_yikilis": {
+   "taban": "dunya",
+   "bounds": {
+    "west": 78.0,
+    "east": 110.0,
+    "south": 37.0,
+    "north": 55.0
+   },
+   "durationSec": 8.0,
+   "title": "Yıkılış",
+   "subtitle": "Uygur, Basmıl ve Karluk ayaklanması, 742",
+   "regions": [
+    {
+     "name": "Ötüken",
+     "color": "#c99a2e",
+     "poly": [
+      [
+       98,
+       49
+      ],
+      [
+       104,
+       49
+      ],
+      [
+       105.5,
+       46
+      ],
+      [
+       100,
+       45.5
+      ],
+      [
+       97.5,
+       47
+      ]
+     ],
+     "start": 0.34,
+     "label": [
+      100.5,
+      47.0
+     ]
+    },
+    {
+     "name": "Uygur",
+     "color": "#4f8a4f",
+     "poly": [
+      [
+       100,
+       50.5
+      ],
+      [
+       108,
+       51
+      ],
+      [
+       110,
+       48.5
+      ],
+      [
+       105,
+       47.8
+      ],
+      [
+       100,
+       48.5
+      ]
+     ],
+     "start": 0.92,
+     "label": [
+      105.0,
+      50.0
+     ]
+    },
+    {
+     "name": "Basmıl",
+     "color": "#6d6aa8",
+     "poly": [
+      [
+       85,
+       45.5
+      ],
+      [
+       92,
+       46
+      ],
+      [
+       94,
+       43.5
+      ],
+      [
+       88,
+       42.5
+      ],
+      [
+       84,
+       43.5
+      ]
+     ],
+     "start": 1.26,
+     "label": [
+      89.0,
+      44.4
+     ]
+    },
+    {
+     "name": "Karluk",
+     "color": "#3f7f8c",
+     "poly": [
+      [
+       76,
+       47.5
+      ],
+      [
+       84,
+       48.5
+      ],
+      [
+       85,
+       45.5
+      ],
+      [
+       80,
+       44
+      ],
+      [
+       75,
+       45
+      ]
+     ],
+     "start": 1.61,
+     "label": [
+      80.0,
+      46.4
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       105.0,
+       49.5
+      ],
+      [
+       102.5,
+       47.8
+      ]
+     ],
+     "color": "#d9b44a",
+     "start": 2.3,
+     "duration": 1.15
+    },
+    {
+     "points": [
+      [
+       89.5,
+       44.5
+      ],
+      [
+       95.0,
+       46.0
+      ],
+      [
+       100.0,
+       47.0
+      ]
+     ],
+     "color": "#d9b44a",
+     "start": 2.47,
+     "duration": 1.44
+    }
+   ],
+   "years": [
+    {
+     "t": 0.29,
+     "text": "742–745"
+    }
+   ],
+   "note": "Konumlar ve sınırlar yaklaşıktır",
+   "camera": [
+    {
+     "t": 0.0,
+     "center": [
+      94.0,
+      46.0
+     ],
+     "zoom": 1.0
+    }
+   ]
+  }
+ },
  "chapters": [
   {
    "title": "Giriş",
@@ -149,7 +1564,20 @@
      "text": "[sakin] Moğolistan, bin sekiz yüz seksen dokuz yılı. Orhun ırmağının vadisinde bir Rus kâşif, bozkırın ortasında dikilmiş dev taş levhaların önünde duruyor. Taşların bir yüzünde Çince bir yazı var. Ama öteki yüzleri, kimsenin okuyamadığı tuhaf işaretlerle dolu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "bozkir",
+       "start": 0.0,
+       "label": {
+        "title": "ORHUN VADİSİ",
+        "subtitle": "MOĞOLİSTAN · 1889"
+       }
+      },
+      {
+       "image": "yazit_kt_eski",
+       "move": "up"
+      },
+      {
+       "image": "yazit_kt",
+       "move": "up"
       }
      ]
     },
@@ -157,7 +1585,16 @@
      "text": "[hayret] Dört yıl sonra Danimarkalı bir dilbilimci bu işaretleri çözdüğünde, dünya bu taşların bin yüz yıldan uzun bir süredir neyi beklediğini öğrendi. Taşlar Türkçe konuşuyordu. Ve üzerinde, \"Türk\" adı bir devletin adı olarak yazılıydı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_runik",
+       "move": "up"
+      },
+      {
+       "image": "tonyukuk_yakin",
+       "move": "left"
+      },
+      {
+       "image": "yazit_kt2",
+       "move": "in"
       }
      ]
     },
@@ -165,7 +1602,20 @@
      "text": "Bu taşları diktiren insanlar, Göktürklerdi. Demircilikle tanınan küçük bir boydan çıkıp, Kore yakınlarından Karadeniz'in kuzeyine kadar uzanan bir imparatorluk kurdular. [duraksama 0.6] Ve kendi hikâyelerini, kendi dillerinde, taşa yazdılar.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bas_kt",
+       "move": "in",
+       "label": {
+        "title": "KÜL TİGİN",
+        "subtitle": "MOĞOLİSTAN ULUSAL TARİH MÜZESİ"
+       }
+      },
+      {
+       "image": "tac",
+       "move": "in"
+      },
+      {
+       "image": "afr_alay",
+       "move": "left"
       }
      ]
     },
@@ -173,7 +1623,16 @@
      "text": "Bu yolculukta bir \"demirci kölenin\" nasıl kağan olduğunu, İpek Yolu için Bizans'a giden elçileri, elli yıllık bir esareti ve on yedi kişiyle başlayan bir isyanı göreceğiz. [duraksama 0.6] Ve bozkırdaki taşların sırrının nasıl çözüldüğünü anlatacağız.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "kemer",
+       "move": "in"
+      },
+      {
+       "image": "tonyukuk_aksam",
+       "move": "in"
+      },
+      {
+       "image": "yazit_bilge",
+       "move": "up"
       }
      ]
     }
@@ -187,7 +1646,20 @@
      "text": "[sakin] Hikâyemiz altıncı yüzyılın başında, Altay dağlarının eteklerinde başlar. Burada, Çin kaynaklarının \"Tujue\" dediği bir topluluk yaşıyordu. Kendilerine ise Türk diyorlardı. Yöneten aile, Aşina adıyla bilinen bir soydu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "altay",
+       "start": 0.0,
+       "label": {
+        "title": "ALTAY DAĞLARI",
+        "subtitle": "6. YÜZYIL BAŞI"
+       }
+      },
+      {
+       "image": "altay2",
+       "move": "in"
+      },
+      {
+       "image": "altay",
+       "move": "left"
       }
      ]
     },
@@ -195,7 +1667,20 @@
      "text": "[hayret] Çin kroniklerinde bu soyun kökenine dair bir efsane anlatılır. Bir savaşta bütün halkı öldürülen tek bir çocuğu, bir dişi kurt bulup büyütür. Kurdun doğurduğu on oğuldan biri, Aşina soyunun atası olur. Göktürk sancaklarında altın bir kurt başı bulunduğu da kaydedilmiştir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip1.mp4",
+       "move": "still"
+      },
+      {
+       "image": "altay3",
+       "move": "in"
+      },
+      {
+       "stock": "altay2",
+       "start": 0.0
+      },
+      {
+       "image": "geyik",
+       "move": "in"
       }
      ]
     },
@@ -203,7 +1688,16 @@
      "text": "Ama efsanenin dışında, kaynakların üzerinde birleştiği bir gerçek daha vardır. Türkler, Altay'ın demir yataklarını işleyen usta demircilerdi. Ve bu demiri, kendilerinden çok daha güçlü bir bozkır devleti için dövüyorlardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip2.mp4",
+       "move": "still"
+      },
+      {
+       "stock": "demirci",
+       "start": 0.0
+      },
+      {
+       "image": "altay4",
+       "move": "in"
       }
      ]
     },
@@ -211,14 +1705,20 @@
      "text": "[duraksama 0.6] O devlet, Çinlilerin \"Rouran\" ya da \"Juan-juan\" dediği bozkır kağanlığıydı. Türk tarih kitaplarında Avarlar diye de geçer. Türkler onlara bağlıydı ve vergi olarak demir veriyorlardı. Yani güçlüydüler, ama özgür değillerdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_bozkir",
+       "transition": "dissolve"
+      },
+      {
+       "image": "bozkir_yesil",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM I",
-    "date": "6. yüzyıl başı · Altay Dağları"
+    "date": "6. yüzyıl başı · Altay Dağları",
+    "image": "altay2"
    },
    "music": "derin"
   },
@@ -229,7 +1729,16 @@
      "text": "[sakin] Beş yüz kırk altı yılında, Türklerin başında Bumin adında bir bey vardı. O yıl Türkler, efendileri Juan-juanlara karşı ayaklanmak üzere olan büyük bir boy birliğini yolda durdurdu ve dağıttı. Bumin bu hizmetin karşılığını istemeye karar verdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "at_suru",
+       "start": 0.0
+      },
+      {
+       "image": "yaban_at",
+       "move": "left"
+      },
+      {
+       "image": "yurt",
+       "move": "in"
       }
      ]
     },
@@ -237,7 +1746,16 @@
      "text": "[hayret] Juan-juan kağanı Anagui'ye bir elçi gönderdi ve kağanın kızlarından biriyle evlenmek istedi. Kaynaklara göre Anagui'nin cevabı çok sertti: \"Sen benim demirci kölemsin. Bu sözü söylemeye nasıl cüret edersin?\"",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "beyler",
+       "move": "in",
+       "label": {
+        "title": "TÜRK BEYLERİ",
+        "subtitle": "PENCİKENT DUVAR RESMİ"
+       }
+      },
+      {
+       "image": "sogd_ziyafet",
+       "move": "in"
       }
      ]
     },
@@ -245,7 +1763,20 @@
      "text": "Bu hakaret her şeyi değiştirdi. Bumin, Anagui'nin elçisini öldürttü ve Juan-juanlarla bağını kopardı. Ardından güneydeki Çin devleti Batı Wei ile ittifak kurdu. Beş yüz elli bir yılında Batı Wei sarayından bir prensesle evlendi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "sasani_tabak2",
+       "move": "in",
+       "label": {
+        "title": "KUZEY WEI DÖNEMİ",
+        "subtitle": "504 TARİHLİ MEZARDAN GÜMÜŞ TABAK"
+       }
+      },
+      {
+       "image": "li_xian",
+       "move": "left"
+      },
+      {
+       "image": "heykel",
+       "move": "up"
       }
      ]
     },
@@ -253,7 +1784,16 @@
      "text": "[ağır] Beş yüz elli iki yılının başında Türkler, Juan-juan ordusunu ağır bir yenilgiye uğrattı. Anagui kendini öldürdü. Bumin, \"İl Kağan\" unvanını aldı. Bir zamanlar demirci köle denen adam, artık bozkırın efendisiydi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip3.mp4",
+       "move": "still"
+      },
+      {
+       "stock": "kar",
+       "start": 0.0
+      },
+      {
+       "image": "burana",
+       "move": "in"
       }
      ]
     },
@@ -261,14 +1801,32 @@
      "text": "[duraksama 0.6] Ama Bumin bu zaferin tadını uzun süre çıkaramadı. Aynı yıl öldü. Yüz seksen yıl sonra yazılan Orhun yazıtları, onu atalarından biri olarak anar: \"Üstte mavi gök, altta yağız yer kılındığında, ikisinin arasında insanoğlu kılınmış. İnsanoğlunun üzerine atalarım Bumin Kağan, İstemi Kağan tahta oturmuş.\"",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bugut",
+       "move": "up",
+       "label": {
+        "title": "BUGUT YAZITI",
+        "subtitle": "MOĞOLİSTAN · 6. YÜZYIL"
+       }
+      },
+      {
+       "image": "yazit_kt",
+       "move": "up"
+      },
+      {
+       "image": "heykel2",
+       "move": "in"
+      },
+      {
+       "image": "bozkir_yol",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM II",
-    "date": "546–552 · Bumin Kağan"
+    "date": "546–552 · Bumin Kağan",
+    "image": "yaban_at"
    },
    "music": "agir"
   },
@@ -279,7 +1837,20 @@
      "text": "[sakin] Bumin'in ölümünden sonra devleti ikiye ayrılmış bir düzenle yönetildi. Doğuda, Ötüken denen kutsal ormanlık dağların çevresinde büyük kağan oturuyordu. Batıda ise Bumin'in kardeşi İstemi, \"yabgu\" unvanıyla batı topraklarını yönetiyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "irmak",
+       "start": 0.0,
+       "label": {
+        "title": "ÖTÜKEN",
+        "subtitle": "ORHUN VE HANGAY"
+       }
+      },
+      {
+       "image": "orhon",
+       "move": "left"
+      },
+      {
+       "image": "hangay",
+       "move": "in"
       }
      ]
     },
@@ -287,7 +1858,20 @@
      "text": "[hayret] Bumin'in oğlu Mukan Kağan, yirmi yıla yakın hüküm sürdü ve kalan Juan-juanları dağıttı. Batıda İstemi, İran'daki Sasani İmparatorluğu ile birleşip Orta Asya'nın güçlü devleti Akhunları yıktı. Akhun toprakları, iki imparatorluk arasında paylaşıldı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bozkir_yol",
+       "move": "in"
+      },
+      {
+       "map": "m_genisleme",
+       "transition": "dissolve"
+      },
+      {
+       "image": "eftalit",
+       "move": "in",
+       "label": {
+        "title": "AKHUN SİKKESİ",
+        "subtitle": "5.–6. YÜZYIL"
+       }
       }
      ]
     },
@@ -295,7 +1879,16 @@
      "text": "Yalnızca birkaç on yıl içinde Göktürk toprakları Kore yakınlarından Karadeniz'in kuzeyine kadar uzandı. Bu, o zamana kadar bozkırda kurulmuş en büyük imparatorluklardan biriydi. Ve İpek Yolu'nun en önemli kısmı, artık Türklerin elindeydi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "eftalit2",
+       "move": "in"
+      },
+      {
+       "image": "sasani_tabak",
+       "move": "in"
+      },
+      {
+       "stock": "kartal",
+       "start": 0.0
       }
      ]
     },
@@ -303,14 +1896,28 @@
      "text": "[duraksama 0.6] Göktürkler mezarlarının yanına balbal denen taşlar dikerdi. Bu taşların, ölen kişinin hayattayken yendiği düşmanları temsil ettiğine inanılır. Bazı mezarların önünde, bozkıra doğru uzanan yüzlerce balbal sırası bulunmuştur.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip8.mp4",
+       "move": "still"
+      },
+      {
+       "image": "balbal",
+       "move": "up",
+       "label": {
+        "title": "BALBAL",
+        "subtitle": "TÜRK DÖNEMİ TAŞ HEYKEL"
+       }
+      },
+      {
+       "image": "burana2",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM III",
-    "date": "552–576 · Mukan ve İstemi"
+    "date": "552–576 · Mukan ve İstemi",
+    "image": "orhon"
    },
    "music": "tapinak"
   },
@@ -321,7 +1928,20 @@
      "text": "[sakin] Göktürk ülkesinde ticareti büyük ölçüde Soğdlular yürütüyordu. Semerkant ve Buhara çevresinden gelen bu tüccarlar, İpek Yolu'nun en usta kervancılarıydı. Göktürkler için ipek, en değerli ticaret malıydı. Ama bu ipeği satacak bir pazar gerekiyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "afr_kuzey",
+       "move": "left",
+       "label": {
+        "title": "AFRASİYAB",
+        "subtitle": "SEMERKANT · 7. YÜZYIL"
+       }
+      },
+      {
+       "image": "afr_muze",
+       "move": "in"
+      },
+      {
+       "stock": "kervan",
+       "start": 0.0
       }
      ]
     },
@@ -329,7 +1949,16 @@
      "text": "[hayret] İstemi, Maniakh adında bir Soğdlu elçiyi İran'a gönderdi ve ipeğin İran'da satılmasına izin istedi. Bizanslı tarihçi Menandros'a göre Sasani kralı ipeği satın aldı ve elçilerin gözü önünde yaktırdı. Mesaj açıktı: İran, Türk ipeğini istemiyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "afr_detay",
+       "move": "in"
+      },
+      {
+       "clip": "klipler/klip4.mp4",
+       "move": "still"
+      },
+      {
+       "image": "sasani_tabak2",
+       "move": "out"
       }
      ]
     },
@@ -337,7 +1966,20 @@
      "text": "Menandros'a göre İstemi ikinci bir elçilik daha gönderdi. Bu kez elçilerin çoğu, yemeklerine katılan zehirle öldürüldü. İran'da ise elçilerin sıcağa dayanamayıp öldüğü söylendi. Göktürklerle Sasaniler arasındaki dostluk böylece sona erdi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "sasani_tabak",
+       "move": "out",
+       "label": {
+        "title": "SASANİ GÜMÜŞ TABAĞI",
+        "subtitle": "İRAN"
+       }
+      },
+      {
+       "stock": "kervan",
+       "start": 10.0
+      },
+      {
+       "image": "afr_guney",
+       "move": "left"
       }
      ]
     },
@@ -345,7 +1987,16 @@
      "text": "[hayret] Maniakh bu kez başka bir yol önerdi: İpek, İran'ı atlayıp doğrudan Bizans'a satılmalıydı. Beş yüz altmış sekiz yılında bir Türk elçiliği Konstantinopolis'e ulaştı ve İmparator İkinci Justinus'la görüştü. Bizans, Türklerle ittifak kurmayı kabul etti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_bizans",
+       "transition": "dissolve"
+      },
+      {
+       "image": "afr_alay",
+       "move": "right"
+      },
+      {
+       "image": "afr_bati",
+       "move": "left"
       }
      ]
     },
@@ -353,14 +2004,24 @@
      "text": "[duraksama 0.6] Ertesi yıl Bizanslı elçi Zemarkhos, aylar süren bir yolculuktan sonra İstemi'nin otağına vardı. Menandros, Zemarkhos'un anlattıklarını aktarır: altın bir taht, ipek perdelerle süslü çadırlar ve altın kaplar. Bozkırın ortasında, bir Bizanslıyı bile şaşırtan bir zenginlik.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip5.mp4",
+       "move": "still"
+      },
+      {
+       "stock": "cadir",
+       "start": 0.0
+      },
+      {
+       "image": "kemer2",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM IV",
-    "date": "568–569 · İpek Yolu"
+    "date": "568–569 · İpek Yolu",
+    "image": "afr_muze"
    },
    "music": "gizem"
   },
@@ -371,7 +2032,16 @@
      "text": "[sakin] Ama bu büyük imparatorluğun zayıf bir noktası vardı. Tahtın kime geçeceğine dair kesin bir kural yoktu. Kağanın kardeşleri, oğulları ve yeğenleri, tahtta hak iddia edebiliyordu. Bu da her ölümden sonra yeni bir taht kavgası demekti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "firtina",
+       "start": 0.0
+      },
+      {
+       "image": "heykel_kz",
+       "move": "up"
+      },
+      {
+       "image": "tas_adam",
+       "move": "in"
       }
      ]
     },
@@ -379,7 +2049,12 @@
      "text": "[hayret] Bu sırada Çin'de, ülkeyi yeniden birleştiren Sui hanedanı güçleniyordu. Sui sarayı, Türk beyleri arasındaki anlaşmazlıkları ustalıkla körükledi. Beş yüz seksen iki yılı civarında imparatorluk, Doğu ve Batı olmak üzere fiilen ikiye bölündü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_bolunme",
+       "transition": "dissolve"
+      },
+      {
+       "image": "tang_sancai",
+       "move": "in"
       }
      ]
     },
@@ -387,7 +2062,20 @@
      "text": "[ağır] Altı yüz otuz yılında, Doğu Göktürk Kağanlığı'nın son kağanı İllig, Çin'in yeni hanedanı Tang'in ordusuna yenildi ve esir alındı. Doğu Göktürk devleti yıkıldı. Türk beyleri Çin unvanları aldı, Türk boyları Çin'e bağlandı. Bu dönem, elli yıldan fazla sürecekti.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tang_atli",
+       "move": "in",
+       "label": {
+        "title": "TANG HANEDANI",
+        "subtitle": "ATLI HEYKELCİK · 7. YÜZYIL"
+       }
+      },
+      {
+       "image": "tang_atli2",
+       "move": "in"
+      },
+      {
+       "image": "li_xian",
+       "move": "left"
       }
      ]
     },
@@ -395,7 +2083,16 @@
      "text": "[duraksama 0.6] Yıllar sonra yazılan Orhun yazıtları bu dönemi acı bir dille anlatır: \"Bey olacak oğulların Çin milletine kul oldu. Hanım olacak kızların cariye oldu. Türk beyleri Türk adını bıraktı.\"",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_runik",
+       "move": "up"
+      },
+      {
+       "image": "yazit_kt_muze",
+       "move": "in"
+      },
+      {
+       "image": "yazit_cizim",
+       "move": "in"
       }
      ]
     },
@@ -403,14 +2100,28 @@
      "text": "Türk geleneğinde bu dönemden bir isim, bir direniş sembolü olarak yaşar: Kürşad. Çin kaynakları altı yüz otuz dokuz yılında, Aşina soyundan bir prensin, imparatorun yazlık sarayına baskın düzenlediğini anlatır. Baskın başarısız oldu. Kürşad adı ve kırk yiğit hikâyesi ise büyük ölçüde sonraki dönemlerin anlatısıdır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "mesale",
+       "start": 0.0
+      },
+      {
+       "image": "tang_at",
+       "move": "in"
+      },
+      {
+       "image": "tas_adam2",
+       "move": "in"
+      },
+      {
+       "stock": "firtina2",
+       "start": 0.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM V",
-    "date": "582–682 · Tang Hâkimiyeti"
+    "date": "582–682 · Tang Hâkimiyeti",
+    "image": "tang_atli"
    },
    "music": "karanlik"
   },
@@ -421,7 +2132,12 @@
      "text": "[sakin] Altı yüz seksen iki yılında, Aşina soyundan Kutluk adında bir bey, Çin'e karşı ayaklandı. Yanında ilk başta yalnızca bir avuç adam vardı. Kül Tigin yazıtı bu başlangıcı yıllar sonra şöyle anlatacaktı:",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip7.mp4",
+       "move": "still"
+      },
+      {
+       "image": "ajbogd",
+       "move": "in"
       }
      ]
     },
@@ -429,7 +2145,16 @@
      "text": "[hayret] \"Babam kağan on yedi erle dışarı çıkmış. Dışarı yürüyor diye duyunca, şehirdekiler dağa çıkmış, dağdakiler inmiş. Toplanıp yetmiş er olmuşlar. Tanrı güç verdiği için babamın askerleri kurt gibiymiş, düşmanları koyun gibiymiş. Yedi yüz er olmuşlar.\"",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_kt2",
+       "move": "up"
+      },
+      {
+       "image": "tonyukuk_satir",
+       "move": "left"
+      },
+      {
+       "stock": "at_suru2",
+       "start": 0.0
       }
      ]
     },
@@ -437,7 +2162,20 @@
      "text": "Kutluk'un yanında, Çin'de yetişmiş bilge bir danışman vardı: Tonyukuk. Kendi yazıtında kendini şöyle tanıtır: \"Bilge Tonyukuk ben kendim, Çin ilinde yetiştim.\" Tonyukuk, Çin'i içeriden tanıyan bir devlet adamıydı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tonyukuk_alan",
+       "move": "in",
+       "label": {
+        "title": "TONYUKUK YAZITI",
+        "subtitle": "BAYN TSOKTO · MOĞOLİSTAN"
+       }
+      },
+      {
+       "image": "tonyukuk_tek",
+       "move": "up"
+      },
+      {
+       "image": "tonyukuk_yakin",
+       "move": "in"
       }
      ]
     },
@@ -445,7 +2183,16 @@
      "text": "[ağır] Kutluk, \"İlteriş Kağan\" unvanını aldı. Yani \"ili, yani devleti yeniden toplayan kağan\". Yazıta göre kırk yedi sefer yaptı, yirmi savaşa girdi. Türkler Ötüken'e döndü. Böylece İkinci Göktürk Kağanlığı kuruldu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_otuken",
+       "transition": "dissolve"
+      },
+      {
+       "image": "orhon_selale",
+       "move": "in"
+      },
+      {
+       "image": "orhon",
+       "move": "in"
       }
      ]
     },
@@ -453,14 +2200,24 @@
      "text": "[duraksama 0.6] İlteriş'in ölümünden sonra tahta kardeşi Kapgan Kağan geçti. Kapgan yirmi yıldan uzun hüküm sürdü ve devleti en geniş sınırlarına ulaştırdı. Ama sert yönetimi pek çok boyu küstürdü. Yedi yüz on altı yılında bir sefer dönüşü pusuya düşürülüp öldürüldü.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "bozkir_at",
+       "start": 0.0
+      },
+      {
+       "image": "yaban_at",
+       "move": "right"
+      },
+      {
+       "image": "hangay",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VI",
-    "date": "682 · İkinci Kağanlık"
+    "date": "682 · İkinci Kağanlık",
+    "image": "tonyukuk_aksam"
    },
    "music": "agir"
   },
@@ -471,7 +2228,16 @@
      "text": "[sakin] Kapgan'ın ölümünden sonra tahtı, İlteriş'in iki oğlu ele geçirdi. Ağabey Bilge, kağan oldu. Küçük kardeş Kül Tigin, ordunun başına geçti. Yaşlı Tonyukuk da Bilge Kağan'ın danışmanı olarak yeniden saraydaydı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bas_kt2",
+       "move": "in",
+       "label": {
+        "title": "KÜL TİGİN",
+        "subtitle": "684–731"
+       }
+      },
+      {
+       "image": "yazit_bilge",
+       "move": "up"
       }
      ]
     },
@@ -479,7 +2245,24 @@
      "text": "[hayret] Bilge Kağan'ın dönemi, Göktürklerin ikinci altın çağı oldu. Kül Tigin'in ve Bilge Kağan'ın yazıtları, kardeşlerin yıllarca süren seferlerini tek tek sayar. Kül Tigin'in hangi savaşta hangi atına bindiği bile yazılıdır: Bir savaşta \"Boz atına binip saldırdı\", bir başkasında \"Ak atına bindi.\"",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_bilge_eski",
+       "move": "up",
+       "label": {
+        "title": "BİLGE KAĞAN YAZITI",
+        "subtitle": "ORHUN VADİSİ · 735"
+       }
+      },
+      {
+       "stock": "at_suru",
+       "start": 5.0
+      },
+      {
+       "image": "yazit_kopya",
+       "move": "up"
+      },
+      {
+       "image": "geyik2",
+       "move": "in"
       }
      ]
     },
@@ -487,7 +2270,16 @@
      "text": "Bilge Kağan, Tonyukuk'un öğüdüyle Çin'le barış yaptı ve iki ülke arasında at ve ipek ticareti başladı. Kaynaklara göre Bilge Kağan bir ara kentler kurmak ve Budist tapınakları yaptırmak istedi. Tonyukuk ise buna karşı çıktı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tang_at",
+       "move": "out"
+      },
+      {
+       "image": "li_xian",
+       "move": "in"
+      },
+      {
+       "image": "kase",
+       "move": "in"
       }
      ]
     },
@@ -495,14 +2287,20 @@
      "text": "[duraksama 0.6] Çin kaynaklarına göre Tonyukuk'un gerekçesi şuydu: Türkler sayıca Çinlilerin yüzde biri bile değildi. Güçleri, hareket edebilmelerinden geliyordu. Kentlere kapanırlarsa, bir yenilgide kaçacak yerleri kalmazdı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tonyukuk_eski",
+       "move": "up"
+      },
+      {
+       "stock": "bozkir",
+       "start": 10.0
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VII",
-    "date": "716–731 · Bilge ve Kül Tigin"
+    "date": "716–731 · Bilge ve Kül Tigin",
+    "image": "bas_kt2"
    },
    "music": "derin"
   },
@@ -513,7 +2311,20 @@
      "text": "[sakin] Yedi yüz otuz bir yılında Kül Tigin öldü. Bilge Kağan, kardeşi için büyük bir anıt yaptırdı. Ertesi yıl anıtın önüne, üzerinde Türkçe ve Çince yazılar bulunan dev bir taş dikildi. Bu taş bugün Kül Tigin yazıtı diye bilinir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_kt",
+       "move": "up",
+       "label": {
+        "title": "KÜL TİGİN YAZITI",
+        "subtitle": "732"
+       }
+      },
+      {
+       "image": "yazit_cizim",
+       "move": "in"
+      },
+      {
+       "image": "yazit_kt_muze",
+       "move": "in"
       }
      ]
     },
@@ -521,7 +2332,16 @@
      "text": "[hayret] Yazıtta Bilge Kağan, Çin imparatorundan usta ressamlar ve taş ustaları istediğini, imparatorun da onları gönderdiğini anlatır. Yazıtın bir yüzündeki Çince metni, Çin imparatoru yazdırmıştı. Türkçe yazıyı ise Kül Tigin'in yeğeni Yollug Tigin yazdı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "clip": "klipler/klip6.mp4",
+       "move": "still"
+      },
+      {
+       "image": "yazit_kopya",
+       "move": "in"
+      },
+      {
+       "stock": "tas_oyma",
+       "start": 0.0
       }
      ]
     },
@@ -529,7 +2349,16 @@
      "text": "Yazıtlarda kullanılan alfabe, otuz sekiz civarında harften oluşur ve sağdan sola okunur. Bugün Göktürk alfabesi ya da Orhun alfabesi diye bilinir. Bilinen en eski Türkçe metinlerin önemli bir kısmı bu alfabeyle yazılmıştır.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tonyukuk_satir",
+       "move": "left"
+      },
+      {
+       "image": "yazit_runik",
+       "move": "in"
+      },
+      {
+       "image": "tonyukuk_yakin",
+       "move": "up"
       }
      ]
     },
@@ -537,7 +2366,12 @@
      "text": "[ağır] Bilge Kağan yazıtta milletine şöyle seslenir: \"Üstte gök çökmedikçe, altta yer delinmedikçe, Türk milleti, ilini ve töreni kim bozabilir? [duraksama 0.6] Ey Türk milleti, titre ve kendine dön!\"",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_kt2",
+       "move": "up"
+      },
+      {
+       "stock": "kartal",
+       "start": 0.0
       }
      ]
     },
@@ -545,7 +2379,16 @@
      "text": "Yazıtlar, Çin'e karşı bir uyarı da taşır: \"Çin milletinin sözü tatlı, ipek kumaşı yumuşak imiş. Tatlı sözle, yumuşak kumaşla aldatıp uzak milletleri öylece yaklaştırırmış.\" Bilge Kağan, halkına Ötüken'den ayrılmamasını öğütler.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tang_sancai",
+       "move": "in"
+      },
+      {
+       "image": "li_xian",
+       "move": "right"
+      },
+      {
+       "image": "yazit_kt_eski",
+       "move": "up"
       }
      ]
     },
@@ -553,14 +2396,24 @@
      "text": "[duraksama 0.6] Ve kendi hizmetini şu sözlerle özetler: \"Aç milleti doyurdum, çıplak milleti giydirdim, fakir milleti zengin kıldım, az milleti çok kıldım.\" Bu sözler, bin üç yüz yıl sonra bile Türkiye'de okul kitaplarında okunuyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_bilge",
+       "move": "in"
+      },
+      {
+       "image": "tac",
+       "move": "in"
+      },
+      {
+       "image": "yazit_gazi",
+       "move": "up"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM VIII",
-    "date": "732–735 · Orhun Yazıtları"
+    "date": "732–735 · Orhun Yazıtları",
+    "image": "yazit_kt"
    },
    "music": "tapinak"
   },
@@ -571,7 +2424,16 @@
      "text": "[sakin] Yedi yüz otuz dört yılında Bilge Kağan öldü. Çin kaynaklarına göre, Buyruk Çor adlı bir devlet adamı tarafından zehirlenmişti. Ölmeden önce suikastçıyı ve ailesini cezalandırdığı kaydedilir. Bir yıl sonra onun için de büyük bir yazıt dikildi.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "firtina2",
+       "start": 0.0
+      },
+      {
+       "image": "yazit_bilge_eski",
+       "move": "in"
+      },
+      {
+       "image": "bas_kt3",
+       "move": "in"
       }
      ]
     },
@@ -579,7 +2441,12 @@
      "text": "[hayret] Bilge Kağan'dan sonra gelen kağanlar kısa sürelerle tahtta kaldı. Saray, taht kavgalarıyla sarsıldı. Bu karışıklıktan yararlanan Uygurlar, Basmıllar ve Karluklar, yedi yüz kırk iki yılında birlikte ayaklandı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "map": "m_yikilis",
+       "transition": "dissolve"
+      },
+      {
+       "image": "tas_adam2",
+       "move": "in"
       }
      ]
     },
@@ -587,7 +2454,20 @@
      "text": "[ağır] Yedi yüz kırk dört yılında Ötüken düştü ve kağan öldürüldü. Ertesi yıl son Göktürk kağanı da öldürüldü. Bozkırın yeni efendisi, yine bir Türk boyu olan Uygurlardı. Uygurlar, Ötüken'de kendi kağanlıklarını kurdu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "karabalgasun",
+       "move": "up",
+       "label": {
+        "title": "KARABALGASUN",
+        "subtitle": "UYGUR BAŞKENTİ"
+       }
+      },
+      {
+       "stock": "bozkir",
+       "start": 20.0
+      },
+      {
+       "image": "orhon",
+       "move": "in"
       }
      ]
     },
@@ -595,14 +2475,24 @@
      "text": "[duraksama 0.6] Göktürk devleti yaklaşık iki yüz yıl yaşamıştı. Ama adı, bu devletten çok daha uzun yaşayacaktı. Çünkü \"Türk\" adı bundan sonra yalnızca bir boyun değil, büyük bir dil ve halklar ailesinin adı oldu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "irmak",
+       "start": 20.0
+      },
+      {
+       "image": "balbal",
+       "move": "in"
+      },
+      {
+       "image": "burana",
+       "move": "out"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM IX",
-    "date": "734–745 · Ötüken Düşüyor"
+    "date": "734–745 · Ötüken Düşüyor",
+    "image": "tas_adam2"
    },
    "music": "huzun"
   },
@@ -613,7 +2503,20 @@
      "text": "[sakin] Yüzyıllar boyunca bozkırdaki taşlar orada durdu. Yöre halkı onları biliyordu, ama kimse okuyamıyordu. Bin sekiz yüz seksen dokuz yılında Rus kâşif Nikolay Yadrintsev, Orhun vadisinde Kül Tigin ve Bilge Kağan yazıtlarını bilim dünyasına tanıttı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_kt_eski",
+       "move": "up"
+      },
+      {
+       "image": "yazit_cizim",
+       "move": "up"
+      },
+      {
+       "image": "radloff",
+       "move": "in",
+       "label": {
+        "title": "VASİLİY RADLOFF",
+        "subtitle": "1837–1918"
+       }
       }
      ]
     },
@@ -621,7 +2524,12 @@
      "text": "[hayret] Taşların bir yüzündeki Çince metin okunabiliyordu ve anıtların kimin için dikildiğini söylüyordu. Ama asıl yazı çözülemiyordu. Rusya'da Wilhelm Radloff, Danimarka'da ise Vilhelm Thomsen, aynı anda bu harfleri çözmeye çalışıyordu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_kt2",
+       "move": "in"
+      },
+      {
+       "image": "tonyukuk_satir",
+       "move": "left"
       }
      ]
     },
@@ -629,7 +2537,24 @@
      "text": "Bin sekiz yüz doksan üç yılının sonunda yarışı Thomsen kazandı. Thomsen önce Çince metindeki isimlerden yola çıktı. Anlatılana göre ilk okuduğu kelimeler \"Tanrı\", \"Türk\" ve \"Kül Tigin\" idi. On beş Aralık'ta buluşunu Danimarka Bilimler Akademisi'nde duyurdu.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "thomsen",
+       "move": "in",
+       "label": {
+        "title": "VILHELM THOMSEN",
+        "subtitle": "DANİMARKALI DİLBİLİMCİ"
+       }
+      },
+      {
+       "image": "yazit_runik",
+       "move": "up"
+      },
+      {
+       "image": "tonyukuk_satir",
+       "move": "left"
+      },
+      {
+       "image": "thomsen2",
+       "move": "in"
       }
      ]
     },
@@ -637,14 +2562,20 @@
      "text": "[duraksama 0.6] Böylece bin yüz yıldan uzun süredir susan taşlar yeniden konuşmaya başladı. Bugün bu yazıtlar, UNESCO Dünya Mirası listesindeki Orhun Vadisi Kültürel Peyzajı'nın bir parçası.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_kt_muze",
+       "move": "in"
+      },
+      {
+       "image": "yazit_gazi",
+       "move": "up"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM X",
-    "date": "1889–1893 · Thomsen"
+    "date": "1889–1893 · Thomsen",
+    "image": "yazit_kt_eski"
    },
    "music": "gizem"
   },
@@ -655,7 +2586,16 @@
      "text": "[sakin] Bin dokuz yüz elli sekiz yılında, Çekoslovak ve Moğol arkeologlardan oluşan bir ekip Kül Tigin'in anıt alanında kazı yaptı. Toprağın altından, beyaz mermerden yapılmış bir baş çıktı. Başlığında kanatlarını açmış bir kuş vardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bas_kt",
+       "move": "in",
+       "label": {
+        "title": "KÜL TİGİN BAŞI",
+        "subtitle": "1958 · ORHUN VADİSİ"
+       }
+      },
+      {
+       "image": "bas_kt4",
+       "move": "in"
       }
      ]
     },
@@ -663,7 +2603,12 @@
      "text": "[hayret] Bu başın Kül Tigin'i tasvir ettiği düşünülür. Eğer öyleyse, bu bize bin üç yüz yıl önce yaşamış bir Göktürk prensinin yüzünü gösteren nadir eserlerden biridir. Baş bugün Ulanbator'daki Moğolistan Ulusal Müzesi'nde sergileniyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "bas_kt2",
+       "move": "in"
+      },
+      {
+       "image": "bas_kt3",
+       "move": "in"
       }
      ]
     },
@@ -671,7 +2616,20 @@
      "text": "İki bin bir yılında, Türk ve Moğol arkeologlar Bilge Kağan'ın anıt alanında kazı yaptı. Burada iki binden fazla altın ve gümüş eser bulundu. Bunların arasında, ön yüzünde kanatlı bir kuş bulunan altın bir taç ve gümüş geyik heykelcikleri vardı.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "tac",
+       "move": "in",
+       "label": {
+        "title": "BİLGE KAĞAN HAZİNESİ",
+        "subtitle": "2001 · MOĞOLİSTAN ULUSAL TARİH MÜZESİ"
+       }
+      },
+      {
+       "image": "geyik",
+       "move": "in"
+      },
+      {
+       "image": "kemer",
+       "move": "left"
       }
      ]
     },
@@ -679,14 +2637,24 @@
      "text": "[duraksama 0.6] Ve keşifler hâlâ bitmedi. İki bin yirmi iki yılında Moğolistan'da, İlteriş Kağan'a ait olduğu düşünülen bir anıt alanı ve yazıt bulundu. On yedi kişiyle başlayan o isyanın kurucusu, belki de bin üç yüz yıl sonra kendi sesiyle konuşmaya başlıyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "testi",
+       "move": "in"
+      },
+      {
+       "stock": "bozkir_at",
+       "start": 5.0
+      },
+      {
+       "image": "tonyukuk_tek",
+       "move": "in"
       }
      ]
     }
    ],
    "card": {
     "kicker": "BÖLÜM XI",
-    "date": "1958–2022 · Kazılar"
+    "date": "1958–2022 · Kazılar",
+    "image": "tac"
    },
    "music": "derin"
   },
@@ -697,7 +2665,12 @@
      "text": "[sakin] Göktürkler, bozkırda doğup bozkırda yaşayan bir halktı. Kentleri, sarayları ya da piramitleri yoktu. Onları bugün hatırlatan şey, geride bıraktıkları birkaç taş ve o taşlara yazdıkları sözlerdir.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "stock": "irmak",
+       "start": 40.0
+      },
+      {
+       "image": "orhon",
+       "move": "in"
       }
      ]
     },
@@ -705,7 +2678,16 @@
      "text": "[ağır] Bir demirci köleden kağanlığa, elli yıllık esaretten on yedi kişilik bir isyana. Bilge Kağan bu taşları diktirirken, onları kimin okuyacağını bilmiyordu. [duraksama 0.8] Ama bin üç yüz yıl sonra, sözleri hâlâ okunuyor.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_kt",
+       "move": "up"
+      },
+      {
+       "image": "tonyukuk_aksam",
+       "move": "in"
+      },
+      {
+       "image": "bozkir_yesil",
+       "move": "in"
       }
      ]
     },
@@ -713,7 +2695,12 @@
      "text": "Anadolu'da taşa yazı yazan ilk imparatorluğun hikâyesini merak ediyorsanız, Hititlerin tam hikâyesi kanalımızda. Tarih Dosyaları'nın bir sonraki bölümünde görüşmek üzere. Kanalımıza abone olmayı unutmayın.",
      "shots": [
       {
-       "clip": "klipler/TBD.mp4"
+       "image": "yazit_bilge",
+       "move": "in"
+      },
+      {
+       "stock": "bozkir",
+       "start": 0.0
       }
      ]
     }
