@@ -31,6 +31,8 @@ Bu yolculukta bir "demirci kölenin" nasıl kağan olduğunu, İpek Yolu için B
 
 ## BÖLÜM I — ALTAY'IN DEMİRCİLERİ
 
+*Kart: BÖLÜM I · Altay'ın Demircileri · 6. yüzyıl başı · Altay Dağları*
+
 [EKRAN: Video: Altay dağları, karlı zirveler, sis · KART: BÖLÜM I]
 
 [sakin] Hikâyemiz altıncı yüzyılın başında, Altay dağlarının eteklerinde başlar. Burada, Çin kaynaklarının "Tujue" dediği bir topluluk yaşıyordu. Kendilerine ise Türk diyorlardı. Yöneten aile, Aşina adıyla bilinen bir soydu.
@@ -47,7 +49,9 @@ Ama efsanenin dışında, kaynakların üzerinde birleştiği bir gerçek daha v
 
 [duraksama 0.6] O devlet, Çinlilerin "Rouran" ya da "Juan-juan" dediği bozkır kağanlığıydı. Türk tarih kitaplarında Avarlar diye de geçer. Türkler onlara bağlıydı ve vergi olarak demir veriyorlardı. Yani güçlüydüler, ama özgür değillerdi.
 
-## BÖLÜM II — "DEMİRCİ KÖLEM"
+## BÖLÜM II — DEMİRCİ KÖLEM
+
+*Kart: BÖLÜM II · Demirci Kölem · 546–552 · Bumin Kağan*
 
 [EKRAN: Video: bozkırda at sürüsü, toz · KART: BÖLÜM II]
 
@@ -71,6 +75,8 @@ Bu hakaret her şeyi değiştirdi. Bumin, Anagui'nin elçisini öldürttü ve Ju
 
 ## BÖLÜM III — DOĞUDAN BATIYA
 
+*Kart: BÖLÜM III · Doğudan Batıya · 552–576 · Mukan ve İstemi*
+
 [EKRAN: Video: Orhun vadisi, ırmak · KART: BÖLÜM III]
 
 [sakin] Bumin'in ölümünden sonra devleti ikiye ayrılmış bir düzenle yönetildi. Doğuda, Ötüken denen kutsal ormanlık dağların çevresinde büyük kağan oturuyordu. Batıda ise Bumin'in kardeşi İstemi, "yabgu" unvanıyla batı topraklarını yönetiyordu.
@@ -88,6 +94,8 @@ Yalnızca birkaç on yıl içinde Göktürk toprakları Kore yakınlarından Kar
 [duraksama 0.6] Göktürkler mezarlarının yanına balbal denen taşlar dikerdi. Bu taşların, ölen kişinin hayattayken yendiği düşmanları temsil ettiğine inanılır. Bazı mezarların önünde, bozkıra doğru uzanan yüzlerce balbal sırası bulunmuştur.
 
 ## BÖLÜM IV — İPEK İÇİN BİZANS'A
+
+*Kart: BÖLÜM IV · İpek İçin Bizans'a · 568–569 · İpek Yolu*
 
 [EKRAN: Commons: Afrasiyab duvar resmi, Semerkant · KART: BÖLÜM IV]
 
@@ -111,6 +119,8 @@ Menandros'a göre İstemi ikinci bir elçilik daha gönderdi. Bu kez elçilerin 
 
 ## BÖLÜM V — BÖLÜNME VE ESARET
 
+*Kart: BÖLÜM V · Bölünme ve Esaret · 582–682 · Tang Hâkimiyeti*
+
 [EKRAN: Video: kararan gökyüzü, bozkır · KART: BÖLÜM V]
 
 [sakin] Ama bu büyük imparatorluğun zayıf bir noktası vardı. Tahtın kime geçeceğine dair kesin bir kural yoktu. Kağanın kardeşleri, oğulları ve yeğenleri, tahtta hak iddia edebiliyordu. Bu da her ölümden sonra yeni bir taht kavgası demekti.
@@ -132,6 +142,8 @@ Menandros'a göre İstemi ikinci bir elçilik daha gönderdi. Bu kez elçilerin 
 Türk geleneğinde bu dönemden bir isim, bir direniş sembolü olarak yaşar: Kürşad. Çin kaynakları altı yüz otuz dokuz yılında, Aşina soyundan bir prensin, imparatorun yazlık sarayına baskın düzenlediğini anlatır. Baskın başarısız oldu. Kürşad adı ve kırk yiğit hikâyesi ise büyük ölçüde sonraki dönemlerin anlatısıdır.
 
 ## BÖLÜM VI — ON YEDİ KİŞİYLE
+
+*Kart: BÖLÜM VI · On Yedi Kişiyle · 682 · İkinci Kağanlık*
 
 [EKRAN: Video: şafak, bozkırda tek atlı · KART: BÖLÜM VI]
 
@@ -155,6 +167,8 @@ Kutluk'un yanında, Çin'de yetişmiş bilge bir danışman vardı: Tonyukuk. Ke
 
 ## BÖLÜM VII — İKİ KARDEŞ
 
+*Kart: BÖLÜM VII · İki Kardeş · 716–731 · Bilge ve Kül Tigin*
+
 [EKRAN: Commons: Kül Tigin büstü, profil · KART: BÖLÜM VII]
 
 [sakin] Kapgan'ın ölümünden sonra tahtı, İlteriş'in iki oğlu ele geçirdi. Ağabey Bilge, kağan oldu. Küçük kardeş Kül Tigin, ordunun başına geçti. Yaşlı Tonyukuk da Bilge Kağan'ın danışmanı olarak yeniden saraydaydı.
@@ -172,6 +186,8 @@ Bilge Kağan, Tonyukuk'un öğüdüyle Çin'le barış yaptı ve iki ülke aras�
 [duraksama 0.6] Çin kaynaklarına göre Tonyukuk'un gerekçesi şuydu: Türkler sayıca Çinlilerin yüzde biri bile değildi. Güçleri, hareket edebilmelerinden geliyordu. Kentlere kapanırlarsa, bir yenilgide kaçacak yerleri kalmazdı.
 
 ## BÖLÜM VIII — TAŞA YAZILAN SÖZLER
+
+*Kart: BÖLÜM VIII · Taşa Yazılan Sözler · 732–735 · Orhun Yazıtları*
 
 [EKRAN: Commons: Kül Tigin yazıtı, tam boy · KART: BÖLÜM VIII]
 
@@ -199,6 +215,8 @@ Yazıtlar, Çin'e karşı bir uyarı da taşır: "Çin milletinin sözü tatlı,
 
 ## BÖLÜM IX — YIKILIŞ
 
+*Kart: BÖLÜM IX · Yıkılış · 734–745 · Ötüken Düşüyor*
+
 [EKRAN: Video: bozkırda fırtına bulutları · KART: BÖLÜM IX]
 
 [sakin] Yedi yüz otuz dört yılında Bilge Kağan öldü. Çin kaynaklarına göre, Buyruk Çor adlı bir devlet adamı tarafından zehirlenmişti. Ölmeden önce suikastçıyı ve ailesini cezalandırdığı kaydedilir. Bir yıl sonra onun için de büyük bir yazıt dikildi.
@@ -217,6 +235,8 @@ Yazıtlar, Çin'e karşı bir uyarı da taşır: "Çin milletinin sözü tatlı,
 
 ## BÖLÜM X — TAŞLARIN SIRRI
 
+*Kart: BÖLÜM X · Taşların Sırrı · 1889–1893 · Thomsen*
+
 [EKRAN: Commons: Yadrintsev'in fotoğrafı · KART: BÖLÜM X]
 
 [sakin] Yüzyıllar boyunca bozkırdaki taşlar orada durdu. Yöre halkı onları biliyordu, ama kimse okuyamıyordu. Bin sekiz yüz seksen dokuz yılında Rus kâşif Nikolay Yadrintsev, Orhun vadisinde Kül Tigin ve Bilge Kağan yazıtlarını bilim dünyasına tanıttı.
@@ -234,6 +254,8 @@ Bin sekiz yüz doksan üç yılının sonunda yarışı Thomsen kazandı. Thomse
 [duraksama 0.6] Böylece bin yüz yıldan uzun süredir susan taşlar yeniden konuşmaya başladı. Bugün bu yazıtlar, UNESCO Dünya Mirası listesindeki Orhun Vadisi Kültürel Peyzajı'nın bir parçası.
 
 ## BÖLÜM XI — TOPRAĞIN ALTINDAKİ HAZİNE
+
+*Kart: BÖLÜM XI · Toprağın Altındaki Hazine · 1958–2022 · Kazılar*
 
 [EKRAN: Commons: Kül Tigin büstü, ön cephe · KART: BÖLÜM XI]
 

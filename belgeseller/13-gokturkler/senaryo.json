@@ -1,0 +1,676 @@
+{
+ "slug": "13-gokturkler",
+ "title": "Göktürklerin Tam Hikâyesi | Türk Adının Taşa Yazıldığı İmparatorluk",
+ "description": "Altay dağlarında demircilikle tanınan küçük bir boy, birkaç on yıl içinde Kore yakınlarından Karadeniz'in kuzeyine uzanan bir imparatorluk kurdu. Ve kendi hikâyesini, kendi dilinde taşa yazdı.\n\nBu belgeselde Bumin Kağan'a söylenen \"demirci kölem\" hakaretinden İl Kağan unvanına, İstemi'nin İpek Yolu için Bizans'a gönderdiği elçilerden elli yıllık Tang esaretine, İlteriş Kağan'ın on yedi kişiyle başlattığı isyandan Bilge Kağan, Kül Tigin ve Tonyukuk'a, Orhun Yazıtları'nın Vilhelm Thomsen tarafından çözülmesinden Bilge Kağan hazinesine kadar Göktürklerin tam hikâyesini gerçek görüntüler eşliğinde anlatıyoruz. Tartışmalı bilgiler anlatımda öyle belirtilmiştir.\n\nHititler → https://youtu.be/ibuMFDr7rmI · Antik Mısır → https://youtu.be/Ns-ozDX_Y6g · Tutankamon → https://youtu.be/h8gGwvz7FV4 · Göbeklitepe → https://youtu.be/kKpQtDASBU0",
+ "tags": [
+  "göktürkler",
+  "göktürk",
+  "göktürkler belgesel",
+  "göktürk tarihi",
+  "orhun yazıtları",
+  "bilge kağan",
+  "kül tigin",
+  "tonyukuk",
+  "bumin kağan",
+  "türk tarihi",
+  "eski türkler",
+  "ötüken",
+  "tarih belgeseli",
+  "belgesel",
+  "türkçe belgesel"
+ ],
+ "hashtags": [
+  "#Göktürkler",
+  "#OrhunYazıtları",
+  "#TürkTarihi",
+  "#Belgesel",
+  "#Tarih"
+ ],
+ "ai_disclosure": "Bazı sahnelerde yapay zekâ ile üretilmiş temsili canlandırmalar kullanılmıştır; bu sahneler videoda \"Temsili canlandırma\" olarak işaretlidir.",
+ "sources": [
+  "Talat Tekin, Orhon Yazıtları (TDK, 1988)",
+  "Vilhelm Thomsen, Inscriptions de l'Orkhon déchiffrées (1896)",
+  "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)",
+  "Ahmet Taşağıl, Gök-Türkler I–III (TTK, 1995–2004)",
+  "Denis Sinor (ed.), The Cambridge History of Early Inner Asia (1990)",
+  "R. C. Blockley, The History of Menander the Guardsman (1985)",
+  "Liu Mau-tsai, Die chinesischen Nachrichten zur Geschichte der Ost-Türken (1958)",
+  "TİKA, Bilge Kağan Anıt Alanı Kazı Raporu (2001–2003)"
+ ],
+ "tts_model": "eleven_v4",
+ "voice_id": "mF7tIc9VLrznhGooGjaT",
+ "voice_settings": {
+  "stability": 0.55,
+  "similarity_boost": 0.8,
+  "style": 0.1,
+  "use_speaker_boost": true
+ },
+ "kesme_birlestir": true,
+ "pronunciations": {
+  "Juan-juan": "Cuan-cuan",
+  "Anagui": "Anagu-i",
+  "Tujue": "Tu-cüe",
+  "Wei": "Vey",
+  "Maniakh": "Maniyah",
+  "Zemarkhos": "Zemarhos",
+  "Thomsen": "Tomsen",
+  "Wilhelm": "Vilhelm",
+  "Radloff": "Radlof",
+  "UNESCO": "Unesko"
+ },
+ "ilk_yorum": "Bilge Kağan'ın yazıtlarındaki sözlerden hangisi sizi en çok etkiledi? Göktürklerden sonra hangi Türk devletinin hikâyesini görmek istersiniz? Yorumlarda konuşalım.\n\n🔔 Hititlerin ve Antik Mısır'ın tam hikâyesi kanalımızda; serinin sıradaki bölümü için abone olun.",
+ "kurgu": {
+  "gecis": "dissolve",
+  "ton_esitle": 0.5,
+  "bolum_sonu": 3.5,
+  "bolum_karartma": 2.0
+ },
+ "music_sources": {
+  "gizem": {
+   "commons": "File:Heart of Nowhere (MacLeod, Kevin) (ISRC USUAN1400045).oga"
+  },
+  "agir": {
+   "commons": "File:Earth Prelude (MacLeod, Kevin) (ISRC USUAN1100247).oga"
+  },
+  "karanlik": {
+   "commons": "File:Kevin MacLeod - Ritual.ogg"
+  },
+  "huzun": {
+   "commons": "File:Kevin MacLeod - 06 - Impact Lento.ogg"
+  },
+  "tapinak": {
+   "commons": "File:Kevin MacLeod - Temple of the Manes.ogg"
+  },
+  "ses": {
+   "commons": "File:The Voices (MacLeod, Kevin) (ISRC USUAN1100046).oga"
+  },
+  "derin": {
+   "commons": "File:Kevin MacLeod - Silver Blue Light.ogg"
+  }
+ },
+ "images": {},
+ "thumbnails": [],
+ "stock": {},
+ "films": {},
+ "maps": {},
+ "chapters": [
+  {
+   "title": "Giriş",
+   "paragraphs": [
+    {
+     "text": "[sakin] Moğolistan, bin sekiz yüz seksen dokuz yılı. Orhun ırmağının vadisinde bir Rus kâşif, bozkırın ortasında dikilmiş dev taş levhaların önünde duruyor. Taşların bir yüzünde Çince bir yazı var. Ama öteki yüzleri, kimsenin okuyamadığı tuhaf işaretlerle dolu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Dört yıl sonra Danimarkalı bir dilbilimci bu işaretleri çözdüğünde, dünya bu taşların bin yüz yıldan uzun bir süredir neyi beklediğini öğrendi. Taşlar Türkçe konuşuyordu. Ve üzerinde, \"Türk\" adı bir devletin adı olarak yazılıydı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bu taşları diktiren insanlar, Göktürklerdi. Demircilikle tanınan küçük bir boydan çıkıp, Kore yakınlarından Karadeniz'in kuzeyine kadar uzanan bir imparatorluk kurdular. [duraksama 0.6] Ve kendi hikâyelerini, kendi dillerinde, taşa yazdılar.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bu yolculukta bir \"demirci kölenin\" nasıl kağan olduğunu, İpek Yolu için Bizans'a giden elçileri, elli yıllık bir esareti ve on yedi kişiyle başlayan bir isyanı göreceğiz. [duraksama 0.6] Ve bozkırdaki taşların sırrının nasıl çözüldüğünü anlatacağız.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "music": "gizem"
+  },
+  {
+   "title": "Altay'ın Demircileri",
+   "paragraphs": [
+    {
+     "text": "[sakin] Hikâyemiz altıncı yüzyılın başında, Altay dağlarının eteklerinde başlar. Burada, Çin kaynaklarının \"Tujue\" dediği bir topluluk yaşıyordu. Kendilerine ise Türk diyorlardı. Yöneten aile, Aşina adıyla bilinen bir soydu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Çin kroniklerinde bu soyun kökenine dair bir efsane anlatılır. Bir savaşta bütün halkı öldürülen tek bir çocuğu, bir dişi kurt bulup büyütür. Kurdun doğurduğu on oğuldan biri, Aşina soyunun atası olur. Göktürk sancaklarında altın bir kurt başı bulunduğu da kaydedilmiştir.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Ama efsanenin dışında, kaynakların üzerinde birleştiği bir gerçek daha vardır. Türkler, Altay'ın demir yataklarını işleyen usta demircilerdi. Ve bu demiri, kendilerinden çok daha güçlü bir bozkır devleti için dövüyorlardı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[duraksama 0.6] O devlet, Çinlilerin \"Rouran\" ya da \"Juan-juan\" dediği bozkır kağanlığıydı. Türk tarih kitaplarında Avarlar diye de geçer. Türkler onlara bağlıydı ve vergi olarak demir veriyorlardı. Yani güçlüydüler, ama özgür değillerdi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM I",
+    "date": "6. yüzyıl başı · Altay Dağları"
+   },
+   "music": "derin"
+  },
+  {
+   "title": "Demirci Kölem",
+   "paragraphs": [
+    {
+     "text": "[sakin] Beş yüz kırk altı yılında, Türklerin başında Bumin adında bir bey vardı. O yıl Türkler, efendileri Juan-juanlara karşı ayaklanmak üzere olan büyük bir boy birliğini yolda durdurdu ve dağıttı. Bumin bu hizmetin karşılığını istemeye karar verdi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Juan-juan kağanı Anagui'ye bir elçi gönderdi ve kağanın kızlarından biriyle evlenmek istedi. Kaynaklara göre Anagui'nin cevabı çok sertti: \"Sen benim demirci kölemsin. Bu sözü söylemeye nasıl cüret edersin?\"",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bu hakaret her şeyi değiştirdi. Bumin, Anagui'nin elçisini öldürttü ve Juan-juanlarla bağını kopardı. Ardından güneydeki Çin devleti Batı Wei ile ittifak kurdu. Beş yüz elli bir yılında Batı Wei sarayından bir prensesle evlendi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[ağır] Beş yüz elli iki yılının başında Türkler, Juan-juan ordusunu ağır bir yenilgiye uğrattı. Anagui kendini öldürdü. Bumin, \"İl Kağan\" unvanını aldı. Bir zamanlar demirci köle denen adam, artık bozkırın efendisiydi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[duraksama 0.6] Ama Bumin bu zaferin tadını uzun süre çıkaramadı. Aynı yıl öldü. Yüz seksen yıl sonra yazılan Orhun yazıtları, onu atalarından biri olarak anar: \"Üstte mavi gök, altta yağız yer kılındığında, ikisinin arasında insanoğlu kılınmış. İnsanoğlunun üzerine atalarım Bumin Kağan, İstemi Kağan tahta oturmuş.\"",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM II",
+    "date": "546–552 · Bumin Kağan"
+   },
+   "music": "agir"
+  },
+  {
+   "title": "Doğudan Batıya",
+   "paragraphs": [
+    {
+     "text": "[sakin] Bumin'in ölümünden sonra devleti ikiye ayrılmış bir düzenle yönetildi. Doğuda, Ötüken denen kutsal ormanlık dağların çevresinde büyük kağan oturuyordu. Batıda ise Bumin'in kardeşi İstemi, \"yabgu\" unvanıyla batı topraklarını yönetiyordu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Bumin'in oğlu Mukan Kağan, yirmi yıla yakın hüküm sürdü ve kalan Juan-juanları dağıttı. Batıda İstemi, İran'daki Sasani İmparatorluğu ile birleşip Orta Asya'nın güçlü devleti Akhunları yıktı. Akhun toprakları, iki imparatorluk arasında paylaşıldı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Yalnızca birkaç on yıl içinde Göktürk toprakları Kore yakınlarından Karadeniz'in kuzeyine kadar uzandı. Bu, o zamana kadar bozkırda kurulmuş en büyük imparatorluklardan biriydi. Ve İpek Yolu'nun en önemli kısmı, artık Türklerin elindeydi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[duraksama 0.6] Göktürkler mezarlarının yanına balbal denen taşlar dikerdi. Bu taşların, ölen kişinin hayattayken yendiği düşmanları temsil ettiğine inanılır. Bazı mezarların önünde, bozkıra doğru uzanan yüzlerce balbal sırası bulunmuştur.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM III",
+    "date": "552–576 · Mukan ve İstemi"
+   },
+   "music": "tapinak"
+  },
+  {
+   "title": "İpek İçin Bizans'a",
+   "paragraphs": [
+    {
+     "text": "[sakin] Göktürk ülkesinde ticareti büyük ölçüde Soğdlular yürütüyordu. Semerkant ve Buhara çevresinden gelen bu tüccarlar, İpek Yolu'nun en usta kervancılarıydı. Göktürkler için ipek, en değerli ticaret malıydı. Ama bu ipeği satacak bir pazar gerekiyordu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] İstemi, Maniakh adında bir Soğdlu elçiyi İran'a gönderdi ve ipeğin İran'da satılmasına izin istedi. Bizanslı tarihçi Menandros'a göre Sasani kralı ipeği satın aldı ve elçilerin gözü önünde yaktırdı. Mesaj açıktı: İran, Türk ipeğini istemiyordu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Menandros'a göre İstemi ikinci bir elçilik daha gönderdi. Bu kez elçilerin çoğu, yemeklerine katılan zehirle öldürüldü. İran'da ise elçilerin sıcağa dayanamayıp öldüğü söylendi. Göktürklerle Sasaniler arasındaki dostluk böylece sona erdi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Maniakh bu kez başka bir yol önerdi: İpek, İran'ı atlayıp doğrudan Bizans'a satılmalıydı. Beş yüz altmış sekiz yılında bir Türk elçiliği Konstantinopolis'e ulaştı ve İmparator İkinci Justinus'la görüştü. Bizans, Türklerle ittifak kurmayı kabul etti.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[duraksama 0.6] Ertesi yıl Bizanslı elçi Zemarkhos, aylar süren bir yolculuktan sonra İstemi'nin otağına vardı. Menandros, Zemarkhos'un anlattıklarını aktarır: altın bir taht, ipek perdelerle süslü çadırlar ve altın kaplar. Bozkırın ortasında, bir Bizanslıyı bile şaşırtan bir zenginlik.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM IV",
+    "date": "568–569 · İpek Yolu"
+   },
+   "music": "gizem"
+  },
+  {
+   "title": "Bölünme ve Esaret",
+   "paragraphs": [
+    {
+     "text": "[sakin] Ama bu büyük imparatorluğun zayıf bir noktası vardı. Tahtın kime geçeceğine dair kesin bir kural yoktu. Kağanın kardeşleri, oğulları ve yeğenleri, tahtta hak iddia edebiliyordu. Bu da her ölümden sonra yeni bir taht kavgası demekti.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Bu sırada Çin'de, ülkeyi yeniden birleştiren Sui hanedanı güçleniyordu. Sui sarayı, Türk beyleri arasındaki anlaşmazlıkları ustalıkla körükledi. Beş yüz seksen iki yılı civarında imparatorluk, Doğu ve Batı olmak üzere fiilen ikiye bölündü.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[ağır] Altı yüz otuz yılında, Doğu Göktürk Kağanlığı'nın son kağanı İllig, Çin'in yeni hanedanı Tang'in ordusuna yenildi ve esir alındı. Doğu Göktürk devleti yıkıldı. Türk beyleri Çin unvanları aldı, Türk boyları Çin'e bağlandı. Bu dönem, elli yıldan fazla sürecekti.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[duraksama 0.6] Yıllar sonra yazılan Orhun yazıtları bu dönemi acı bir dille anlatır: \"Bey olacak oğulların Çin milletine kul oldu. Hanım olacak kızların cariye oldu. Türk beyleri Türk adını bıraktı.\"",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Türk geleneğinde bu dönemden bir isim, bir direniş sembolü olarak yaşar: Kürşad. Çin kaynakları altı yüz otuz dokuz yılında, Aşina soyundan bir prensin, imparatorun yazlık sarayına baskın düzenlediğini anlatır. Baskın başarısız oldu. Kürşad adı ve kırk yiğit hikâyesi ise büyük ölçüde sonraki dönemlerin anlatısıdır.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM V",
+    "date": "582–682 · Tang Hâkimiyeti"
+   },
+   "music": "karanlik"
+  },
+  {
+   "title": "On Yedi Kişiyle",
+   "paragraphs": [
+    {
+     "text": "[sakin] Altı yüz seksen iki yılında, Aşina soyundan Kutluk adında bir bey, Çin'e karşı ayaklandı. Yanında ilk başta yalnızca bir avuç adam vardı. Kül Tigin yazıtı bu başlangıcı yıllar sonra şöyle anlatacaktı:",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] \"Babam kağan on yedi erle dışarı çıkmış. Dışarı yürüyor diye duyunca, şehirdekiler dağa çıkmış, dağdakiler inmiş. Toplanıp yetmiş er olmuşlar. Tanrı güç verdiği için babamın askerleri kurt gibiymiş, düşmanları koyun gibiymiş. Yedi yüz er olmuşlar.\"",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Kutluk'un yanında, Çin'de yetişmiş bilge bir danışman vardı: Tonyukuk. Kendi yazıtında kendini şöyle tanıtır: \"Bilge Tonyukuk ben kendim, Çin ilinde yetiştim.\" Tonyukuk, Çin'i içeriden tanıyan bir devlet adamıydı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[ağır] Kutluk, \"İlteriş Kağan\" unvanını aldı. Yani \"ili, yani devleti yeniden toplayan kağan\". Yazıta göre kırk yedi sefer yaptı, yirmi savaşa girdi. Türkler Ötüken'e döndü. Böylece İkinci Göktürk Kağanlığı kuruldu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[duraksama 0.6] İlteriş'in ölümünden sonra tahta kardeşi Kapgan Kağan geçti. Kapgan yirmi yıldan uzun hüküm sürdü ve devleti en geniş sınırlarına ulaştırdı. Ama sert yönetimi pek çok boyu küstürdü. Yedi yüz on altı yılında bir sefer dönüşü pusuya düşürülüp öldürüldü.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM VI",
+    "date": "682 · İkinci Kağanlık"
+   },
+   "music": "agir"
+  },
+  {
+   "title": "İki Kardeş",
+   "paragraphs": [
+    {
+     "text": "[sakin] Kapgan'ın ölümünden sonra tahtı, İlteriş'in iki oğlu ele geçirdi. Ağabey Bilge, kağan oldu. Küçük kardeş Kül Tigin, ordunun başına geçti. Yaşlı Tonyukuk da Bilge Kağan'ın danışmanı olarak yeniden saraydaydı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Bilge Kağan'ın dönemi, Göktürklerin ikinci altın çağı oldu. Kül Tigin'in ve Bilge Kağan'ın yazıtları, kardeşlerin yıllarca süren seferlerini tek tek sayar. Kül Tigin'in hangi savaşta hangi atına bindiği bile yazılıdır: Bir savaşta \"Boz atına binip saldırdı\", bir başkasında \"Ak atına bindi.\"",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bilge Kağan, Tonyukuk'un öğüdüyle Çin'le barış yaptı ve iki ülke arasında at ve ipek ticareti başladı. Kaynaklara göre Bilge Kağan bir ara kentler kurmak ve Budist tapınakları yaptırmak istedi. Tonyukuk ise buna karşı çıktı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[duraksama 0.6] Çin kaynaklarına göre Tonyukuk'un gerekçesi şuydu: Türkler sayıca Çinlilerin yüzde biri bile değildi. Güçleri, hareket edebilmelerinden geliyordu. Kentlere kapanırlarsa, bir yenilgide kaçacak yerleri kalmazdı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM VII",
+    "date": "716–731 · Bilge ve Kül Tigin"
+   },
+   "music": "derin"
+  },
+  {
+   "title": "Taşa Yazılan Sözler",
+   "paragraphs": [
+    {
+     "text": "[sakin] Yedi yüz otuz bir yılında Kül Tigin öldü. Bilge Kağan, kardeşi için büyük bir anıt yaptırdı. Ertesi yıl anıtın önüne, üzerinde Türkçe ve Çince yazılar bulunan dev bir taş dikildi. Bu taş bugün Kül Tigin yazıtı diye bilinir.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Yazıtta Bilge Kağan, Çin imparatorundan usta ressamlar ve taş ustaları istediğini, imparatorun da onları gönderdiğini anlatır. Yazıtın bir yüzündeki Çince metni, Çin imparatoru yazdırmıştı. Türkçe yazıyı ise Kül Tigin'in yeğeni Yollug Tigin yazdı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Yazıtlarda kullanılan alfabe, otuz sekiz civarında harften oluşur ve sağdan sola okunur. Bugün Göktürk alfabesi ya da Orhun alfabesi diye bilinir. Bilinen en eski Türkçe metinlerin önemli bir kısmı bu alfabeyle yazılmıştır.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[ağır] Bilge Kağan yazıtta milletine şöyle seslenir: \"Üstte gök çökmedikçe, altta yer delinmedikçe, Türk milleti, ilini ve töreni kim bozabilir? [duraksama 0.6] Ey Türk milleti, titre ve kendine dön!\"",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Yazıtlar, Çin'e karşı bir uyarı da taşır: \"Çin milletinin sözü tatlı, ipek kumaşı yumuşak imiş. Tatlı sözle, yumuşak kumaşla aldatıp uzak milletleri öylece yaklaştırırmış.\" Bilge Kağan, halkına Ötüken'den ayrılmamasını öğütler.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[duraksama 0.6] Ve kendi hizmetini şu sözlerle özetler: \"Aç milleti doyurdum, çıplak milleti giydirdim, fakir milleti zengin kıldım, az milleti çok kıldım.\" Bu sözler, bin üç yüz yıl sonra bile Türkiye'de okul kitaplarında okunuyor.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM VIII",
+    "date": "732–735 · Orhun Yazıtları"
+   },
+   "music": "tapinak"
+  },
+  {
+   "title": "Yıkılış",
+   "paragraphs": [
+    {
+     "text": "[sakin] Yedi yüz otuz dört yılında Bilge Kağan öldü. Çin kaynaklarına göre, Buyruk Çor adlı bir devlet adamı tarafından zehirlenmişti. Ölmeden önce suikastçıyı ve ailesini cezalandırdığı kaydedilir. Bir yıl sonra onun için de büyük bir yazıt dikildi.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Bilge Kağan'dan sonra gelen kağanlar kısa sürelerle tahtta kaldı. Saray, taht kavgalarıyla sarsıldı. Bu karışıklıktan yararlanan Uygurlar, Basmıllar ve Karluklar, yedi yüz kırk iki yılında birlikte ayaklandı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[ağır] Yedi yüz kırk dört yılında Ötüken düştü ve kağan öldürüldü. Ertesi yıl son Göktürk kağanı da öldürüldü. Bozkırın yeni efendisi, yine bir Türk boyu olan Uygurlardı. Uygurlar, Ötüken'de kendi kağanlıklarını kurdu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[duraksama 0.6] Göktürk devleti yaklaşık iki yüz yıl yaşamıştı. Ama adı, bu devletten çok daha uzun yaşayacaktı. Çünkü \"Türk\" adı bundan sonra yalnızca bir boyun değil, büyük bir dil ve halklar ailesinin adı oldu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM IX",
+    "date": "734–745 · Ötüken Düşüyor"
+   },
+   "music": "huzun"
+  },
+  {
+   "title": "Taşların Sırrı",
+   "paragraphs": [
+    {
+     "text": "[sakin] Yüzyıllar boyunca bozkırdaki taşlar orada durdu. Yöre halkı onları biliyordu, ama kimse okuyamıyordu. Bin sekiz yüz seksen dokuz yılında Rus kâşif Nikolay Yadrintsev, Orhun vadisinde Kül Tigin ve Bilge Kağan yazıtlarını bilim dünyasına tanıttı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Taşların bir yüzündeki Çince metin okunabiliyordu ve anıtların kimin için dikildiğini söylüyordu. Ama asıl yazı çözülemiyordu. Rusya'da Wilhelm Radloff, Danimarka'da ise Vilhelm Thomsen, aynı anda bu harfleri çözmeye çalışıyordu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Bin sekiz yüz doksan üç yılının sonunda yarışı Thomsen kazandı. Thomsen önce Çince metindeki isimlerden yola çıktı. Anlatılana göre ilk okuduğu kelimeler \"Tanrı\", \"Türk\" ve \"Kül Tigin\" idi. On beş Aralık'ta buluşunu Danimarka Bilimler Akademisi'nde duyurdu.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[duraksama 0.6] Böylece bin yüz yıldan uzun süredir susan taşlar yeniden konuşmaya başladı. Bugün bu yazıtlar, UNESCO Dünya Mirası listesindeki Orhun Vadisi Kültürel Peyzajı'nın bir parçası.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM X",
+    "date": "1889–1893 · Thomsen"
+   },
+   "music": "gizem"
+  },
+  {
+   "title": "Toprağın Altındaki Hazine",
+   "paragraphs": [
+    {
+     "text": "[sakin] Bin dokuz yüz elli sekiz yılında, Çekoslovak ve Moğol arkeologlardan oluşan bir ekip Kül Tigin'in anıt alanında kazı yaptı. Toprağın altından, beyaz mermerden yapılmış bir baş çıktı. Başlığında kanatlarını açmış bir kuş vardı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[hayret] Bu başın Kül Tigin'i tasvir ettiği düşünülür. Eğer öyleyse, bu bize bin üç yüz yıl önce yaşamış bir Göktürk prensinin yüzünü gösteren nadir eserlerden biridir. Baş bugün Ulanbator'daki Moğolistan Ulusal Müzesi'nde sergileniyor.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "İki bin bir yılında, Türk ve Moğol arkeologlar Bilge Kağan'ın anıt alanında kazı yaptı. Burada iki binden fazla altın ve gümüş eser bulundu. Bunların arasında, ön yüzünde kanatlı bir kuş bulunan altın bir taç ve gümüş geyik heykelcikleri vardı.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[duraksama 0.6] Ve keşifler hâlâ bitmedi. İki bin yirmi iki yılında Moğolistan'da, İlteriş Kağan'a ait olduğu düşünülen bir anıt alanı ve yazıt bulundu. On yedi kişiyle başlayan o isyanın kurucusu, belki de bin üç yüz yıl sonra kendi sesiyle konuşmaya başlıyor.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "card": {
+    "kicker": "BÖLÜM XI",
+    "date": "1958–2022 · Kazılar"
+   },
+   "music": "derin"
+  },
+  {
+   "title": "Kapanış",
+   "paragraphs": [
+    {
+     "text": "[sakin] Göktürkler, bozkırda doğup bozkırda yaşayan bir halktı. Kentleri, sarayları ya da piramitleri yoktu. Onları bugün hatırlatan şey, geride bıraktıkları birkaç taş ve o taşlara yazdıkları sözlerdir.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "[ağır] Bir demirci köleden kağanlığa, elli yıllık esaretten on yedi kişilik bir isyana. Bilge Kağan bu taşları diktirirken, onları kimin okuyacağını bilmiyordu. [duraksama 0.8] Ama bin üç yüz yıl sonra, sözleri hâlâ okunuyor.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    },
+    {
+     "text": "Anadolu'da taşa yazı yazan ilk imparatorluğun hikâyesini merak ediyorsanız, Hititlerin tam hikâyesi kanalımızda. Tarih Dosyaları'nın bir sonraki bölümünde görüşmek üzere. Kanalımıza abone olmayı unutmayın.",
+     "shots": [
+      {
+       "clip": "klipler/TBD.mp4"
+      }
+     ]
+    }
+   ],
+   "music": "huzun"
+  }
+ ]
+}
