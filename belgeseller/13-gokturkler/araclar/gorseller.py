@@ -12,7 +12,7 @@ IMAGES = {
     "yazit_kt": {"commons": "File:Kultigin Monument of Orkhon Inscriptions.jpeg", **W},
     "yazit_kt_muze": {"commons": "File:Kultegin.jpg", **W},
     "yazit_kt_eski": {"commons": "File:Kultegin monument Mongolia.JPG", **W},
-    "yazit_kt2": {"commons": "File:Monument to Kultegin 01.jpg", **W},
+    "yazit_kt2": {"commons": "File:Monument to Kultegin 02.jpg", **W},
     "yazit_kopya": {"commons": "File:Turkic Stele of Koltegin, Replica (34902007803).jpg", **W},
     "yazit_runik": {"commons": "File:Астана, нацмузей, стела.jpg", **W},
     "yazit_bilge": {"commons": "File:Stella of Bilge Kagan 01.jpg", **W},
