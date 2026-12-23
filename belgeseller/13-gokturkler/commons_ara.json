@@ -1,35 +1,104 @@
 {
- "kultigin": "Kultigin filetype:bitmap",
- "kul_tegin": "Kül Tegin filetype:bitmap",
- "kultegin": "Kultegin filetype:bitmap",
- "orkhon_ins": "Orkhon inscription filetype:bitmap",
- "orkhon_ins2": "Orkhon inscriptions monument",
- "hosho": "Khöshöö Tsaidam filetype:bitmap",
- "hosho2": "Hosho Tsaidam",
- "bilge": "Bilge Kagan filetype:bitmap",
- "bilge2": "Bilge Khan monument",
- "tonyukuk": "Tonyukuk filetype:bitmap",
- "tonyukuk2": "Tonyukuk stele Mongolia",
- "orhon_vadi": "Orkhon Valley Cultural Landscape",
- "orhon_selale": "Orkhon waterfall",
- "hangay": "Khangai Mountains",
- "gokturk": "Göktürk filetype:bitmap",
- "turk_kaganlik": "Turkic Khaganate artifact",
- "runik": "Old Turkic alphabet inscription stone",
- "turk_heykel": "Turkic stone statue",
- "afrasiyab": "Afrasiyab mural",
- "afrasiyab2": "Afrasiab ambassadors Samarkand",
- "sogd": "Sogdian wall painting",
- "tang_at": "Tang dynasty sancai horse",
- "tang_atli": "Tang dynasty tomb figure rider",
- "zhanghuai": "Zhanghuai tomb envoys",
- "taizong": "Tang Taizong",
- "husrev": "Khosrow I Anushirvan coin",
- "sasani_tabak": "Sasanian silver plate hunting",
- "radlov": "Radlov",
- "yadrintsev": "Yadrintsev",
- "mogol_muze": "National Museum of Mongolia Ulaanbaatar",
- "bozkir": "Mongolian steppe",
- "ordubalik": "Ordu-Baliq ruins",
- "teodos": "Theodosian Walls Istanbul"
+ "yazit": [
+  "File:Kultigin Monument of Orkhon Inscriptions.jpeg",
+  "File:Kultegin.jpg",
+  "File:Kultegin monument Mongolia.JPG",
+  "File:Stella of Bilge Kagan 01.jpg",
+  "File:Turkic Stele of Koltegin, Replica (34902007803).jpg",
+  "File:Bilge Tonyukuk - Orkhon Inscriptions.jpeg",
+  "File:TonyukukStele.jpg",
+  "File:Gok turk Epigraph Copy in Gazi University Ankara.jpg",
+  "File:Bilge Kağan yazıtının Ege Üniversitesi'nin bahçesinde bulunan kopyası.jpg"
+ ],
+ "tonyukuk": [
+  "File:TonyukukInscriptions (2).jpg",
+  "File:TonyukukInscriptions (3).jpg",
+  "File:TonyukukInscriptions (9).jpg",
+  "File:TonyukukInscriptions (11).jpg",
+  "File:TonyukukInscriptions (12).jpg",
+  "File:TonyukukInscriptions (13).jpg",
+  "File:Tonyukuk inscription in the Rami library.jpg",
+  "File:Tonyukuk Inscription.png"
+ ],
+ "bust": [
+  "File:Kul-tegin head (2023-03-07) 01.jpg",
+  "File:Kul-tegin head (2023-03-07) 02.jpg",
+  "File:Turkic Head of Koltegin Statue (35324303410).jpg"
+ ],
+ "hazine": [
+  "File:Crown National History Museum of Mongolia.jpg",
+  "File:Turkic Silver & Gold Deer.jpg",
+  "File:Turkic Silver & Gold Deer (34902060473).jpg",
+  "File:Turkic Silver & Gold Deer (35672026676).jpg",
+  "File:Turkic Gold Belt Decorations (34869950194).jpg",
+  "File:Turkic Gold Belt Ornaments (35580741341).jpg",
+  "File:Turkic Gold Belt Ornaments (35671983336).jpg",
+  "File:Turkic Silver Bowl (35672006856).jpg",
+  "File:Turkic Silver Bowl (34902049243).jpg",
+  "File:Turkic Silver Pots (35324353310).jpg"
+ ],
+ "heykel": [
+  "File:Turkic Stone Statue (34869963064).jpg",
+  "File:Turkic Stone Statue (35711275975).jpg",
+  "File:Turkic Stone Statue (34869960614).jpg",
+  "File:Turkic statue, southern Kazakhstan, 6-8th century CE.jpg",
+  "File:Balbal in front of the State History Museum, Bishkek.jpg",
+  "File:Burana, Kyrgyzstan (29724205397).jpg",
+  "File:Burana, Kyrgyzstan (44662000081).jpg",
+  "File:Turkic stone man.JPG",
+  "File:Uigar man stone - panoramio.jpg"
+ ],
+ "manzara": [
+  "File:202408 Orkhon Valley 05.jpg",
+  "File:202408 Orkhon Valley 08.jpg",
+  "File:202408 Orkhon Valley 11.jpg",
+  "File:Yurt in Orkhon Valley.jpg",
+  "File:Hotel Camp Orkhon Waterfall 03.jpg",
+  "File:Khomyn Tal.jpg",
+  "File:Khangai Mountains.jpg",
+  "File:Mongolian Steppes (8367791445).jpg",
+  "File:Mongolian yurt in steppe.jpg",
+  "File:Aj Bogd mountain from Altai soum.jpg"
+ ],
+ "altay": [
+  "File:Valley of the river Akkol in the Altai Mountains, Russia.jpg",
+  "File:Kosh Agach panorama.jpg",
+  "File:Altai reserve. The object of UNESCO world heritage site Golden mountains of Altai.jpg",
+  "File:Lake Akkul, Altai Republic, Russia.jpg",
+  "File:Aleksandr Kozlovskii 2014-11-11 (Unsplash ZMOJit6rI6M).jpg",
+  "File:The Altai Mountains from West to the Gobi Desert.jpg"
+ ],
+ "bilim": [
+  "File:Vilhelm Thomsen, 1912.jpg",
+  "File:Vilhelm Thomsen 1912.jpg",
+  "File:Radlof V.V..jpg",
+  "File:Bugut.jpg",
+  "File:Karabalgasun inscription - Reconstruction of the stele Heikel 1892 plate III.jpg"
+ ],
+ "afrasiyab": [
+  "File:Afrasiab. North wall of the Hall of the Ambassadors. 7th century CE.jpg",
+  "File:Afrasiab. South wall of the Hall of the Ambassadors. 7th century CE.jpg",
+  "File:Afrasiab. West wall of the Hall of the Ambassadors. Mid 7th century CE.jpg",
+  "File:Afrasiab murals Afrasiab Museum Samarkand Uzbekistan May 2026 Ph Khusen Rustamov- 03.jpg",
+  "File:Afrasiab murals Afrasiab Museum Samarkand Uzbekistan May 2026 Ph Khusen Rustamov- 11.jpg",
+  "File:Sogdian whirl with large pipa.jpg",
+  "File:S4-2-Banqueters-rhyton-1585x1600.jpg"
+ ],
+ "cin": [
+  "File:Li Xian's tomb, ambassadors.jpg",
+  "File:Figure, horse and rider (AM 1941.137-3).jpg",
+  "File:Figure, horse and rider (AM 1941.137-4).jpg",
+  "File:Figure, horse and rider (AM 1941.137-6).jpg",
+  "File:MET 184527.jpg",
+  "File:MET 21008.jpg",
+  "File:Figure, horseman (AM 1941.137-1).jpg"
+ ],
+ "iran": [
+  "File:Hephthalites coins.jpg",
+  "File:HephthaliteCoin.jpg",
+  "File:Une drachme des Huns Hephtalites (32965270281).jpg",
+  "File:Gilded silver plate depicting a royal hunting scene, Sasanian period, LACMA AC1999.130.1.jpg",
+  "File:Sasanian Gilt Silver Plate, from Northern Wei 504 CE tomb.jpg",
+  "File:Silver plate showing a king hunting lions, Late Sasanian period, 5th-7th century (1).jpg"
+ ]
 }
