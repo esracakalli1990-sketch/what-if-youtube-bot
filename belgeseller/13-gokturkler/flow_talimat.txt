@@ -1,0 +1,35 @@
+PROJECT: "The Göktürks" — a Turkish history documentary (6th–8th century Turkic Khaganate, Mongolian steppe and Altai mountains).
+
+Please generate 8 short video clips. Rules for EVERY clip:
+- Length 8 seconds, 16:9 landscape, 1080p, cinematic, realistic documentary look, natural light, slow camera movement.
+- Historical setting: 6th–8th century Central Asian steppe nomads. Felt tents (yurts), horses, composite bows, lamellar armor, fur-trimmed coats, long braided hair. NO modern objects, NO firearms, NO roads, NO buildings of modern type.
+- NO readable text, letters, logos, subtitles or watermarks anywhere in the frame (except clip 6, where the carved signs must stay blurry/unreadable).
+- NO blood, NO wounds, NO dead bodies, NO violence shown on screen.
+- NO recognizable real people. Faces are not shown or are far away, in shadow, from behind, or out of focus.
+- NO crosses, NO religious symbols, NO flags with symbols.
+- Muted, earthy colour palette (ochre, grey-green steppe, gold accents). No fantasy elements.
+- Save each clip with its number: klip1.mp4 … klip8.mp4
+
+CLIP 1 — The wolf of the legend
+A lone grey wolf standing on a misty mountain slope in the Altai at dawn, looking into the valley. Fog drifts between pine trees and rocks. Slow push-in towards the wolf. Quiet, mythical mood. No people.
+
+CLIP 2 — The blacksmiths of the Altai
+Inside a dark, simple workshop of a nomadic camp: a glowing red-hot iron bar on an anvil is struck by a hammer, sparks fly. Only hands, forearms and leather apron visible; no faces. Charcoal fire glows in the background. Close-up, warm firelight.
+
+CLIP 3 — Riders in the snowstorm
+A group of 20–30 steppe horsemen riding across a snowy grassland during a light snowstorm, seen from behind and from a distance. Fur hats, bows on their backs, banners without symbols. Camera follows slowly from behind. No fighting, no weapons drawn.
+
+CLIP 4 — The burning silk
+In the courtyard of an ancient Persian palace (stone arches, carved columns), bolts of colourful silk cloth are piled up and burning with tall flames. Camera slowly moves closer to the fire. People only as dark distant silhouettes, no faces. Smoke rising in evening light.
+
+CLIP 5 — The khagan's golden tent
+Interior of a very large, rich felt tent: a gilded wooden throne on a raised platform, silk curtains in many colours, golden vessels and cups on carpets, sunlight entering from the roof opening. Slow dolly forward towards the empty throne. No people.
+
+CLIP 6 — Carving words into stone
+Close-up of hands holding an iron chisel and wooden mallet, carving angular runic-style signs into a large grey stone slab. Stone dust falls. The signs are blurry and unreadable, shallow depth of field. Outdoor steppe light. No face.
+
+CLIP 7 — Seventeen riders at dawn
+At first light, a small band of about seventeen horsemen leaves a camp of a few felt tents and rides out onto the open steppe towards the rising sun. Wide shot from behind, long shadows, dust in the golden light. Hopeful, determined mood.
+
+CLIP 8 — Lonely stones on the steppe
+Late afternoon on the vast green Mongolian steppe: a row of rough standing stones (balbals) stretches towards the horizon, wind moves the grass, clouds cast moving shadows. Slow lateral camera move. No people, no animals except a distant eagle in the sky.
