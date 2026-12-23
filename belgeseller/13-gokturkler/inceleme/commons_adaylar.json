@@ -1,0 +1,617 @@
+{
+ "yazit": {
+  "q": "9 dosya",
+  "adaylar": [
+   {
+    "n": 1,
+    "title": "File:Kultigin Monument of Orkhon Inscriptions.jpeg",
+    "w": 3648,
+    "h": 5472,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 2,
+    "title": "File:Kultegin.jpg",
+    "w": 3104,
+    "h": 4192,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 3,
+    "title": "File:Kultegin monument Mongolia.JPG",
+    "w": 900,
+    "h": 1200,
+    "license": "Public domain"
+   },
+   {
+    "n": 4,
+    "title": "File:Stella of Bilge Kagan 01.jpg",
+    "w": 3024,
+    "h": 4032,
+    "license": "CC0"
+   },
+   {
+    "n": 5,
+    "title": "File:Turkic Stele of Koltegin, Replica (34902007803).jpg",
+    "w": 2304,
+    "h": 3456,
+    "license": "CC0"
+   },
+   {
+    "n": 6,
+    "title": "File:Bilge Tonyukuk - Orkhon Inscriptions.jpeg",
+    "w": 5472,
+    "h": 3648,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 7,
+    "title": "File:TonyukukStele.jpg",
+    "w": 1600,
+    "h": 1200,
+    "license": "CC BY-SA 3.0"
+   },
+   {
+    "n": 8,
+    "title": "File:Gok turk Epigraph Copy in Gazi University Ankara.jpg",
+    "w": 2304,
+    "h": 3072,
+    "license": "CC BY 3.0"
+   },
+   {
+    "n": 9,
+    "title": "File:Bilge Kağan yazıtının Ege Üniversitesi'nin bahçesinde bulunan kopyası.jpg",
+    "w": 3024,
+    "h": 4032,
+    "license": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ "tonyukuk": {
+  "q": "8 dosya",
+  "adaylar": [
+   {
+    "n": 1,
+    "title": "File:TonyukukInscriptions (2).jpg",
+    "w": 2696,
+    "h": 4069,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 2,
+    "title": "File:TonyukukInscriptions (3).jpg",
+    "w": 2691,
+    "h": 1782,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 3,
+    "title": "File:TonyukukInscriptions (9).jpg",
+    "w": 4456,
+    "h": 2952,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 4,
+    "title": "File:TonyukukInscriptions (11).jpg",
+    "w": 4797,
+    "h": 3177,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 5,
+    "title": "File:TonyukukInscriptions (12).jpg",
+    "w": 2235,
+    "h": 3374,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 6,
+    "title": "File:TonyukukInscriptions (13).jpg",
+    "w": 3005,
+    "h": 4537,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 7,
+    "title": "File:Tonyukuk inscription in the Rami library.jpg",
+    "w": 3072,
+    "h": 4080,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 8,
+    "title": "File:Tonyukuk Inscription.png",
+    "w": 2559,
+    "h": 427,
+    "license": "Public domain"
+   }
+  ]
+ },
+ "bust": {
+  "q": "3 dosya",
+  "adaylar": [
+   {
+    "n": 1,
+    "title": "File:Kul-tegin head (2023-03-07) 01.jpg",
+    "w": 3864,
+    "h": 5152,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 2,
+    "title": "File:Kul-tegin head (2023-03-07) 02.jpg",
+    "w": 3864,
+    "h": 5152,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 3,
+    "title": "File:Turkic Head of Koltegin Statue (35324303410).jpg",
+    "w": 3106,
+    "h": 4600,
+    "license": "CC0"
+   }
+  ]
+ },
+ "hazine": {
+  "q": "10 dosya",
+  "adaylar": [
+   {
+    "n": 1,
+    "title": "File:Crown National History Museum of Mongolia.jpg",
+    "w": 5184,
+    "h": 3456,
+    "license": "CC BY-SA 2.0"
+   },
+   {
+    "n": 2,
+    "title": "File:Turkic Silver & Gold Deer.jpg",
+    "w": 2679,
+    "h": 2709,
+    "license": "CC0"
+   },
+   {
+    "n": 3,
+    "title": "File:Turkic Silver & Gold Deer (34902060473).jpg",
+    "w": 5184,
+    "h": 3456,
+    "license": "CC0"
+   },
+   {
+    "n": 4,
+    "title": "File:Turkic Silver & Gold Deer (35672026676).jpg",
+    "w": 5184,
+    "h": 3456,
+    "license": "CC0"
+   },
+   {
+    "n": 5,
+    "title": "File:Turkic Gold Belt Decorations (34869950194).jpg",
+    "w": 5184,
+    "h": 3456,
+    "license": "CC0"
+   },
+   {
+    "n": 6,
+    "title": "File:Turkic Gold Belt Ornaments (35580741341).jpg",
+    "w": 5184,
+    "h": 3456,
+    "license": "CC0"
+   },
+   {
+    "n": 7,
+    "title": "File:Turkic Gold Belt Ornaments (35671983336).jpg",
+    "w": 3353,
+    "h": 3123,
+    "license": "CC0"
+   },
+   {
+    "n": 8,
+    "title": "File:Turkic Silver Bowl (35672006856).jpg",
+    "w": 5184,
+    "h": 3456,
+    "license": "CC0"
+   },
+   {
+    "n": 9,
+    "title": "File:Turkic Silver Bowl (34902049243).jpg",
+    "w": 5184,
+    "h": 3456,
+    "license": "CC0"
+   },
+   {
+    "n": 10,
+    "title": "File:Turkic Silver Pots (35324353310).jpg",
+    "w": 5184,
+    "h": 3456,
+    "license": "CC0"
+   }
+  ]
+ },
+ "heykel": {
+  "q": "9 dosya",
+  "adaylar": [
+   {
+    "n": 1,
+    "title": "File:Turkic Stone Statue (34869963064).jpg",
+    "w": 3456,
+    "h": 5184,
+    "license": "CC0"
+   },
+   {
+    "n": 2,
+    "title": "File:Turkic Stone Statue (35711275975).jpg",
+    "w": 3456,
+    "h": 5184,
+    "license": "CC0"
+   },
+   {
+    "n": 3,
+    "title": "File:Turkic Stone Statue (34869960614).jpg",
+    "w": 3456,
+    "h": 5184,
+    "license": "CC0"
+   },
+   {
+    "n": 4,
+    "title": "File:Turkic statue, southern Kazakhstan, 6-8th century CE.jpg",
+    "w": 2160,
+    "h": 3238,
+    "license": "Public domain"
+   },
+   {
+    "n": 5,
+    "title": "File:Balbal in front of the State History Museum, Bishkek.jpg",
+    "w": 4284,
+    "h": 5712,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 6,
+    "title": "File:Burana, Kyrgyzstan (29724205397).jpg",
+    "w": 2017,
+    "h": 3469,
+    "license": "CC BY 2.0"
+   },
+   {
+    "n": 7,
+    "title": "File:Burana, Kyrgyzstan (44662000081).jpg",
+    "w": 3271,
+    "h": 2139,
+    "license": "CC BY 2.0"
+   },
+   {
+    "n": 8,
+    "title": "File:Turkic stone man.JPG",
+    "w": 2304,
+    "h": 3072,
+    "license": "CC BY-SA 3.0"
+   },
+   {
+    "n": 9,
+    "title": "File:Uigar man stone - panoramio.jpg",
+    "w": 2048,
+    "h": 1536,
+    "license": "CC BY 3.0"
+   }
+  ]
+ },
+ "manzara": {
+  "q": "10 dosya",
+  "adaylar": [
+   {
+    "n": 1,
+    "title": "File:202408 Orkhon Valley 05.jpg",
+    "w": 6000,
+    "h": 4000,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 2,
+    "title": "File:202408 Orkhon Valley 08.jpg",
+    "w": 6000,
+    "h": 4000,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 3,
+    "title": "File:202408 Orkhon Valley 11.jpg",
+    "w": 5576,
+    "h": 3717,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 4,
+    "title": "File:Yurt in Orkhon Valley.jpg",
+    "w": 3724,
+    "h": 2150,
+    "license": "CC0"
+   },
+   {
+    "n": 5,
+    "title": "File:Hotel Camp Orkhon Waterfall 03.jpg",
+    "w": 5184,
+    "h": 3456,
+    "license": "CC0"
+   },
+   {
+    "n": 6,
+    "title": "File:Khomyn Tal.jpg",
+    "w": 8688,
+    "h": 5792,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 7,
+    "title": "File:Khangai Mountains.jpg",
+    "w": 1832,
+    "h": 1074,
+    "license": "CC0"
+   },
+   {
+    "n": 8,
+    "title": "File:Mongolian Steppes (8367791445).jpg",
+    "w": 2592,
+    "h": 1944,
+    "license": "CC BY 2.0"
+   },
+   {
+    "n": 9,
+    "title": "File:Mongolian yurt in steppe.jpg",
+    "w": 2592,
+    "h": 1936,
+    "license": "CC0"
+   },
+   {
+    "n": 10,
+    "title": "File:Aj Bogd mountain from Altai soum.jpg",
+    "w": 4656,
+    "h": 3492,
+    "license": "CC BY 4.0"
+   }
+  ]
+ },
+ "altay": {
+  "q": "6 dosya",
+  "adaylar": [
+   {
+    "n": 1,
+    "title": "File:Valley of the river Akkol in the Altai Mountains, Russia.jpg",
+    "w": 5365,
+    "h": 3445,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 2,
+    "title": "File:Kosh Agach panorama.jpg",
+    "w": 4717,
+    "h": 3145,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 3,
+    "title": "File:Altai reserve. The object of UNESCO world heritage site Golden mountains of Altai.jpg",
+    "w": 7360,
+    "h": 4912,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 4,
+    "title": "File:Lake Akkul, Altai Republic, Russia.jpg",
+    "w": 4000,
+    "h": 2262,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 5,
+    "title": "File:Aleksandr Kozlovskii 2014-11-11 (Unsplash ZMOJit6rI6M).jpg",
+    "w": 5184,
+    "h": 2889,
+    "license": "CC0"
+   },
+   {
+    "n": 6,
+    "title": "File:The Altai Mountains from West to the Gobi Desert.jpg",
+    "w": 1832,
+    "h": 1074,
+    "license": "CC0"
+   }
+  ]
+ },
+ "bilim": {
+  "q": "5 dosya",
+  "adaylar": [
+   {
+    "n": 1,
+    "title": "File:Vilhelm Thomsen, 1912.jpg",
+    "w": 5603,
+    "h": 6066,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 2,
+    "title": "File:Vilhelm Thomsen 1912.jpg",
+    "w": 839,
+    "h": 1357,
+    "license": "Public domain"
+   },
+   {
+    "n": 3,
+    "title": "File:Radlof V.V..jpg",
+    "w": 1242,
+    "h": 1568,
+    "license": "Public domain"
+   },
+   {
+    "n": 4,
+    "title": "File:Bugut.jpg",
+    "w": 838,
+    "h": 1606,
+    "license": "CC BY-SA 3.0"
+   },
+   {
+    "n": 5,
+    "title": "File:Karabalgasun inscription - Reconstruction of the stele Heikel 1892 plate III.jpg",
+    "w": 845,
+    "h": 1509,
+    "license": "Public domain"
+   }
+  ]
+ },
+ "afrasiyab": {
+  "q": "7 dosya",
+  "adaylar": [
+   {
+    "n": 1,
+    "title": "File:Afrasiab. North wall of the Hall of the Ambassadors. 7th century CE.jpg",
+    "w": 3607,
+    "h": 800,
+    "license": "Public domain"
+   },
+   {
+    "n": 2,
+    "title": "File:Afrasiab. South wall of the Hall of the Ambassadors. 7th century CE.jpg",
+    "w": 3424,
+    "h": 800,
+    "license": "Public domain"
+   },
+   {
+    "n": 3,
+    "title": "File:Afrasiab. West wall of the Hall of the Ambassadors. Mid 7th century CE.jpg",
+    "w": 3398,
+    "h": 800,
+    "license": "Public domain"
+   },
+   {
+    "n": 4,
+    "title": "File:Afrasiab murals Afrasiab Museum Samarkand Uzbekistan May 2026 Ph Khusen Rustamov- 03.jpg",
+    "w": 7008,
+    "h": 4672,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 5,
+    "title": "File:Afrasiab murals Afrasiab Museum Samarkand Uzbekistan May 2026 Ph Khusen Rustamov- 11.jpg",
+    "w": 7008,
+    "h": 4672,
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "n": 6,
+    "title": "File:Sogdian whirl with large pipa.jpg",
+    "w": 3000,
+    "h": 2331,
+    "license": "Public domain"
+   },
+   {
+    "n": 7,
+    "title": "File:S4-2-Banqueters-rhyton-1585x1600.jpg",
+    "w": 1585,
+    "h": 1600,
+    "license": "Public domain"
+   }
+  ]
+ },
+ "cin": {
+  "q": "7 dosya",
+  "adaylar": [
+   {
+    "n": 1,
+    "title": "File:Li Xian's tomb, ambassadors.jpg",
+    "w": 2669,
+    "h": 1820,
+    "license": "Public domain"
+   },
+   {
+    "n": 2,
+    "title": "File:Figure, horse and rider (AM 1941.137-3).jpg",
+    "w": 8688,
+    "h": 5792,
+    "license": "CC BY 4.0"
+   },
+   {
+    "n": 3,
+    "title": "File:Figure, horse and rider (AM 1941.137-4).jpg",
+    "w": 8688,
+    "h": 5792,
+    "license": "CC BY 4.0"
+   },
+   {
+    "n": 4,
+    "title": "File:Figure, horse and rider (AM 1941.137-6).jpg",
+    "w": 8688,
+    "h": 5792,
+    "license": "CC BY 4.0"
+   },
+   {
+    "n": 5,
+    "title": "File:MET 184527.jpg",
+    "w": 3187,
+    "h": 4000,
+    "license": "CC0"
+   },
+   {
+    "n": 6,
+    "title": "File:MET 21008.jpg",
+    "w": 2271,
+    "h": 3000,
+    "license": "CC0"
+   },
+   {
+    "n": 7,
+    "title": "File:Figure, horseman (AM 1941.137-1).jpg",
+    "w": 1275,
+    "h": 1636,
+    "license": "CC BY 4.0"
+   }
+  ]
+ },
+ "iran": {
+  "q": "6 dosya",
+  "adaylar": [
+   {
+    "n": 1,
+    "title": "File:Hephthalites coins.jpg",
+    "w": 3168,
+    "h": 4752,
+    "license": "CC0"
+   },
+   {
+    "n": 2,
+    "title": "File:HephthaliteCoin.jpg",
+    "w": 2946,
+    "h": 1485,
+    "license": "CC BY-SA 3.0"
+   },
+   {
+    "n": 3,
+    "title": "File:Une drachme des Huns Hephtalites (32965270281).jpg",
+    "w": 5356,
+    "h": 2766,
+    "license": "CC BY 2.0"
+   },
+   {
+    "n": 4,
+    "title": "File:Gilded silver plate depicting a royal hunting scene, Sasanian period, LACMA AC1999.130.1.jpg",
+    "w": 4096,
+    "h": 3679,
+    "license": "Public domain"
+   },
+   {
+    "n": 5,
+    "title": "File:Sasanian Gilt Silver Plate, from Northern Wei 504 CE tomb.jpg",
+    "w": 4041,
+    "h": 4051,
+    "license": "CC0"
+   },
+   {
+    "n": 6,
+    "title": "File:Silver plate showing a king hunting lions, Late Sasanian period, 5th-7th century (1).jpg",
+    "w": 2500,
+    "h": 2498,
+    "license": "CC BY-SA 4.0"
+   }
+  ]
+ }
+}
