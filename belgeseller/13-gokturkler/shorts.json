@@ -1,0 +1,56 @@
+{
+ "tam_video": "https://youtu.be/zKz3t6KjUZo",
+ "etiketler": ["göktürkler", "göktürk", "türk tarihi", "orhun yazıtları", "bilge kağan", "tarih", "belgesel", "shorts"],
+ "shorts": [
+  {
+   "id": "kurt",
+   "paragraflar": ["1.1", "1.2"],
+   "muzik": "gizem",
+   "kanca": "TÜRKLERİ\nBİR KURT MU BÜYÜTTÜ?",
+   "baslik": "Göktürklerin kurt efsanesi #shorts",
+   "aciklama": "Çin kroniklerine göre bütün halkı öldürülen tek bir çocuğu bir dişi kurt büyüttü ve Aşina soyu ondan doğdu. Efsanenin dışında kesin bilinen bir gerçek var: Türkler Altay'ın usta demircileriydi.",
+   "yayin": "2027-01-04T15:00:00Z",
+   "sosyal": "2027-01-06T15:00:00Z"
+  },
+  {
+   "id": "kole",
+   "paragraflar": ["2.1", "2.2"],
+   "muzik": "karanlik",
+   "kanca": "\"SEN BENİM\nDEMİRCİ KÖLEMSİN\"",
+   "baslik": "Bir hakaret Göktürk Devleti'ni nasıl kurdu? #shorts",
+   "aciklama": "Bumin, Juan-juan kağanı Anagui'nin kızıyla evlenmek istedi. Cevap sertti: 'Sen benim demirci kölemsin.' Bu hakaret, bozkırda yeni bir imparatorluğun başlangıcı oldu.",
+   "yayin": "2027-01-05T15:00:00Z",
+   "sosyal": "2027-01-07T15:00:00Z"
+  },
+  {
+   "id": "onyedi",
+   "paragraflar": ["6.0", "6.1"],
+   "muzik": "agir",
+   "kanca": "17 KİŞİYLE\nDEVLET KURDU",
+   "baslik": "17 kişiyle başlayan isyan: İlteriş Kağan #shorts",
+   "aciklama": "682 yılında Kutluk, Çin'e karşı yalnızca 17 adamla ayaklandı. Kül Tigin yazıtı bu başlangıcı anlatır: 17 er, sonra 70, sonra 700. Göktürk Devleti yeniden kuruldu.",
+   "yayin": "2027-01-06T15:00:00Z",
+   "sosyal": "2027-01-08T15:00:00Z"
+  },
+  {
+   "id": "bizans",
+   "paragraflar": ["4.3", "4.4"],
+   "muzik": "tapinak",
+   "kanca": "BİZANS ELÇİSİ\nGÖKTÜRK OTAĞINDA",
+   "baslik": "Bizans elçisi Göktürk otağında ne gördü? #shorts",
+   "aciklama": "568'de bir Türk elçiliği Konstantinopolis'e ulaştı ve Bizans'la ittifak kurdu. Ertesi yıl Bizanslı elçi Zemarkhos, İstemi'nin otağında altın bir taht ve ipek perdeli çadırlar gördü.",
+   "yayin": "2027-01-07T15:00:00Z",
+   "sosyal": "2027-01-09T15:00:00Z"
+  },
+  {
+   "id": "thomsen",
+   "paragraflar": ["10.1", "10.2"],
+   "muzik": "derin",
+   "kanca": "TAŞTAKİ İLK KELİME:\n\"TÜRK\"",
+   "baslik": "Orhun yazıtları nasıl çözüldü? #shorts",
+   "aciklama": "Radloff ve Thomsen aynı anda Orhun yazıtlarını çözmeye çalışıyordu. 1893'te Thomsen kazandı. Anlatılana göre ilk okuduğu kelimeler 'Tanrı', 'Türk' ve 'Kül Tigin' idi.",
+   "yayin": "2027-01-08T15:00:00Z",
+   "sosyal": "2027-01-10T15:00:00Z"
+  }
+ ]
+}
